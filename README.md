@@ -67,6 +67,8 @@ A story that could not be checked is still published, and its page says so. To c
 `pictures.py` looks for a free-to-use photo of the person, place or thing in each story on
 [Wikimedia Commons](https://commons.wikimedia.org). A story without a fitting photo stays text only.
 The credit and licence under each photo are required, so keep them.
+Requests to Wikimedia carry the site's public address, because it limits scripts that don't say who they are.
+If the site moves, change `USER_AGENT` in `build.py`.
 
 `save_photos.py` keeps a copy of each photo in `site/photos/<date>/`, so publish that folder with the
 rest of `site/`. If a photo can't be saved, the page links to it on Wikimedia instead. A day's photos

@@ -30,6 +30,8 @@ from string import Template
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
+# Tells Wikimedia who is asking, which it wants from scripts. Change the address if the site moves.
+USER_AGENT = "DaysheetBot/1.0 (https://dreamc0der-ai.github.io/daysheet/)"
 DAY_KEYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 
 # The sections of a story's own page. write_pages.py writes them.

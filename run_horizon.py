@@ -4,7 +4,8 @@ Horizon normally needs a paid API key. This starts it unchanged, but answers eac
 AI request with `claude -p`, Claude Code's official scripted mode, which counts
 toward the plan's usage limits. daily.sh starts this file; options go to Horizon.
 
-It also makes Horizon's web searches take turns, because two at once can freeze it.
+It also makes Horizon's web searches take turns, because two at once can freeze it,
+and removes stories that appear in both World and Tech.
 """
 
 import asyncio
@@ -116,8 +117,26 @@ async def search_in_turn(self, arguments):
         return await search(self, arguments)
 
 
+# Horizon looks for repeats within each section only. This also compares the sections with each other,
+# before the final stories are picked, so the next best story takes the free place.
+filter_one_section_at_a_time = src.orchestrator.HorizonOrchestrator.filter_items
+
+
+async def filter_across_sections(self, items, *, topic_dedup=True, apply_balance=True, log=True, **options):
+    result = await filter_one_section_at_a_time(
+        self, items, topic_dedup=topic_dedup, apply_balance=apply_balance, log=log, **options
+    )
+    if topic_dedup and not apply_balance:
+        before = len(result.items)
+        result.items = await self.merge_topic_duplicates(result.items, log=log)
+        result.topic_dedup_count = len(result.items)
+        result.topic_dedup_removed += before - len(result.items)
+    return result
+
+
 src.orchestrator.create_ai_client = ClaudePlanClient
 WebSearchTool.execute = search_in_turn
+src.orchestrator.HorizonOrchestrator.filter_items = filter_across_sections
 
 if __name__ == "__main__":
     main()

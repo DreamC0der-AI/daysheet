@@ -17,7 +17,7 @@ from types import SimpleNamespace
 
 import httpx
 
-from build import ROOT, newest_briefing, parse, web_url
+from build import ROOT, USER_AGENT, newest_briefing, parse, web_url
 from run_horizon import ClaudePlanClient
 from src.ai.utils import parse_json_response
 
@@ -26,8 +26,10 @@ WIKIPEDIA = "https://en.wikipedia.org/w/api.php"
 FREE_LICENSE = re.compile(r"^(public domain|pd\b|cc0|cc[ -]by([ -]sa)?[ -]\d)", re.I)
 MIN_WIDTH = 960
 PER_SEARCH = 8
-# Wikimedia allows 10 requests a minute from scripts that give no contact details.
-SECONDS_BETWEEN = 6.5
+# Wikimedia allows 200 requests a minute from scripts that say who they are, and 10 from others.
+SECONDS_BETWEEN = 1.0
+# How long one run may wait in total when Wikimedia says it gets too many requests.
+PATIENCE = 300
 
 SUBJECTS = """You are the photo editor of a daily news page. For each story, name what a photo could show.
 
@@ -70,25 +72,32 @@ class Wikimedia:
     def __init__(self, web: httpx.AsyncClient):
         self.web = web
         self.ready_at = 0.0
+        self.patience = PATIENCE
+        self.refused = False
 
     async def pages(self, address: str, **params) -> list[dict]:
         query = {"action": "query", "format": "json", "formatversion": 2, **params}
-        for _ in range(2):
+        while not self.refused:
             await asyncio.sleep(max(0.0, self.ready_at - time.monotonic()))
             self.ready_at = time.monotonic() + SECONDS_BETWEEN
             try:
                 response = await self.web.get(address, params=query)
                 if response.status_code == 429:
-                    wait = response.headers.get("retry-after", "")
-                    self.ready_at = time.monotonic() + min(int(wait) if wait.isdigit() else 30, 120)
+                    asked = response.headers.get("retry-after", "")
+                    wait = max(int(asked) if asked.isdigit() else 30, SECONDS_BETWEEN)
+                    if wait > self.patience:
+                        print("Wikimedia still gets too many requests: no more photo lookups", file=sys.stderr)
+                        self.refused = True
+                        break
+                    self.patience -= wait
+                    self.ready_at = time.monotonic() + wait
                     continue
                 response.raise_for_status()
                 return response.json().get("query", {}).get("pages", [])
             except (httpx.HTTPError, ValueError) as error:
                 print(f"Wikimedia lookup failed: {type(error).__name__}", file=sys.stderr)
-                return []  # only means fewer photos to choose from
-        print("Wikimedia lookup skipped: too many requests", file=sys.stderr)
-        return []
+                break
+        return []  # only means fewer photos to choose from
 
 
 def usable(page: dict) -> dict | None:
@@ -163,7 +172,7 @@ async def main() -> None:
 
     wanted = await ask(client, SUBJECTS, "\n\n".join(text.values()))
     async with httpx.AsyncClient(
-        headers={"User-Agent": "news-page-builder/1.0"}, timeout=20, follow_redirects=True
+        headers={"User-Agent": USER_AGENT}, timeout=20, follow_redirects=True
     ) as web:
         options = await find_photos(Wikimedia(web), wanted)
     # The first story's photo runs across the page, so it has to be a wide one.

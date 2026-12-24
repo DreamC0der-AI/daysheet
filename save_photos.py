@@ -16,10 +16,10 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-from build import ROOT, add_pictures, newest_briefing, parse, photo_files
+from build import ROOT, USER_AGENT, add_pictures, newest_briefing, parse, photo_files
 
-# Wikimedia allows 10 requests a minute from scripts that give no contact details.
-SECONDS_BETWEEN = 6.5
+# Wikimedia asks scripts to fetch photos gently.
+SECONDS_BETWEEN = 1.0
 MAX_BYTES = 3_000_000
 IMAGE_STARTS = (b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n")
 
@@ -35,7 +35,7 @@ class Downloader:
             time.sleep(max(0.0, self.ready_at - time.monotonic()))
             self.ready_at = time.monotonic() + SECONDS_BETWEEN
             try:
-                request = Request(url, headers={"User-Agent": "news-page-builder/1.0"})
+                request = Request(url, headers={"User-Agent": USER_AGENT})
                 with urlopen(request, timeout=30) as response:
                     data = response.read(MAX_BYTES + 1)
                     expected = response.headers.get("Content-Length", "")
