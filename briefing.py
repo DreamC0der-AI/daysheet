@@ -60,7 +60,8 @@ def addresses(results: list[str]) -> dict[str, str]:
             continue
         for link in links:
             if isinstance(link, dict) and web_url(str(link.get("url"))):
-                found.setdefault(link["url"], str(link.get("title") or link["url"]))
+                title = " ".join(str(link.get("title") or "").split())  # a line break would split the entry
+                found.setdefault(link["url"], title or link["url"])
     return found
 
 
@@ -137,8 +138,8 @@ def rewrite(part: str, sections: dict[str, str], sources: dict[str, str], keep: 
     references = [line for line in lines[:tail] if line.startswith("<li>")] if keep else []
     listed = {html.unescape(url).split("?")[0] for url in re.findall(r'href="([^"]+)"', "\n".join(references))}
     for url, title in sources.items():
-        if url.split("?")[0] not in listed:
-            references.append(f'<li><a href="{_safe_url(url)}">{html.escape(title, quote=True)}</a></li>')
+        if (safe := _safe_url(url)) and url.split("?")[0] not in listed:
+            references.append(f'<li><a href="{safe}">{html.escape(title, quote=True)}</a></li>')
 
     title = heading.split(" ", 1)[1].rsplit(" \u2b50", 1)
     link = re.search(r"\]\([^)\s]+\)$", title[0])

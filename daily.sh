@@ -6,10 +6,12 @@
 set -eu
 cd "$(dirname "$0")"
 
-# The Horizon version this project was tested with.
+# The Horizon version this project was tested with. It gets its final name only once that version is in place.
 if [ ! -d horizon ]; then
-  git clone https://github.com/Thysrael/Horizon.git horizon
-  git -C horizon checkout --quiet 570e8677a47a4dc12c54f22a9a46e44db354f1db
+  rm -rf horizon.part
+  git clone --quiet https://github.com/Thysrael/Horizon.git horizon.part
+  git -C horizon.part checkout --quiet 570e8677a47a4dc12c54f22a9a46e44db354f1db
+  mv horizon.part horizon
 fi
 
 uv run --python 3.12 --directory horizon python ../run_horizon.py --data-dir ../news "$@"
