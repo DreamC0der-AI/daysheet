@@ -1,38 +1,516 @@
 {
-  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
-    "title": "SpaceX says it limited Ukraine's satellite service over drone use",
-    "checked": "2026-12-24T15:07+00:00",
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
+    "title": "US and China extend trade truce by six months",
+    "checked": "2026-12-24T15:34+00:00",
     "claims": [
       {
-        "claim": "Headline: SpaceX says it limited Ukraine's service over drone use",
+        "claim": "Headline and summary: the truce is extended by six months to 10 July 2027, announced by the US on 23 December and confirmed by China on 24 December",
         "finding": "supported"
       },
       {
-        "claim": "80mph default limit set in October; Ukraine says the contract covered low-speed drones and it had no warning",
-        "finding": "disputed"
-      },
-      {
-        "claim": "Cap lifted on Air Force-managed lines in Ukrainian-held areas, while Ukraine says restrictions remain",
-        "finding": "disputed"
-      },
-      {
-        "claim": "US Air Force confirmed the limits fit the contract",
+        "claim": "China's Commerce Ministry said the extension matched people's expectations, adds certainty and that talks should continue",
         "finding": "supported"
       },
       {
-        "claim": "About 3,500 Starshield lines, and civilian services already capped at 35mph",
+        "claim": "A US official told Reuters that export controls are not covered and the chip bill played no part in the extension",
         "finding": "supported"
       },
       {
-        "claim": "Musk denied responsibility for the limit",
+        "claim": "The House passed the chip bill 331-0 and the Senate approved it with no opposition",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump has not committed to signing the chip bill",
+        "finding": "supported"
+      },
+      {
+        "claim": "China opposes the bill and warned of resolute countermeasures",
+        "finding": "supported"
+      },
+      {
+        "claim": "The bill would double civil fines for breaking export control law",
         "finding": "contradicted"
       },
       {
-        "claim": "Pentagon watchdog declined a request to investigate in late October",
+        "claim": "Cutler said the extension was longer than expected and tensions could still rise in 2027",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:16+08:00",
+        "section": "Background",
+        "old": "As of 22 December, he had not indicated whether he would sign it into law.",
+        "new": "He has warned it could cause a trade war, hinting at a veto, but as of 23 December had not said whether he would sign it.",
+        "why": "Reports on 23 December say Trump signalled a possible veto, so the 22 December position is out of date.",
+        "sources": [
+          "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "What happened",
+        "old": "President Donald Trump said tariffs, which are taxes on imports, would stay at their current levels.",
+        "new": "President Donald Trump said both sides would avoid further escalation on tariffs, which are taxes on imports.",
+        "why": "Reports of Trump's remarks quote him on avoiding further escalation and mentioning some increases, not saying tariffs would stay at current levels.",
+        "sources": [
+          "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+          "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:06+00:00",
+        "section": "Key facts",
+        "old": "At a September summit, China agreed to buy US coal; Beijing's own account omitted this.",
+        "new": "The White House said China agreed in September to buy at least 10 million tonnes of US coal in both 2027 and 2028.",
+        "why": "China's Commerce Ministry did mention US coal on 28 September, saying tariff cuts would help expand imports, though the reports found show no amount from China.",
+        "sources": [
+          "https://www.spglobal.com/energy/en/news-research/latest-news/metals/092826-china-confirms-tariff-reduction-framework-for-us-coal-imports",
+          "https://www.hellenicshippingnews.com/china-confirms-tariff-reduction-framework-for-us-coal-imports/"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:06+00:00",
+        "section": "Key facts",
+        "old": "The G20 summit's planned venue was the Trump National Doral Miami golf club.",
+        "new": "The G20 summit was held on 14 and 15 December at the Trump National Doral Miami golf club.",
+        "why": "The summit has already taken place at this venue, so calling it the planned venue is out of date.",
+        "sources": [
+          "https://www.opb.org/article/2026/12/15/trump-s-g20-puts-himself-at-the-center/",
+          "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:34+00:00",
+        "section": "Key facts",
+        "old": "The bill would double civil fines for breaking US export control law.",
+        "new": "The bill would raise the maximum fixed civil fine for export control violations from $300,000 to $1.2 million.",
+        "why": "The fixed maximum becomes four times higher; only the other limit, based on the deal's value, doubles (from two to four times).",
+        "sources": [
+          "https://www.kennedy.senate.gov/2026/12/22/kennedy-provision-to-strengthen-export-control-penalties-heads-to-president-trump/"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes": {
+    "title": "Russia and Ukraine begin 48-hour Christmas ceasefire after deadly strikes",
+    "checked": "2026-12-24T15:35+00:00",
+    "claims": [
+      {
+        "claim": "A US-brokered 48-hour truce began at 11:01 p.m. Kyiv time on 23 December, after deadly strikes (headline)",
         "finding": "supported"
       },
       {
-        "claim": "Democrats are due to control both houses of Congress in January",
+        "claim": "Strikes before the truce killed at least 16; AP reported 16",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Each side accused the other of violations; Russia counted 346, Ukraine's military more than 100",
+        "finding": "supported"
+      },
+      {
+        "claim": "Peskov said Russia was not aware of the US monitoring system run through European Command, as described by Ukraine",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukraine and European leaders want a continuous truce; Peskov said only three pauses were agreed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump called the truce an important step toward peace, and Rubio welcomed it",
+        "finding": "supported"
+      },
+      {
+        "claim": "A mother and her daughters, aged 11 and 13, were among the dead",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T15:35+00:00",
+        "section": "Summary",
+        "old": "at least 16 people",
+        "new": "at least 17 people",
+        "why": "The Associated Press raised its count from 16 to 17 on 24 December, and the other latest counts are not lower.",
+        "sources": [
+          "https://www.koreatimes.co.kr/world/20261224/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine",
+          "https://spectrumlocalnews.com/us/snplus/international/2026/12/24/russia-ukraine-christmas-eve-eve-ceasefire",
+          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:35+00:00",
+        "section": "What happened",
+        "old": "the Associated Press reported 16, CBS News at least 17",
+        "new": "the Associated Press reported 17, CBS News at least 17",
+        "why": "The Associated Press figure of 16 has been replaced by 17.",
+        "sources": [
+          "https://www.koreatimes.co.kr/world/20261224/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine",
+          "https://spectrumlocalnews.com/us/snplus/international/2026/12/24/russia-ukraine-christmas-eve-eve-ceasefire"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss": {
+    "title": "Landslide in southern Peru kills at least 54; 60 missing",
+    "checked": "2026-12-24T15:34+00:00",
+    "claims": [
+      {
+        "claim": "Headline: dozens dead and 60 missing in a southern Peru landslide",
+        "finding": "supported"
+      },
+      {
+        "claim": "61 dead, according to AFP citing civil defence officials",
+        "finding": "disputed"
+      },
+      {
+        "claim": "60 people missing",
+        "finding": "supported"
+      },
+      {
+        "claim": "Minister says drivers crossed despite restrictions and share the blame",
+        "finding": "disputed"
+      },
+      {
+        "claim": "ENFEN says extreme coastal warming could last until March 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Huancavelica landslide toll later reached 25",
+        "finding": "supported"
+      },
+      {
+        "claim": "President Fujimori called off a US trip and sent Trump a message",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T15:06+00:00",
+        "section": "Headline",
+        "old": "kills at least 61 and leaves 60 missing",
+        "new": "kills at least 56 and leaves 60 missing",
+        "why": "The public prosecutor's office counted 56 dead, while a civil defence report cited by AFP gave 61.",
+        "sources": [
+          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
+          "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:06+00:00",
+        "section": "Summary",
+        "old": "A civil defence report on Wednesday put the toll at 61 dead and 60 missing.",
+        "new": "On Wednesday, prosecutors counted 56 dead and a civil defence report gave 61. Sixty were missing.",
+        "why": "The two latest official counts differ.",
+        "sources": [
+          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
+          "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:06+00:00",
+        "section": "What happened",
+        "old": "Later reports gave 61 dead.",
+        "new": "Later on Wednesday, the public prosecutor's office counted 56 dead, while a civil defence report gave 61.",
+        "why": "The story leaves out the prosecutor's office count, which is lower than 61.",
+        "sources": [
+          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
+          "https://www.yahoo.com/news/world/articles/peru-rescuers-search-60-missing-101354121.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:34+00:00",
+        "section": "Headline",
+        "old": "Landslide in southern Peru kills dozens and leaves 60 missing",
+        "new": "Landslide in southern Peru kills at least 54; 60 missing",
+        "why": "Current reports give different death tolls, and 54 is the lowest of them.",
+        "sources": [
+          "https://news.cgtn.com/news/2026-12-24/Peru-landslide-death-toll-rises-to-54-with-60-missing-1T86x9opDmU/p.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:34+00:00",
+        "section": "Summary",
+        "old": "Death counts have varied; AFP, citing civil defence officials, reports 61 dead and 60 missing.",
+        "new": "AFP, citing civil defence, reports 61 dead and 60 missing; China's CGTN, citing the regional emergency centre, reports 54 dead.",
+        "why": "A report dated 24 December still gives 54 dead, not 61.",
+        "sources": [
+          "https://news.cgtn.com/news/2026-12-24/Peru-landslide-death-toll-rises-to-54-with-60-missing-1T86x9opDmU/p.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:34+00:00",
+        "section": "What happened",
+        "old": "A civil defence report seen by the AFP news agency then gave 61 dead and 60 missing.",
+        "new": "A civil defence report seen by the AFP news agency then gave 61 dead and 60 missing. However, a 24 December report by China's CGTN still gave the regional centre's figure of 54 dead.",
+        "why": "Readers need to see that the two tolls differ.",
+        "sources": [
+          "https://news.cgtn.com/news/2026-12-24/Peru-landslide-death-toll-rises-to-54-with-60-missing-1T86x9opDmU/p.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:34+00:00",
+        "section": "What happened",
+        "old": "A bus operators' group has disputed the minister over who is to blame.",
+        "new": "A bus operators' group, Cotrap-Apoip, called his account false. It says drivers had stopped after a first slide and did not try to cross, and it questioned the lack of prevention on the road.",
+        "why": "The story blames drivers but leaves out what their side actually answered.",
+        "sources": [
+          "https://elcomercio.pe/peru/puno/gremio-de-transporte-interprovincial-responde-al-mtc-tras-responsabilizar-a-choferes-por-muertes-en-huaico-de-puno-noticia/",
+          "https://elcomercio.pe/lima/sucesos/tragedia-en-puno-23-fallecidos-tras-caida-de-buses-que-fueron-arrastrados-por-huaico-en-la-carretera-interoceanica-noticia/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss": {
+    "title": "Turkiye starts transferring ownership of its Russian S-400 missile systems",
+    "checked": "2026-12-24T15:34+00:00",
+    "claims": [
+      {
+        "claim": "Turkey's Defence Ministry said on 24 December that it has begun giving up ownership of the S-400s, with no recipient named",
+        "finding": "supported"
+      },
+      {
+        "claim": "After the transfer, work on lifting sanctions and legal barriers to F-35s can proceed at the same time",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guler offered to give up ownership on 30 November; Trump said on 1 December that Turkey had agreed; no removal has been verified",
+        "finding": "supported"
+      },
+      {
+        "claim": "Indonesia denied a plan to acquire the systems, and Erdogan later said there had been talks with Indonesia and Russia",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Kremlin confirmed contacts with Turkey in mid-December, and Russian approval is still unclear",
+        "finding": "supported"
+      },
+      {
+        "claim": "The December 2020 sanctions targeted Turkey's defence buying agency and four officials",
+        "finding": "not found"
+      },
+      {
+        "claim": "Greece has ordered 20 F-35s",
+        "finding": "not found"
+      },
+      {
+        "claim": "Malliotakis said a resolution opposing Turkey's return will be introduced in the next Congress",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan": {
+    "title": "Suicide bomber kills at least 27 at Pakistan funeral",
+    "checked": "2026-12-24T15:35+00:00",
+    "claims": [
+      {
+        "claim": "Suicide bomber killed at least 27 at a funeral in Khyber on 24 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Police blamed the TTP, and the TTP denied involvement and condemned the attack",
+        "finding": "supported"
+      },
+      {
+        "claim": "Funeral was for a peace committee member killed with his police guard the night before",
+        "finding": "supported"
+      },
+      {
+        "claim": "Wounded counts range from about 20 to more than 50",
+        "finding": "supported"
+      },
+      {
+        "claim": "Pakistani air strikes on 23 December: 12 dead per Afghan officials, at least eight civilians per the UN",
+        "finding": "disputed"
+      },
+      {
+        "claim": "October emergency rule was linked to the provincial government's failure to act against militants",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T15:35+00:00",
+        "section": "Why it matters",
+        "old": "The United Nations mission in Afghanistan counted at least eight civilian deaths.",
+        "new": "The United Nations mission in Afghanistan counted at least eight civilian deaths. Pakistan said it hit militant hideouts, with first reports showing 19 militants killed, and called the Taliban's claim of civilian deaths a fabrication.",
+        "why": "The story gave the Afghan and UN accounts of the strikes but left out Pakistan's answer.",
+        "sources": [
+          "https://thedefensepost.com/2026/12/24/pakistan-militant-hideouts-paktika/",
+          "https://asianews.network/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika/",
+          "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+        ]
+      },
+      {
+        "at": "2026-12-24T15:35+00:00",
+        "section": "Background",
+        "old": "which authorities linked to the provincial government's failure to act against militants.",
+        "new": "which authorities linked to the provincial government's failure to act against militants. The PTI party, which had governed the province, condemned the move, which came as it campaigned for the release of its jailed leader Imran Khan.",
+        "why": "The story gave only the federal government's side of a disputed takeover.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/10/12/what-do-emergency-and-governor-rule-in-pakistans-khyber-pakhtunkhwa-mean",
+          "https://www.thenationalnews.com/news/2026/10/13/pakistan-detains-imran-khan-ally-in-stronghold-province/"
+        ]
+      }
+    ]
+  },
+  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": {
+    "title": "SpaceX safely returns both Starship stages in step toward reuse",
+    "checked": "2026-12-24T15:35+00:00",
+    "claims": [
+      {
+        "claim": "Headline: both Starship stages were caught on one flight for the first time (booster 21 December, ship 22 December)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The ship released 24 Starlink satellites; the November flight caught the ship but lost the booster",
+        "finding": "supported"
+      },
+      {
+        "claim": "Musk said both stages are in good shape and will fly again; SpaceX reported about two heat shield tiles lost",
+        "finding": "supported"
+      },
+      {
+        "claim": "Precourt cited about 22 fuel flights, Musk said 6 to 8, and Parsons said NASA's estimate was not that high",
+        "finding": "supported"
+      },
+      {
+        "claim": "Berger's reporting suggests the Version 3 ship would need about 20 refuelings",
+        "finding": "not found"
+      },
+      {
+        "claim": "The first Florida launch could come as soon as late January 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "NASA is aiming for mid-2027 for Artemis III",
+        "finding": "not found"
+      },
+      {
+        "claim": "NASA head Isaacman congratulated SpaceX and called the flight an extraordinary threshold",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Background",
+        "old": "but the upper stage had made soft landings in the ocean.",
+        "new": "and had first caught an upper stage on 14 November. That was on Flight 15, when the booster was lost.",
+        "why": "The tower had already caught a Starship upper stage on Flight 15.",
+        "sources": [
+          "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
+          "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Why it matters",
+        "old": "between lunar orbit and the Moon's surface on its Artemis III and IV missions.",
+        "new": "between lunar orbit and the Moon's surface. Artemis III, in 2027, is now a test in Earth orbit, and the first landing is planned for Artemis IV in 2028, using a SpaceX or Blue Origin lander.",
+        "why": "NASA changed its plan in 2026: Artemis III will not land, and the lander for Artemis IV has not been chosen.",
+        "sources": [
+          "https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/",
+          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Why it matters",
+        "old": "SpaceX has estimated that for Artemis III, this lander would need to be refueled in space up to 12 times, Space.com reported, so much work remains.",
+        "new": "Much work remains, because a Moon landing requires refueling in space. A NASA safety panel member has estimated that about 22 tanker launches may be needed, but Elon Musk called that \"way too high\".",
+        "why": "The figure of 12 was tied to the old Artemis III landing plan, and a newer estimate is disputed by Musk.",
+        "sources": [
+          "https://gizmodo.com/nasa-safety-panel-says-a-starship-moon-landing-needs-22-launches-musk-has-a-very-different-number-2000830441",
+          "https://www.theregister.com/a/5304961"
+        ]
+      }
+    ]
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602": {
+    "title": "Dutch court bans sales of Meta's smart glasses",
+    "checked": "2026-12-24T15:36+00:00",
+    "claims": [
+      {
+        "claim": "Headline: an Amsterdam court banned Meta from selling its camera glasses in the Netherlands, effective immediately (24 December)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Penalties of €100,000 a day from 18 January 2027, up to €10 million",
+        "finding": "supported"
+      },
+      {
+        "claim": "Meta disagrees with the ruling and will appeal",
+        "finding": "supported"
+      },
+      {
+        "claim": "Meta may not process recordings of Dutch residents without a legal basis, including for AI training",
+        "finding": "supported"
+      },
+      {
+        "claim": "Claims against EssilorLuxottica were rejected",
+        "finding": "supported"
+      },
+      {
+        "claim": "The court refused the foundations' demand to change glasses already sold; the Consumentenbond says Meta must adjust them",
+        "finding": "supported"
+      },
+      {
+        "claim": "Meta must show in writing by 17 January 2027 how it is complying",
+        "finding": "supported"
+      },
+      {
+        "claim": "On 19 November the AP advised against buying AI camera glasses after studying six models, without naming Meta or calling for a ban",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T15:08+00:00",
+        "section": "What comes next",
+        "old": "Separately, Dutch ministers intend to keep AI glasses out of places such as schools and beaches for a limited time.",
+        "new": "Separately, Dutch ministers have so far held back from a blanket ban on camera glasses. They have argued that current laws already give ways to tackle misuse.",
+        "why": "Reports show the Dutch government has not backed a wide ban, and the temporary plan covering schools and beaches is Norway's.",
+        "sources": [
+          "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland",
+          "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
+          "https://abcnews.com/International/wireStory/privacy-concerns-put-smart-glasses-scrutiny-norway-seeks-136997617"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
+    "title": "SpaceX confirms it limited Starlink in Ukraine over drone use",
+    "checked": "2026-12-24T15:36+00:00",
+    "claims": [
+      {
+        "claim": "Headline: SpaceX confirmed it limited Starlink in Ukraine, citing drone use",
+        "finding": "supported"
+      },
+      {
+        "claim": "The 80mph limit is a cap on Starlink internet speeds",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "SpaceX says it removed the cap on the US Air Force-contract lines but kept it in Russian-occupied areas",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukraine says slow-moving aircraft were in the contract and it had no warning of misuse",
+        "finding": "disputed"
+      },
+      {
+        "claim": "About 3,500 Starshield connections for land and sea use; civilian lines already limited to 35mph",
+        "finding": "supported"
+      },
+      {
+        "claim": "Zelensky said 2,000 interceptor drones were grounded and civilians died during the disruption",
+        "finding": "supported"
+      },
+      {
+        "claim": "Democrats vow to investigate SpaceX and Musk when they control Congress in January",
         "finding": "supported"
       }
     ],
@@ -124,541 +602,56 @@
           "https://www.adn.com/nation-world/2026/10/24/musk-admits-he-was-behind-starlink-speed-restriction-after-service-in-ukraine-is-restored/",
           "https://www.scmp.com/news/world/russia-central-asia/article/3372040/ukraines-starlink-speeds-restored-after-week-frontline-disruption"
         ]
-      }
-    ]
-  },
-  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
-    "title": "US and China extend their trade truce by six months",
-    "checked": "2026-12-24T15:06+00:00",
-    "claims": [
-      {
-        "claim": "Headline and Summary: truce extended six months to 10 July 2027; US announced it on 23 December and China confirmed it on 24 December",
-        "finding": "supported"
       },
       {
-        "claim": "A US official said the extension does not cover export controls",
-        "finding": "supported"
-      },
-      {
-        "claim": "Congress passed the chip bill, with a 331-0 House vote after unanimous Senate approval",
-        "finding": "supported"
-      },
-      {
-        "claim": "Beijing warned it could retaliate over the chip bill",
-        "finding": "supported"
-      },
-      {
-        "claim": "The September extension moved the truce by two months to 10 January 2027",
-        "finding": "supported"
-      },
-      {
-        "claim": "Beijing's own account left out China's agreement to buy US coal",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "The G20 venue was only planned to be Trump National Doral Miami",
-        "finding": "contradicted"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T16:16+08:00",
-        "section": "Background",
-        "old": "As of 22 December, he had not indicated whether he would sign it into law.",
-        "new": "He has warned it could cause a trade war, hinting at a veto, but as of 23 December had not said whether he would sign it.",
-        "why": "Reports on 23 December say Trump signalled a possible veto, so the 22 December position is out of date.",
-        "sources": [
-          "https://www.axios.com/2026/12/23/trump-china-chips-veto",
-          "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
-        ]
-      },
-      {
-        "at": "2026-12-24T16:30+08:00",
-        "section": "What happened",
-        "old": "President Donald Trump said tariffs, which are taxes on imports, would stay at their current levels.",
-        "new": "President Donald Trump said both sides would avoid further escalation on tariffs, which are taxes on imports.",
-        "why": "Reports of Trump's remarks quote him on avoiding further escalation and mentioning some increases, not saying tariffs would stay at current levels.",
-        "sources": [
-          "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
-          "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:06+00:00",
-        "section": "Key facts",
-        "old": "At a September summit, China agreed to buy US coal; Beijing's own account omitted this.",
-        "new": "The White House said China agreed in September to buy at least 10 million tonnes of US coal in both 2027 and 2028.",
-        "why": "China's Commerce Ministry did mention US coal on 28 September, saying tariff cuts would help expand imports, though the reports found show no amount from China.",
-        "sources": [
-          "https://www.spglobal.com/energy/en/news-research/latest-news/metals/092826-china-confirms-tariff-reduction-framework-for-us-coal-imports",
-          "https://www.hellenicshippingnews.com/china-confirms-tariff-reduction-framework-for-us-coal-imports/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:06+00:00",
-        "section": "Key facts",
-        "old": "The G20 summit's planned venue was the Trump National Doral Miami golf club.",
-        "new": "The G20 summit was held on 14 and 15 December at the Trump National Doral Miami golf club.",
-        "why": "The summit has already taken place at this venue, so calling it the planned venue is out of date.",
-        "sources": [
-          "https://www.opb.org/article/2026/12/15/trump-s-g20-puts-himself-at-the-center/",
-          "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
-        ]
-      }
-    ]
-  },
-  "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss": {
-    "title": "Peru landslide kills at least 56 and leaves 60 missing",
-    "checked": "2026-12-24T15:06+00:00",
-    "claims": [
-      {
-        "claim": "Headline: at least 61 dead and 60 missing",
-        "finding": "disputed"
-      },
-      {
-        "claim": "Slide hit the Interoceanic Highway near Chacaneque late on 21 December, sweeping away buses and cars",
-        "finding": "supported"
-      },
-      {
-        "claim": "Government reported 23 dead on Tuesday; regional centre counted 54 dead, 60 injured and 60 missing on Wednesday",
-        "finding": "supported"
-      },
-      {
-        "claim": "President Fujimori called off a planned US visit",
-        "finding": "supported"
-      },
-      {
-        "claim": "Ministers said people tried to cross the slide area by vehicle or on foot",
-        "finding": "supported"
-      },
-      {
-        "claim": "19 homes destroyed and about 2km of highway blocked",
-        "finding": "supported"
-      },
-      {
-        "claim": "Huancavelica slide on 16 December had a final toll of 25",
-        "finding": "supported"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T15:06+00:00",
-        "section": "Headline",
-        "old": "kills at least 61 and leaves 60 missing",
-        "new": "kills at least 56 and leaves 60 missing",
-        "why": "The public prosecutor's office counted 56 dead, while a civil defence report cited by AFP gave 61.",
-        "sources": [
-          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
-          "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:06+00:00",
+        "at": "2026-12-24T15:36+00:00",
         "section": "Summary",
-        "old": "A civil defence report on Wednesday put the toll at 61 dead and 60 missing.",
-        "new": "On Wednesday, prosecutors counted 56 dead and a civil defence report gave 61. Sixty were missing.",
-        "why": "The two latest official counts differ.",
+        "old": "capped Starlink satellite internet speeds in Ukraine at 80mph in October",
+        "new": "in October capped the travel speed of connected Starlink devices in Ukraine at 80mph",
+        "why": "The 80mph limit is on how fast a device can move and stay online, not on internet speed.",
         "sources": [
-          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
-          "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
+          "https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184"
         ]
       },
       {
-        "at": "2026-12-24T15:06+00:00",
-        "section": "What happened",
-        "old": "Later reports gave 61 dead.",
-        "new": "Later on Wednesday, the public prosecutor's office counted 56 dead, while a civil defence report gave 61.",
-        "why": "The story leaves out the prosecutor's office count, which is lower than 61.",
-        "sources": [
-          "https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx",
-          "https://www.yahoo.com/news/world/articles/peru-rescuers-search-60-missing-101354121.html"
-        ]
-      }
-    ]
-  },
-  "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss": {
-    "title": "Russia and Ukraine begin US-brokered Christmas ceasefire",
-    "checked": "2026-12-24T15:07+00:00",
-    "claims": [
-      {
-        "claim": "A US-brokered Christmas ceasefire began late on 23 December (headline)",
-        "finding": "supported"
-      },
-      {
-        "claim": "Russian strikes before the truce killed at least 16",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "Each side accuses the other of breaking the truce",
-        "finding": "supported"
-      },
-      {
-        "claim": "Russia's Defence Ministry reported 346 violations, including 337 drones, 80 drops and nine shellings",
-        "finding": "supported"
-      },
-      {
-        "claim": "Arakhamia said US monitoring had started; Peskov said Russia did not know of it",
-        "finding": "supported"
-      },
-      {
-        "claim": "Account of the 23 December strikes without Russia's response",
-        "finding": "disputed"
-      },
-      {
-        "claim": "1,702 prisoners per side still to be released, with another 1,400 personnel to return",
-        "finding": "contradicted"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "Summary",
-        "old": "killed at least 16 people",
-        "new": "killed at least 17 people",
-        "why": "The Associated Press raised its count from 16 to 17.",
-        "sources": [
-          "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
-          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "What happened",
-        "old": "the Associated Press reported 16, CBS News at least 17,",
-        "new": "the Associated Press and CBS News reported at least 17,",
-        "why": "The Associated Press figure of 16 was replaced by 17.",
-        "sources": [
-          "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
-          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "What happened",
-        "old": "Red Cross and Canadian officials condemned drone strikes on their facilities there.",
-        "new": "Red Cross and Canadian officials condemned drone strikes on their facilities there. Russia's Defence Ministry said its attack hit energy, transport, storage and port sites, ships used by Ukraine's military, and missile and drone factories in Kyiv.",
-        "why": "The story left out Russia's public account of what it attacked.",
-        "sources": [
-          "https://www.usnews.com/news/world/articles/2026-12-23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-          "https://www.spokesman.com/stories/2026/dec/23/russia-mounts-massive-attack-on-kyiv-a-day-before-/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "Key facts",
-        "old": "Trump said the two countries would each release 1,702 prisoners before the holidays, 3,404 in total.",
-        "new": "Trump said each country would release 1,702 prisoners before the holidays; each freed 500 on 15 December and 502 on 16 December.",
-        "why": "Much of the announced exchange had already happened.",
-        "sources": [
-          "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys",
-          "https://en.lb.ua/news/2026/12/24/55980_kushner_1400_more_prisoners_war.html"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "Key facts",
-        "old": "US envoy Jared Kushner said work continued on an exchange that would bring home another 1,400 military personnel.",
-        "new": "US envoy Jared Kushner said work continued on the final phase, 700 from each side, bringing home 1,400 military personnel.",
-        "why": "The 1,400 are the rest of the announced 3,404, not an extra exchange.",
-        "sources": [
-          "https://www.yahoo.com/news/world/articles/us-envoy-kushner-kushner-working-060400970.html",
-          "https://en.lb.ua/news/2026/12/24/55980_kushner_1400_more_prisoners_war.html"
-        ]
-      }
-    ]
-  },
-  "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss": {
-    "title": "Turkey starts process to give up S-400s in F-35 bid",
-    "checked": "2026-12-24T15:07+00:00",
-    "claims": [
-      {
-        "claim": "Turkey has begun transferring its S-400s (headline)",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "The ministry said on 24 December it had started giving up ownership, with no recipient or timetable",
-        "finding": "supported"
-      },
-      {
-        "claim": "Sanctions relief and removal of F-35 legal barriers can proceed together after the transfer",
-        "finding": "supported"
-      },
-      {
-        "claim": "Trump said Turkey agreed to give up the S-400s; Hegseth said the transfer must be verified",
-        "finding": "supported"
-      },
-      {
-        "claim": "On 18 December Güler said Turkey had contacted Indonesia",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "Indonesia denied any decision or plan to buy the systems",
-        "finding": "supported"
-      },
-      {
-        "claim": "Russia confirmed talks and Peskov called the matter sensitive",
-        "finding": "supported"
-      },
-      {
-        "claim": "US law requires certification and a 90-day wait before the F-35 ban can be waived",
-        "finding": "supported"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T15:07+00:00",
+        "at": "2026-12-24T15:36+00:00",
         "section": "Headline",
-        "old": "Turkey begins transferring Russian S-400s in bid for F-35 jets",
-        "new": "Turkey starts process to give up S-400s in F-35 bid",
-        "why": "The ministry announced the start of a process to give up ownership, and no recipient or timetable for moving the systems has been named.",
+        "old": "limited satellite speeds in Ukraine",
+        "new": "limited Starlink in Ukraine",
+        "why": "\"Satellite speeds\" suggests slower satellites or internet, but the limit applies to moving devices.",
         "sources": [
-          "https://www.hurriyetdailynews.com/turkiye-moves-to-give-up-s-400s-in-bid-for-f-35s-230954",
-          "https://www.turkishminute.com/2026/12/24/turkey-confirms-start-of-s-400-transfer-process-in-bid-to-acquire-f-35s/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:07+00:00",
-        "section": "What happened",
-        "old": "On 18 December, Güler said Turkey wanted to part with the systems and had contacted Indonesia.",
-        "new": "On 16 December, President Recep Tayyip Erdoğan said Turkey had held talks with Indonesia. On 18 December, Güler said Turkey wanted to part with the systems, but did not name a new owner.",
-        "why": "Reports say it was Erdoğan who spoke of talks with Indonesia, while Güler gave no details on a buyer.",
-        "sources": [
-          "https://www.thestar.com.my/news/world/2026/12/19/turkey-wants-to-dispose-of-russian-s-400s-defence-minister-says",
-          "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme",
-          "https://www.hurriyetdailynews.com/turkiye-outlines-steps-toward-f-35-return-as-s-400-talks-continue-230760"
-        ]
-      }
-    ]
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602": {
-    "title": "Dutch court orders Meta to stop selling its smart glasses",
-    "checked": "2026-12-24T15:08+00:00",
-    "claims": [
-      {
-        "claim": "Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands (headline)",
-        "finding": "supported"
-      },
-      {
-        "claim": "Fines of €100,000 a day, up to €10 million, from 18 January; Meta will appeal",
-        "finding": "supported"
-      },
-      {
-        "claim": "Court barred AI training on recordings of Dutch residents and rejected the claims against Luxottica",
-        "finding": "supported"
-      },
-      {
-        "claim": "More than 7 million Meta glasses sold in 2025",
-        "finding": "supported"
-      },
-      {
-        "claim": "A German consumer federation is taking legal action over the recording light",
-        "finding": "supported"
-      },
-      {
-        "claim": "Glasses bought in another country may still be used",
-        "finding": "not found"
-      },
-      {
-        "claim": "Dutch ministers intend to keep AI glasses out of schools and beaches for a limited time",
-        "finding": "contradicted"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T15:08+00:00",
-        "section": "What comes next",
-        "old": "Separately, Dutch ministers intend to keep AI glasses out of places such as schools and beaches for a limited time.",
-        "new": "Separately, Dutch ministers have so far held back from a blanket ban on camera glasses. They have argued that current laws already give ways to tackle misuse.",
-        "why": "Reports show the Dutch government has not backed a wide ban, and the temporary plan covering schools and beaches is Norway's.",
-        "sources": [
-          "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland",
-          "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
-          "https://abcnews.com/International/wireStory/privacy-concerns-put-smart-glasses-scrutiny-norway-seeks-136997617"
-        ]
-      }
-    ]
-  },
-  "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use": {
-    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-    "checked": "2026-12-24T15:08+00:00",
-    "claims": [
-      {
-        "claim": "Headline and summary: SpaceX says it capped Starlink speeds at 80mph in October over unauthorised drone use, and Ukraine disputes this",
-        "finding": "supported"
-      },
-      {
-        "claim": "The affected terminals were on Starshield",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "Contract covers about 3,500 connections for land and sea use, not aircraft (SpaceX account)",
-        "finding": "disputed"
-      },
-      {
-        "claim": "Air Force Secretary Meink wrote that SpaceX followed the contract",
-        "finding": "supported"
-      },
-      {
-        "claim": "Service was restored on 24 October after nearly two weeks of disruption",
-        "finding": "supported"
-      },
-      {
-        "claim": "The Pentagon inspector general declined the request from nine senators",
-        "finding": "supported"
-      },
-      {
-        "claim": "Liccardo's bill would pause federal money to SpaceX",
-        "finding": "contradicted"
-      },
-      {
-        "claim": "Zelensky spoke to the BBC on 27 November",
-        "finding": "contradicted"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T15:08+00:00",
-        "section": "What happened",
-        "old": "The terminals affected were on Starshield, the government version of Starlink.",
-        "new": "The reports focused on Starshield, the government version of Starlink. SpaceX now says its speed limit applied to Starlink-based links across Ukraine, including shop-bought terminals.",
-        "why": "SpaceX's 23 December account shows the limit was not confined to Starshield.",
-        "sources": [
-          "https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184",
-          "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
-          "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:08+00:00",
-        "section": "Key facts",
-        "old": "would pause federal money to SpaceX",
-        "new": "would pause new federal money to SpaceX",
-        "why": "The bill freezes new federal funding, not all federal money.",
-        "sources": [
-          "https://rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html",
-          "https://benton.org/node/362352"
-        ]
-      },
-      {
-        "at": "2026-12-24T15:08+00:00",
-        "section": "Background",
-        "old": "On 27 November, Zelensky told the BBC",
-        "new": "In a BBC interview published on 26 November, Zelensky said",
-        "why": "The Kyiv Independent reports that the interview was published on 26 November.",
-        "sources": [
-          "https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/"
-        ]
-      }
-    ]
-  },
-  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": {
-    "title": "SpaceX safely returns both stages of its Starship rocket",
-    "checked": "2026-12-24T15:07+00:00",
-    "claims": [
-      {
-        "claim": "Headline: both Starship stages were recovered from one flight for the first time",
-        "finding": "supported"
-      },
-      {
-        "claim": "Booster caught on 21 December and ship on 22 December, about 22.5 hours after launch",
-        "finding": "supported"
-      },
-      {
-        "claim": "Ship released 24 new Starlink satellites",
-        "finding": "supported"
-      },
-      {
-        "claim": "Musk said both parts were in good shape and would fly again; Isaacman's quote and attendance",
-        "finding": "supported"
-      },
-      {
-        "claim": "On the November flight the ship was caught and the booster was lost over the Gulf after a fuel problem",
-        "finding": "supported"
-      },
-      {
-        "claim": "Safety panel estimate of about 22 refuelling launches, which Musk disputed with six to eight",
-        "finding": "supported"
-      },
-      {
-        "claim": "Artemis III is an Earth-orbit docking test in 2027; a crewed landing is on Artemis IV as soon as 2028",
-        "finding": "supported"
-      },
-      {
-        "claim": "First Florida launch in early 2027 and a fuel transfer test in 2027",
-        "finding": "supported"
-      }
-    ],
-    "changes": [
-      {
-        "at": "2026-12-24T16:13+08:00",
-        "section": "Background",
-        "old": "but the upper stage had made soft landings in the ocean.",
-        "new": "and had first caught an upper stage on 14 November. That was on Flight 15, when the booster was lost.",
-        "why": "The tower had already caught a Starship upper stage on Flight 15.",
-        "sources": [
-          "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
-          "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt"
-        ]
-      },
-      {
-        "at": "2026-12-24T16:13+08:00",
-        "section": "Why it matters",
-        "old": "between lunar orbit and the Moon's surface on its Artemis III and IV missions.",
-        "new": "between lunar orbit and the Moon's surface. Artemis III, in 2027, is now a test in Earth orbit, and the first landing is planned for Artemis IV in 2028, using a SpaceX or Blue Origin lander.",
-        "why": "NASA changed its plan in 2026: Artemis III will not land, and the lander for Artemis IV has not been chosen.",
-        "sources": [
-          "https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/",
-          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
-        ]
-      },
-      {
-        "at": "2026-12-24T16:13+08:00",
-        "section": "Why it matters",
-        "old": "SpaceX has estimated that for Artemis III, this lander would need to be refueled in space up to 12 times, Space.com reported, so much work remains.",
-        "new": "Much work remains, because a Moon landing requires refueling in space. A NASA safety panel member has estimated that about 22 tanker launches may be needed, but Elon Musk called that \"way too high\".",
-        "why": "The figure of 12 was tied to the old Artemis III landing plan, and a newer estimate is disputed by Musk.",
-        "sources": [
-          "https://gizmodo.com/nasa-safety-panel-says-a-starship-moon-landing-needs-22-launches-musk-has-a-very-different-number-2000830441",
-          "https://www.theregister.com/a/5304961"
+          "https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184"
         ]
       }
     ]
   },
   "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/": {
-    "title": "ProPublica traces crypto money to wallets it links to the Trumps",
-    "checked": "2026-12-24T15:08+00:00",
+    "title": "ProPublica links $366 million in crypto payments to Trump family",
+    "checked": "2026-12-24T15:36+00:00",
     "claims": [
       {
-        "claim": "Headline and Summary: ProPublica traced $366 million, over $256 million of it to Trump, to wallets it links to the family; ownership is not proven",
+        "claim": "Headline: ProPublica links $366 million in crypto payments to Trump family",
         "finding": "supported"
       },
       {
-        "claim": "ProPublica reported this on 23 December",
+        "claim": "ProPublica published the report on 23 December",
         "finding": "contradicted"
       },
       {
-        "claim": "Trump, his sons and the White House did not answer ProPublica; World Liberty would not discuss the wallets",
+        "claim": "Wallet ownership is not certain",
         "finding": "supported"
       },
       {
-        "claim": "Eric Trump encouraged buying ether hours after the February payment (company's answer missing)",
+        "claim": "Trump has denied any conflict of interest or wrongdoing",
         "finding": "supported"
       },
       {
-        "claim": "Trump disclosed over $1.4 billion in crypto income, including $635 million from meme coins, and said there was nothing illegal",
+        "claim": "World Liberty launched in 2024, co-founded by Trump and his sons, to sell tokens with limited voting rights",
         "finding": "supported"
       },
       {
-        "claim": "WLFI holders lost about $1.84 billion on paper",
-        "finding": "supported"
-      },
-      {
-        "claim": "The SEC paused the Justin Sun case in February 2025 (later outcome missing)",
-        "finding": "supported"
-      },
-      {
-        "claim": "The Tahnoon-backed stake was donated to a US charitable trust, and the UAE said it encouraged the move",
-        "finding": "supported"
+        "claim": "Trump's financial disclosure showed earnings from the firm but not exactly who paid or when",
+        "finding": "not found"
       }
     ],
     "changes": [
@@ -716,54 +709,65 @@
           "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496",
           "https://www.bloomberg.com/news/articles/2026-03-05/sec-ends-case-against-crypto-billionaire-justin-sun"
         ]
+      },
+      {
+        "at": "2026-12-24T15:36+00:00",
+        "section": "Summary",
+        "old": "on 23 December",
+        "new": "on 22 December",
+        "why": "Coverage of the report dates its publication to 22 December, including a republished copy on Gizmodo.",
+        "sources": [
+          "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771",
+          "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+        ]
       }
     ]
   },
   "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
-    "title": "SpaceX cleared to launch up to 1 million data center satellites",
-    "checked": "2026-12-24T15:08+00:00",
+    "title": "US approves SpaceX plan for up to 1 million data satellites",
+    "checked": "2026-12-24T15:36+00:00",
     "claims": [
       {
-        "claim": "Headline and Summary: the FCC approved up to 1 million SpaceX data centre satellites on 25 November",
+        "claim": "The FCC Space Bureau approved, with conditions, up to 1 million SpaceX data center satellites on 25 November (headline)",
         "finding": "supported"
       },
       {
-        "claim": "The debris plan is accepted only below 600 km and not yet for higher orbits",
+        "claim": "Above 600 km, a final debris plan is needed, and the decision on the disposal rule was postponed",
         "finding": "supported"
       },
       {
-        "claim": "SpaceX must have a first satellite by November 2033, then 100,000 by 2035 and 500,000 by 2038",
+        "claim": "Petitions from Amazon's satellite unit, Viasat and the American Astronomical Society were denied",
         "finding": "supported"
       },
       {
-        "claim": "1 million satellites are required by 2040",
+        "claim": "Deployment deadlines in 2033, 2035, 2038 and 2040",
         "finding": "supported"
       },
       {
-        "claim": "Amazon's satellite business, Viasat and the American Astronomical Society opposed the application",
+        "claim": "SpaceX says Starmind will reduce harmful interference with astronomy and science missions",
         "finding": "supported"
       },
       {
-        "claim": "SpaceX told the FCC that Starmind would reduce harmful interference with astronomy and science missions",
+        "claim": "ESO estimates: up to 10% of pixels lost and a limit of 100,000 faint satellites",
         "finding": "supported"
       },
       {
-        "claim": "DarkSky, Environment America and PEER, represented by Earthjustice, asked the FCC to reconsider",
-        "finding": "supported"
-      },
-      {
-        "claim": "About 17,000 active satellites are in orbit, about 65% of them SpaceX's",
-        "finding": "supported"
-      },
-      {
-        "claim": "Musk expects AI satellite launches to start in late 2027, with significant numbers in 2028",
-        "finding": "supported"
-      },
-      {
-        "claim": "Hainaut estimates serious harm to ground-based astronomy begins at about 100,000 satellites",
-        "finding": "not found"
+        "claim": "The decision can still be challenged through requests for review, with no challenge mentioned",
+        "finding": "contradicted"
       }
     ],
-    "changes": []
+    "changes": [
+      {
+        "at": "2026-12-24T15:36+00:00",
+        "section": "What comes next",
+        "old": "it can still be challenged through requests for review.",
+        "new": "it can still be challenged. DarkSky International, Environment America and the group PEER have already asked the FCC to reconsider, saying environmental and health effects were not studied.",
+        "why": "A request to reconsider the approval has already been filed, which the story does not say.",
+        "sources": [
+          "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+          "https://peer.org/groups-call-on-fcc-reconsider-approval-for-spacex-one-million-data-centers/"
+        ]
+      }
+    ]
   }
 }

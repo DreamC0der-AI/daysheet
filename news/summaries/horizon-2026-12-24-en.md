@@ -5,152 +5,79 @@
 ---
 
 **World**
-1. [SpaceX says it limited Ukraine&\#x27;s satellite service over drone use](#item-world-news-1) ⭐️ 7.0/10
-2. [US and China extend their trade truce by six months](#item-world-news-2) ⭐️ 7.0/10
-3. [Peru landslide kills at least 56 and leaves 60 missing](#item-world-news-3) ⭐️ 7.0/10
-4. [Russia and Ukraine begin US-brokered Christmas ceasefire](#item-world-news-4) ⭐️ 7.0/10
-5. [Turkey starts process to give up S-400s in F-35 bid](#item-world-news-5) ⭐️ 7.0/10
+1. [US and China extend trade truce by six months](#item-world-news-1) ⭐️ 8.0/10
+2. [Russia and Ukraine begin 48-hour Christmas ceasefire after deadly strikes](#item-world-news-2) ⭐️ 8.0/10
+3. [Landslide in southern Peru kills at least 54; 60 missing](#item-world-news-3) ⭐️ 7.0/10
+4. [Turkiye starts transferring ownership of its Russian S-400 missile systems](#item-world-news-4) ⭐️ 7.0/10
+5. [Suicide bomber kills at least 27 at Pakistan funeral](#item-world-news-5) ⭐️ 7.0/10
 
 **Tech**
-1. [Dutch court orders Meta to stop selling its smart glasses](#item-tech-news-1) ⭐️ 8.0/10
-2. [SpaceX says it slowed Starlink in Ukraine over unauthorised drone use](#item-tech-news-2) ⭐️ 8.0/10
-3. [SpaceX safely returns both stages of its Starship rocket](#item-tech-news-3) ⭐️ 8.0/10
-4. [ProPublica traces crypto money to wallets it links to the Trumps](#item-tech-news-4) ⭐️ 7.5/10
-5. [SpaceX cleared to launch up to 1 million data center satellites](#item-tech-news-5) ⭐️ 7.5/10
+1. [SpaceX safely returns both Starship stages in step toward reuse](#item-tech-news-1) ⭐️ 8.5/10
+2. [Dutch court bans sales of Meta&\#x27;s smart glasses](#item-tech-news-2) ⭐️ 8.0/10
+3. [SpaceX confirms it limited Starlink in Ukraine over drone use](#item-tech-news-3) ⭐️ 8.0/10
+4. [ProPublica links $366 million in crypto payments to Trump family](#item-tech-news-4) ⭐️ 7.5/10
+5. [US approves SpaceX plan for up to 1 million data satellites](#item-tech-news-5) ⭐️ 7.5/10
 
 ---
 
 ## World
 
 <a id="item-world-news-1"></a>
-### [SpaceX says it limited Ukraine&\#x27;s satellite service over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+### [US and China extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
 
-SpaceX said on 23 December that in October it limited moving Starlink devices in Ukraine to 80mph \(129km/h\), alleging unauthorised drone use. Ukraine disputes this, saying the contract allowed such drones.
-
-rss · BBC World · Dec 24, 12:52
-
-**「What happened」** Problems began overnight on 13-14 October, Fortune reported. Ukrainian drones lost their satellite link above a certain speed. President Volodymyr Zelensky said the cap was 100mph. On 18 October he told US television network NBC that it was a message from the American government.
-
-Elon Musk, who owns SpaceX, US President Donald Trump and Secretary of State Marco Rubio each denied responsibility. On 24 October, however, Musk acknowledged that SpaceX had slowed the service. He argued that Ukraine had broken Starlink&\#x27;s terms of service by using it for deadly attack drones.
-
-In its 23 December statement, SpaceX said it set an 80mph default limit after learning in mid-October of possible drone warfare use. It alleged extensive unauthorised use, mostly through Starlink Mini devices bought in shops. It also said the US Air Force had confirmed that the limits fit the contract.
-
-SpaceX said it quickly lifted the cap on Air Force-managed connections in Ukrainian-controlled territory, to protect civilians. It said this went beyond what the contract required. The cap remains in Russian-controlled areas, to stop attack drones.
-
-Denys Sienik, who heads Ukraine&\#x27;s embassy in Washington as chargé d&\#x27;affaires, rejected SpaceX&\#x27;s account. He said the contract provided for low-speed flying craft. Kyiv, he said, had received no warning of misuse before the limits began. He also said restrictions remain in place.
-
-SpaceX&\#x27;s statement does not say who decided on the limit. The Wall Street Journal reported in October that Musk had ordered it. SpaceX said it has briefed members of both houses of the US Congress.
-
-**「Key facts」** The US Air Force contracted about 3,500 mobile Starshield connections for Ukraine, SpaceX said.
-
-Civilian services already limited to 35mph \(56km/h\) had only minor changes, according to SpaceX.
-
-The cap concerns how fast a device can travel while connected, not internet download speed.
-
-In late October, the Pentagon&\#x27;s internal watchdog declined a request from both parties to investigate.
-
-**「Why it matters」** Zelensky has said the limits hamper the drones that intercept Russian attack drones, putting lives and energy sites at risk in winter. Sienik said the restrictions coincided with a major rise in Russian air attacks.
-
-The case also raises questions about a private company&\#x27;s power over military operations. US Representative Sam Liccardo, a Democrat, argued that a company acting in a partisan or arbitrary way cannot be trusted with critical national security work.
-
-**「Background」** Starlink provides internet from satellites. Ukraine has relied on it, and on the military version, Starshield, since Russia&\#x27;s full-scale invasion in 2022.
-
-In February 2026, SpaceX and Ukraine&\#x27;s defence ministry worked to block Russian forces from using Starlink.
-
-In mid-October, Zelensky said the new restriction had been only partly lifted, despite earlier signs that service was fully restored. Democratic senators have since urged Musk to keep all records about the restrictions.
-
-Todd Harrison, a military space analyst at the American Enterprise Institute, a Washington research group, said SpaceX&\#x27;s statement suggests it suddenly chose in October to enforce the contract&\#x27;s limits.
-
-**「What comes next」** Democrats are due to take control of both houses of the US Congress in January. They have signalled they may investigate the disruption to Ukraine&\#x27;s service.
-
-**「Still unclear」** Ukraine reported a 100mph cap, while SpaceX describes an 80mph default. The two sides disagree on what the contract allows. It is not known who ordered the limit, or when it might be fully removed.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://fortune.com/2026/10/19/ukraine-starlink-starshield-drone-speed-limit-musk-trump/">Ukraine’s drones lose their Starlink link above 100 mph. Musk, Rubio, and Trump all say it wasn’t them</a></li>
-<li><a href="https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/">SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use</a></li>
-<li><a href="https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html">SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits</a></li>
-<li><a href="https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/">SpaceX Confirms It Slowed Ukraine’s Starlink Access - Via Satellite</a></li>
-<li><a href="https://thenextweb.com/news/spacex-starlink-ukraine-speed-cap-drones">SpaceX says it set the Starlink speed cap that cut off Ukraine’s drones</a></li>
-<li><a href="https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink">SpaceX admits to throttling Ukraine&#x27;s Starlink, hampering its defenses</a></li>
-<li><a href="https://english.nv.ua/nation/spacex-confirms-it-restricted-ukraine-s-starshield-access-50670653.html">SpaceX confirms it restricted Ukraine&#x27;s Starshield access / The New Voice of Ukraine</a></li>
-<li><a href="https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/">SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations - Breaking Defense</a></li>
-<li><a href="https://itc.ua/ua/novini/spacex-obmezhennia-starlink/">«Не для дронів»: SpaceX пояснила обмеження Starlink в Україні</a></li>
-<li><a href="https://www.washingtonpost.com/business/2026/10/28/starlink-ukraine-russia-trump-musk-pentagon-investigation/d142c898-d323-11f1-9931-2a41b76fc976_story.html">Pentagon watchdog tells lawmakers it won&#x27;t investigate Starlink slowdowns to Ukraine - The Washington Post</a></li>
-<li><a href="https://www.axios.com/2026/10/17/zelensky-starlink-elon-musk-trump">Zelensky says Musk-owned satellite system still restricted in Ukraine</a></li>
-<li><a href="https://unn.ua/en/news/the-ukrainian-side-responded-to-spacexs-statement-about-limiting-starlink-speeds">The Ukrainian side responded to SpaceX&#x27;s statement about limiting Starlink speeds</a></li>
-<li><a href="https://euronews.com/2026/02/02/musks-spacex-and-ukraines-defence-ministry-to-block-russias-use-of-starlink">Newsletter Newsletters Events Events Podcasts Videos Africanews</a></li>
-<li><a href="https://www.rte.ie/news/2026/1224/1603979-spacex-starlink-ukraine/">SpaceX confirms limiting Starlink in Ukraine</a></li>
-<li><a href="https://www.adn.com/nation-world/2026/10/24/musk-admits-he-was-behind-starlink-speed-restriction-after-service-in-ukraine-is-restored/">musk admits he was behind starlink speed restriction after service in ukraine is restored</a></li>
-<li><a href="https://www.scmp.com/news/world/russia-central-asia/article/3372040/ukraines-starlink-speeds-restored-after-week-frontline-disruption">Musk admits he throttled Ukraine’s Starlink speeds, as access is restored</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Russia-Ukraine war`, `#SpaceX`, `#Starlink and Starshield`, `#drone warfare`, `#military satellite communications`
-
----
-
-<a id="item-world-news-2"></a>
-### [US and China extend their trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-The United States and China have agreed to extend their trade truce by six months, to 10 July 2027. Washington announced the deal on 23 December, and Beijing confirmed it a day later.
+The US and China will extend their trade truce by six months, to 10 July 2027. Washington announced the deal on 23 December and Beijing confirmed it on 24 December.
 
 rss · BBC World · Dec 24, 14:25
 
-**「What happened」** Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the extension on Wednesday, 23 December. Bessent said it would avoid unnecessary disruption to the economy. President Donald Trump credited his strong relationship with Chinese leader Xi Jinping and said the deal prevented tariffs, which are taxes on imports, from rising further.
+**「What happened」** Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension in a joint statement on 23 December. The truce had been due to end on 10 January 2027.
 
-China&\#x27;s Commerce Ministry confirmed the agreement on Thursday. It said the extension would add certainty and stability to trade between the two countries. Each government will publish formal notices under its own procedures, and the two sides will keep talking.
+China&\#x27;s Commerce Ministry confirmed the agreement the next day. It said the move matched what people in both countries expected, and would add certainty and stability to their economic ties and the world economy. It also said it expects talks to continue.
 
-Current tariffs stay in place. Washington also expects China to keep supplying rare earths, a group of metals needed for many high-tech products, and other key materials. However, a US official told the Reuters news agency that the extension does not cover export controls, which are limits on what can be sold abroad.
+The extension keeps in place an arrangement under which the US has held tariffs lower, while China has paused some limits on exports of rare earths. These are metals needed to make many high-tech products. China also agreed to resume buying US soybeans.
 
-That matters because of a fight over computer chips. Days before the announcement, Congress passed a bill to tighten limits on sales of advanced artificial intelligence \(AI\) chips and chipmaking tools to China. The Senate approved it unanimously, and the House backed it 331-0.
+The deal does not settle a fight over technology. Congress has passed a bill to tighten controls on sales of advanced computer chips and chipmaking equipment to China. According to a US official quoted by Reuters, rules on what can be exported are not part of the new agreement. The official also said the argument over chips played no part in the decision to extend.
 
-Beijing has warned it could retaliate, which could upset the truce. Trump has not committed to signing the bill. Asked about it before the truce announcement, he said: &quot;We&\#x27;ll see, I&\#x27;m looking at it now.&quot; He has also warned that it could push stock prices down substantially.
+China strongly opposes the bill. Its Commerce Ministry warned that China would &quot;resolutely take countermeasures&quot; if the US continued to act on its own. It did not say what those steps would be.
 
-**「Key facts」** The extension applies to arrangements reached in trade talks in Kuala Lumpur, Malaysia.
+President Donald Trump has not committed to signing the bill. &quot;We&\#x27;ll see, I&\#x27;m looking at it now,&quot; he said.
 
-Trump and Xi met before the announcement at the G20 summit of major economies in Florida.
+**「Key facts」** The chip bill is formally named the Export Controls Modernization Act of 2026.
 
-The G20 summit was held on 14 and 15 December at the Trump National Doral Miami golf club.
+The House of Representatives passed the bill by 331 votes to 0.
 
-The White House said China agreed in September to buy at least 10 million tonnes of US coal in both 2027 and 2028.
+No senator opposed the bill when the Senate approved it.
 
-**「Why it matters」** The truce affects companies that trade between the world&\#x27;s two largest economies, including manufacturers that rely on Chinese rare earths. American farmers also have a stake, because the original deal included Chinese promises to buy US soybeans.
+The bill would raise the maximum fixed civil fine for export control violations from $300,000 to $1.2 million.
 
-Wendy Cutler of the Asia Society Policy Institute, a research group, said the extension was longer than expected. But she cautioned against assuming that trade tensions will not grow in 2027, pointing to action on China in Congress.
+**「Why it matters」** The truce affects businesses that trade between the world&\#x27;s two largest economies, including US soybean farmers and manufacturers that need Chinese rare earths. Greer said in mid-December that US companies had reported some better access to rare earths, but that more progress was needed.
 
-**「Background」** A trade war between the two countries had pushed US tariffs on Chinese goods as high as 145%. Trump and Xi eased it with a one-year truce agreed in Busan, South Korea, in October 2025. It kept tariffs lower and eased export limits, including China&\#x27;s limits on rare earths.
+Wendy Cutler of the Asia Society Policy Institute, a research group, said the extension was longer than expected. But she warned that it does not mean trade tensions will not rise in 2027.
 
-At their Washington summit in September 2026, the leaders extended the truce by two months, to 10 January 2027.
+**「Background」** In early 2025, a trade war pushed US tariffs, or taxes on imports, on some Chinese goods as high as 145%. China hit back, including with limits on rare earth exports.
 
-In mid-December, Greer indicated he preferred another short extension, to make sure China kept its promises. On 17 December, China&\#x27;s Commerce Ministry said both sides would work to extend the truce, but gave no length.
+In October 2025, Trump and Chinese leader Xi Jinping met in Busan, South Korea, and agreed a one-year truce. It was due to end on 10 November 2026.
 
-**「What comes next」** Both governments are due to publish formal notices on the extension, with no date announced. Trump has yet to decide on the chip bill. The truce now expires on 10 July 2027.
+In September 2026, the two sides extended it by two months, to 10 January 2027. On 17 December, China&\#x27;s Commerce Ministry said both countries would work on a further extension, but gave no length.
 
-**「Still unclear」** It is not known whether Trump will sign the chip bill, or exactly how China would respond if it became law. It is also unclear whether the two sides can reach a broader, lasting trade deal.
+**「What comes next」** Trump must decide what to do about the chip bill. China says it expects to keep talking with the US through their channel for trade discussions. The extended truce runs until 10 July 2027.
+
+**「Still unclear」** It is not known whether Trump will sign the chip bill, what countermeasures China might take, or whether the two sides can reach a longer-lasting trade deal.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce">U.S. and China agree to extend their trade truce for 6 months until July</a></li>
-<li><a href="https://www.bastillepost.com/hongkong/article/17460831-%E5%95%86%E5%8B%99%E9%83%A8%EF%BC%9A%E4%B8%AD%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%BB%B6%E9%95%B7%E5%85%AD%E5%80%8B%E6%9C%88%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%8810%E6%97%A5">商務部：中美貿易休戰延長六個月至明年7月10日</a></li>
-<li><a href="https://euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions">US and China extend trade truce until July 2027 despite tensions over chip restrictions</a></li>
-<li><a href="https://uk.news.yahoo.com/us-china-extend-trade-truce-081749614.html">US and China extend trade truce by six months amid fresh tensions over AI chip curbs - Yahoo News UK</a></li>
-<li><a href="https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html">Trump leaves open whether he’ll sign AI chip export control bill</a></li>
-<li><a href="https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847">House passes AI chip export restrictions, sending bill to Trump’s desk</a></li>
-<li><a href="https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/">Trump warns chip export bill could drive stocks down &#x27;substantially&#x27;</a></li>
-<li><a href="https://english.news.cn/20261224/08e74f77414247d8bba0c2718f45990f/c.html">China, U.S. agree to extend Kuala Lumpur economic and trade arrangement to July 2027-Xinhua</a></li>
 <li><a href="https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346">US says China trade truce extended for six months under Busan agreement - ABC News</a></li>
-<li><a href="https://www.adn.com/nation-world/2026/09/26/china-and-us-agree-to-establish-ai-safety-channel-and-continue-trade-and-military-talks/">china and us agree to establish ai safety channel and continue trade and military talks</a></li>
-<li><a href="https://www.france24.com/en/americas/20251026-us-china-agree-trade-framework-rare-earths-soybeans">US and China agree on trade framework for rare earths, soybeans - France 24</a></li>
-<li><a href="https://www.cnbc.com/2025/10/26/trump-china-trade-tariffs.html">U.S. and China talks sketch out rare earths, tariff pause for Trump and Xi to consider</a></li>
-<li><a href="https://www.voachinese.com/a/china-said-will-work-with-us-to-extend-trade-truce-20261217/8237112.html">特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期</a></li>
-<li><a href="https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html">China and US will work to extend trade truce, Chinese ministry says</a></li>
-<li><a href="https://finance.yahoo.com/economy/policy/articles/trump-xi-buy-time-trade-090044159.html">Trump and Xi Buy Time on Trade With Neither Able to Afford a Fight</a></li>
-<li><a href="https://www.spglobal.com/energy/en/news-research/latest-news/metals/092826-china-confirms-tariff-reduction-framework-for-us-coal-imports">Coal, Metals &amp; Mining, Metallurgical Coal, Thermal Coal, Ferrous</a></li>
-<li><a href="https://www.hellenicshippingnews.com/china-confirms-tariff-reduction-framework-for-us-coal-imports/">China confirms tariff-reduction framework for US coal imports</a></li>
-<li><a href="https://www.opb.org/article/2026/12/15/trump-s-g20-puts-himself-at-the-center/">Trump puts himself at the center of G20 in Miami</a></li>
-<li><a href="https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again">G20 Miami 2026</a></li>
+<li><a href="https://www.wisn.com/article/us-china-tariff-truce-extended-until-2027/74785538">China’s Commerce Ministry confirms China-US trade truce will extend for 6 months until July</a></li>
+<li><a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html">U.S., China extend trade truce by six months as Trump weighs AI chip export bill</a></li>
+<li><a href="https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html">Trump leaves open whether he’ll sign AI chip export control bill</a></li>
+<li><a href="https://en.sedaily.com/world/2026/12/21/china-warns-of-resolute-measures-over-us-chip-export-curbs">China Warns of &quot;Resolute Measures&quot; Over U.S. Chip Export Curbs - Seoul Economic Daily</a></li>
+<li><a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill that Congress passed unanimously - ABC News</a></li>
+<li><a href="https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/">Congress passes bill that tightens chip export controls</a></li>
+<li><a href="https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature">US Congress passes sweeping chip export controls targeting China, pending Trump’s signature</a></li>
+<li><a href="https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce">U.S. and China agree to extend their trade truce for 6 months until July</a></li>
+<li><a href="https://www.usnews.com/news/world/articles/2026-12-15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner">US Trade Chief Eyes Short-Term China Truce Extension Ahead of Trump-Xi Dinner</a></li>
+<li><a href="https://www.aljazeera.com/news/2025/10/30/trump-xi-meeting-in-busan-key-takeaways-from-the-summit">Trump-Xi meeting in Busan: Key takeaways from the summit</a></li>
+<li><a href="https://english.news.cn/20261217/7ee7b2ddadd341a0be8b6c664efeb4bd/c.html">China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations-Xinhua</a></li>
+<li><a href="https://www.kennedy.senate.gov/2026/12/22/kennedy-provision-to-strengthen-export-control-penalties-heads-to-president-trump/">Kennedy Provision to Strengthen Export Control Penalties Heads to President Trump - U.S. Senator John Kennedy</a></li>
 
 </ul>
 </details>
@@ -159,62 +86,131 @@ In mid-December, Greer indicated he preferred another short extension, to make s
 
 ---
 
-<a id="item-world-news-3"></a>
-### [Peru landslide kills at least 56 and leaves 60 missing](https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+<a id="item-world-news-2"></a>
+### [Russia and Ukraine begin 48-hour Christmas ceasefire after deadly strikes](https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes) ⭐️ 8.0/10
 
-A landslide buried vehicles on a highway in southeastern Peru late on Monday 21 December. On Wednesday, prosecutors counted 56 dead and a civil defence report gave 61. Sixty were missing.
+A US-brokered 48-hour truce between Russia and Ukraine began late on 23 December, hours after Russian strikes killed at least 17 people. By 24 December, each side accused the other of breaking it.
+
+rss · France 24 · Dec 23, 23:38
+
+**「What happened」** Russia launched a heavy missile and drone attack on Ukraine before the pause. Kyiv, Zaporizhzhia and the Dnipropetrovsk region were hit. Death counts differ: the Associated Press reported 17, CBS News at least 17 and Al Jazeera at least 20. The dead included a mother and her daughters, aged 11 and 13.
+
+Russia&\#x27;s Defence Ministry called it a &quot;massive strike&quot;. It said the targets included energy, transport, storage and port sites, and Ukraine&\#x27;s military industry.
+
+The truce began at 11:01 p.m. Kyiv time on Wednesday, 23 December. Long-range air attacks appeared to stop. President Volodymyr Zelensky said there had been no missile strikes, aerial bombs or mass drone attacks since 24 December began.
+
+Fighting did not fully stop. Zelensky accused Russia of using drones, artillery and small arms, causing deaths and injuries. He said almost all violations were at the front line or in nearby communities. Ukraine&\#x27;s military reported more than 100.
+
+Russia&\#x27;s Defence Ministry accused Ukraine of 346 violations, mostly involving drones. It said Russian forces were strictly observing the truce. Kremlin spokesman Dmitry Peskov warned of an immediate, large-scale response if Ukraine tried to wreck it.
+
+Russian regional governors also reported that Ukrainian drones killed two people and injured six in the Rostov and Bryansk regions overnight.
+
+Zelensky wants the three planned pauses joined into one longer truce, and European leaders backed him. Peskov said only the three pauses had been agreed.
+
+**「Key facts」** The first truce is due to end at 11:01 p.m. Kyiv time on Christmas Day.
+
+Russia counted 337 drone launches, 80 munitions drops and nine artillery or mortar attacks.
+
+The United States has started a truce monitoring system run through its European Command, Ukrainian officials say.
+
+US Secretary of State Marco Rubio credited President Donald Trump&\#x27;s leadership for the pause.
+
+**「Why it matters」** The pause offers people in Ukraine and Russia a chance of relief from long-range attacks over the holidays. People near the front remain at risk, according to Zelensky&\#x27;s account of continued fire there.
+
+Trump called the truce an important step toward peace. European leaders want more: a full, continuous ceasefire from 24 December to 8 January that could then be extended. Al Jazeera noted that similar short pauses in this war have quickly fallen apart.
+
+**「Background」** The war began with Russia&\#x27;s full-scale invasion of Ukraine nearly five years ago.
+
+Around 11 December, Trump said after a phone call that Russian President Vladimir Putin had agreed to holiday pauses. The Kremlin said Putin had put the idea forward. Ukraine backed the proposal.
+
+Earlier short truces did not fully hold. During an Easter pause in April 2026, each side reported about 2,000 or more violations.
+
+The last of the new pauses covers Orthodox Christmas, which falls on 7 January. This is the date of Christmas in the calendar used by a number of Orthodox churches.
+
+**「What comes next」** A second pause is planned from 31 December to 2 January, and a third from 6 to 8 January. Zelensky said Ukraine will give the monitors its evidence of Russian violations.
+
+**「Still unclear」** Neither side&\#x27;s violation claims have been independently confirmed. Peskov said Russia was not aware of the US monitoring system. The final death toll from the strikes before the truce is also uncertain.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.local10.com/business/2026/12/23/death-toll-in-hourslong-russian-barrage-on-ukraine-reaches-16/">An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine</a></li>
+<li><a href="https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/">Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins - CBS News</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire">Russian strikes kill at least 20 across Ukraine before Christmas ceasefire</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes">Ukraine’s Zelenskyy calls for truce extension as Russia reports violations</a></li>
+<li><a href="https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire">Russia and Ukraine accuse each other of violating Christmas ceasefire</a></li>
+<li><a href="https://armyinform.com.ua/2026/12/24/zdebilshogo-peremyr%E2%80%99ya-dotrymuyutsya-porushennya-zafiksovani-na-pryfrontovyh-terytoriyah-%E2%80%94-prezydent/">Здебільшого перемир’я дотримуються, порушення зафіксовані на прифронтових територіях — Президент</a></li>
+<li><a href="https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609">Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect — The Moscow Times</a></li>
+<li><a href="https://www.inquirer.com/news/nation-world/russia-ukraine-christmas-truce-us-20261224.html">A U.S.-brokered Christmas truce between Russia and Ukraine is holding</a></li>
+<li><a href="https://news.rambler.ru/army/57660560-minoborony-vsu-narushili-peremirie-346-raz-s-polunochi/">Минобороны: ВСУ нарушили перемирие 346 раз с полуночи - Рамблер/новости</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold">Russia-Ukraine ceasefire begins. History suggests these deals rarely hold</a></li>
+<li><a href="https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors">Live: EU, European leaders back Ukraine&#x27;s call for continuous truce until January 8 - France 24</a></li>
+<li><a href="https://www.upi.com/Top_News/US/2026/12/12/trump-putin-holiday-ceasefire/3581797094655/">Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - UPI.com</a></li>
+<li><a href="https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291">Trump says Putin agreed to holiday ceasefire in Ukraine - ABC News</a></li>
+<li><a href="https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/">Zelensky, Trump hold phone call following holiday ceasefire announcement, US leader invited to Ukraine</a></li>
+<li><a href="https://www.koreatimes.co.kr/world/20261224/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine">An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - The Korea Times</a></li>
+<li><a href="https://spectrumlocalnews.com/us/snplus/international/2026/12/24/russia-ukraine-christmas-eve-eve-ceasefire">Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Russia-Ukraine war`, `#Christmas ceasefire`, `#Missile and drone strikes`, `#Civilian casualties`
+
+---
+
+<a id="item-world-news-3"></a>
+### [Landslide in southern Peru kills at least 54; 60 missing](https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+
+A mudslide swept vehicles off a highway in Peru&\#x27;s Puno region on 21 December. AFP, citing civil defence, reports 61 dead and 60 missing; China&\#x27;s CGTN, citing the regional emergency centre, reports 54 dead.
 
 rss · BBC World · Dec 24, 13:07
 
-**「What happened」** At about 11pm on Monday, after heavy rain, mud and rocks poured across the Interoceanic Highway. The site is near Chacaneque village, in the San Gabán district of the Puno region. The slide swept away two passenger buses, five cars and a minivan. Many travellers were going home for Christmas.
+**「What happened」** Late on Monday 21 December, a mass of mud and rock came down on the Interoceanic Highway near San Gabán, in southern Peru. It hit two long-distance buses, five private cars and a minivan.
 
-The count of victims rose quickly as rescuers dug. On Tuesday, the government reported 23 dead. By Wednesday morning, Puno&\#x27;s regional emergency centre counted 54 dead, 60 injured and 60 missing. Later on Wednesday, the public prosecutor&\#x27;s office counted 56 dead, while a civil defence report gave 61. San Gabán&\#x27;s mayor, Antonio Escobar Leonardo, also gave that figure, warned it could rise and asked for urgent help.
+The count of victims rose quickly. Early reports on 22 December spoke of at least 23 dead. By 23 December, Puno&\#x27;s regional emergency centre reported 54. A civil defence report seen by the AFP news agency then gave 61 dead and 60 missing. However, a 24 December report by China&\#x27;s CGTN still gave the regional centre&\#x27;s figure of 54 dead.
 
-Rescuers and relatives have been searching through mud, rock and crushed vehicles. The government sent 115 military rescuers, three helicopters and an aircraft. The transport ministry said more than 250 people from the army, police, fire service and civil defence were working in shifts.
+Rescuers searched through the debris for the missing, and relatives joined them with shovels and picks. AFP reported that 115 military rescuers, three helicopters and a plane had been sent. Regional officials said the search was especially difficult and that some bodies had been carried away by the river.
 
-Some of the most seriously injured were flown to hospitals in Cusco and Puerto Maldonado, because travel by road was difficult.
+Transport Minister José Ángello Tangherlini said some deaths could have been avoided. According to him, the slide was already active and traffic was restricted, but some vehicles tried to cross and were trapped halfway. He said drivers of buses and private vehicles shared the blame. A bus operators&\#x27; group, Cotrap-Apoip, called his account false. It says drivers had stopped after a first slide and did not try to cross, and it questioned the lack of prevention on the road.
 
-To take charge of the emergency, President Keiko Fujimori called off a visit she had planned to the US. Her orders included sending in heavy equipment to clear the way.
+President Keiko Fujimori ordered an army helicopter, a rapid-response unit and heavy machinery to the area. She also called off a trip to the United States. In a message to US President Donald Trump, she said she would stay in Peru to lead the response.
 
-Officials have also described how people may have been caught. Cabinet minister Marco Vinelli said early information suggested that drivers had tried to cross while the slide was already happening. Transport Minister José Angello Tangherlini said some travellers had tried to cross on foot. He also said there could be more deaths.
+The highway was closed. The company that operates it, Intersur, used heavy machines to clear debris, but the Transport Ministry had not set a date for reopening.
 
-**「Key facts」** Place: the Thiuni sector of San Gabán district, Carabaya province, Puno region.
+**「Key facts」** About two kilometres of road remained blocked, according to AFP&\#x27;s account.
 
-Damage: 19 homes and nearly 10 hectares of crops were destroyed.
+The slide also destroyed 19 homes and nearly 10 hectares of crops, AFP reported.
 
-Road: about 2km of the Interoceanic Highway was blocked.
+The two buses belonged to the Mendívil and Reyna transport companies.
 
-Services: water, electricity and telecommunications were disrupted.
+The transport minister said five children were among the first 23 dead reported.
 
-**「Why it matters」** Families are still waiting for news of missing relatives, and the blocked highway has cut a transport route in the region.
+**「Why it matters」** Families are still waiting for news of dozens of people. Many survivors were hurt, although counts of the injured differ widely. Traffic on a major road in the region has been stopped, and homes and farmland have been lost.
 
-More danger may lie ahead. Peru&\#x27;s weather service, Senamhi, has warned of possible unusually heavy rain across the country in the coming weeks, though the forecast is uncertain. The US Embassy in Lima, reporting that warning on 18 December, said water-soaked slopes can collapse suddenly, especially in hills and mountains.
+The danger linked to El Niño may not be over. ENFEN, Peru&\#x27;s official commission that studies El Niño, said on 14 December that the warming off Peru&\#x27;s coast could stay at its most extreme level until March 2027.
 
-**「Background」** El Niño is a warming of Pacific Ocean waters that happens from time to time and changes weather patterns. This year it has brought heavy rain to Peru. Such rain can loosen hillsides and send down fast flows of mud and rock, known locally as &quot;huaicos&quot;.
+**「Background」** El Niño is a repeating warming of Pacific Ocean water that affects weather around the world. Peru also closely watches warming near its own shores. Officials have linked this year&\#x27;s heavy rains to El Niño, and the country is under a national state of emergency because of its effects.
 
-The Puno disaster is Peru&\#x27;s second deadly landslide in less than a week. On 16 December, a slide hit homes in Ascensión district, in the central Huancavelica region. The newspaper Correo reported a final toll of 25 after the last missing person was found. The news site El Búho reported that Ingemmet, Peru&\#x27;s government geology institute, had warned in 2018 of danger in that area.
+On 16 December, five days before the Puno disaster, another rain-triggered landslide struck the Ascensión district of Huancavelica, in central Peru. Reuters reported at least 21 dead on 18 December, and later accounts put the number at 25.
 
-**「What comes next」** Search teams are looking for the missing, and machinery is being used to clear debris. No confirmed date has been given for fully reopening the highway.
+In Peru, a sudden flow of mud and rocks like this is often called a “huaico”.
 
-**「Still unclear」** The final number of dead is not known, and counts have differed between sources and over time. The number of missing is provisional. How so many people came to be in the slide&\#x27;s path has not been firmly established.
+**「What comes next」** ENFEN is due to publish its next official statement on El Niño on 30 December. It expects the coastal warming to ease somewhat around April and May 2027, and to end between July and August.
+
+**「Still unclear」** The final number of dead and missing is not known. It is also not established how many vehicles drove into the area despite restrictions, or how those restrictions were enforced.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/">Peru: Rescuers search for 60 missing after landslide kills 61</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/peru-landslide-death-toll-jumps-033825783.html">Peru landslide death toll jumps as rescue efforts continue</a></li>
-<li><a href="https://andina.pe/agencia/noticia-tragedia-san-gaban-fallecidos-huaico-suman-54-y-hay-60-desaparecidos-reporta-coer-1104851.aspx">Tragedia en San Gabán: fallecidos por huaico suman 54 y hay 60 desaparecidos, reporta COER</a></li>
-<li><a href="https://www.exitosanoticias.pe/exitosa-peru/tragedia-puno-sube-61-cifra-fallecidos-huaico-san-gaban-alcalde-exige-ayuda-urgente-n191035">Tragedia en Puno: sube a 61 la cifra de fallecidos por huaico en San Gabán y alcalde exige ayuda urgente - Exitosa Noticias</a></li>
-<li><a href="https://diariocorreo.pe/edicion/puno/huaico-en-puno-mas-de-250-efectivos-buscan-a-60-desaparecidos-en-san-gaban-noticia/">Huaico en Puno: más de 250 efectivos buscan a 60 desaparecidos en San Gabán</a></li>
-<li><a href="https://larepublica.pe/sociedad/2026/12/23/despliegan-115-rescatistas-y-tres-helicopteros-para-buscar-pasajeros-sepultados-por-huaico-en-puno-979984">Despliegan 115 rescatistas y tres helicópteros para buscar pasajeros sepultados por huaico en Puno</a></li>
-<li><a href="https://infobae.com/peru/2026/12/22/tragedia-en-puno-huaico-sepulta-vehiculos-y-deja-pasajeros-muertos-y-heridos-en-la-carretera-interoceanica">Catástrofe en Puno EN VIVO: últimas noticias del huaico que sepultó la Interoceánica y deja al menos 34 personas fallecidas - Infobae</a></li>
-<li><a href="https://diariocorreo.pe/edicion/puno/puno-huaico-en-san-gaban-deja-54-fallecidos-60-heridos-y-60-desaparecidos-noticia/">Puno: Huaico en San Gabán deja 54 fallecidos, 60 heridos y 60 desaparecidos</a></li>
-<li><a href="https://pe.usembassy.gov/weather-alert-u-s-embassy-lima-december-18-2026/">Weather Alert: U.S. Embassy, Lima (December 18, 2026) - U.S. Embassy in Peru</a></li>
+<li><a href="https://www.yahoo.com/news/world/articles/death-toll-rises-54-peru-212653752.html">Death toll rises to 61 in Peru mudslide linked to El Nino</a></li>
+<li><a href="https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657">23 killed in Peru after mudslide sweeps away vehicles - UPI.com</a></li>
+<li><a href="https://gestion.pe/peru/puno-huaico-arrastra-buses-y-otros-vehiculos-en-la-interoceanica-y-deja-fallecidos-y-desaparecidos-noticia/">Puno: huaico arrastra buses y otros vehículos en la Interoceánica y deja fallecidos y desaparecidos</a></li>
 <li><a href="https://pachamamaradio.org/carretera-interoceanica-permanece-bloqueada-por-huaico-en-san-gaban-y-no-hay-fecha-para-reabrir-el-transito/">Carretera Interoceánica permanece bloqueada por huaico en San Gabán y no hay fecha para reabrir el tránsito — Pachamama Radio</a></li>
-<li><a href="https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/?outputType=amp">• Peru Quiosco</a></li>
-<li><a href="https://elbuho.pe/2026/12/informe-tecnico-del-ingemment-del-2018-advertia-del-peligro-en-huancavelica-donde-ya-hay-23-muertos-por-huaico/">Informe técnico del Ingemment del 2018 advertía del peligro en Huancavelica donde ya hay 23 muertos por huaico</a></li>
-<li><a href="https://andina.pe/agencia/noticia-ministerio-publico-se-eleva-a-56-los-fallecidos-huaico-san-gaban-puno-1104910.aspx">Ministerio Público: se eleva a 56 los fallecidos por huaico en San Gabán, Puno</a></li>
-<li><a href="https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/">At least 61 dead and 60 missing after devastating mudslide in southeastern Peru</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/peru-rescuers-search-60-missing-101354121.html">Peru: Rescuers search for 60 missing after landslide kills 61</a></li>
+<li><a href="https://www.techtimes.com/articles/332943/20261223/peru-landslide-death-toll-hits-preliminary-54-highway-where-february-slides-already-struck.htm">Peru Landslide Death Toll Hits Preliminary 54 on Highway Where February Slides Already Struck</a></li>
+<li><a href="https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/">Comunicado Oficial Enfen N° 22-2026 - ENFEN</a></li>
+<li><a href="https://www.usnews.com/news/world/articles/2026-12-18/death-toll-rises-to-21-in-perus-andes-landslide">Death Toll Rises to 21 in Peru&#x27;s Andes Landslide</a></li>
+<li><a href="https://news.cgtn.com/news/2026-12-24/Peru-landslide-death-toll-rises-to-54-with-60-missing-1T86x9opDmU/p.html">Peru landslide death toll rises to 54, with 60 missing - CGTN</a></li>
+<li><a href="https://elcomercio.pe/peru/puno/gremio-de-transporte-interprovincial-responde-al-mtc-tras-responsabilizar-a-choferes-por-muertes-en-huaico-de-puno-noticia/">Gremio de transporte interprovincial responde al MTC tras responsabilizar a choferes por muertes en huaico de Puno</a></li>
+<li><a href="https://elcomercio.pe/lima/sucesos/tragedia-en-puno-23-fallecidos-tras-caida-de-buses-que-fueron-arrastrados-por-huaico-en-la-carretera-interoceanica-noticia/">Huaico en Puno deja 54 muertos: las versiones enfrentadas del MTC y los transportistas sobre la tragedia</a></li>
 
 </ul>
 </details>
@@ -224,348 +220,196 @@ The Puno disaster is Peru&\#x27;s second deadly landslide in less than a week. O
 ---
 
 <a id="item-world-news-4"></a>
-### [Russia and Ukraine begin US-brokered Christmas ceasefire](https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+### [Turkiye starts transferring ownership of its Russian S-400 missile systems](https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss) ⭐️ 7.0/10
 
-A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine began late on 23 December, after Russian strikes killed at least 17 people. By 24 December, each side accused the other of breaking it.
+Turkey said on 24 December that it has begun giving up ownership of its Russian S-400 air defence systems, aiming to end US sanctions imposed in 2020 and buy F-35 fighter jets. It named no recipient.
 
-rss · BBC World · Dec 24, 12:22
+rss · Al Jazeera · Dec 24, 11:43
 
-**「What happened」** Hours before the pause, Russia hit cities across Ukraine with a long wave of attacks. Death counts differ: the Associated Press and CBS News reported at least 17, and Reuters and Al Jazeera at least 20. In Kyiv, a key bridge was damaged and closed. Red Cross and Canadian officials condemned drone strikes on their facilities there. Russia&\#x27;s Defence Ministry said its attack hit energy, transport, storage and port sites, ships used by Ukraine&\#x27;s military, and missile and drone factories in Kyiv. Ukraine&\#x27;s President Volodymyr Zelensky said he had warned US President Donald Trump hours before the attack.
+**「What happened」** Turkey&\#x27;s Defence Ministry announced the step at its weekly briefing on Thursday. It said that once the transfer is complete, work to lift US sanctions and to remove the legal barriers to buying F-35s can go ahead at the same time. It did not say who will receive the systems, when they will leave or what role Russia will play.
 
-The truce started at 11:01 p.m. Kyiv time on Wednesday, 23 December. Trump announced on social media that it was in effect and called it a step towards peace.
+The announcement follows a visit to the United States by Defence Minister Yasar Guler. On 30 November, he said Turkey was ready to give up ownership of the S-400s. He met US Defence Secretary Pete Hegseth, who said they had discussed where the systems could go.
 
-On 24 December, Russia&\#x27;s Defence Ministry said it had recorded 346 Ukrainian violations. These included 337 drone launches, 80 drops of explosives and nine artillery or mortar attacks. It said all the drones were destroyed and that Russian forces were strictly respecting the truce. It also reported that fighting along the front had become less intense.
+On 1 December, President Donald Trump said Turkey had agreed to get rid of the S-400s. He said the United States could not sell it F-35s while it had them. Hegseth made clear that the agreement had not yet been carried out and that Washington must verify the removal.
 
-Zelensky said the ceasefire was mostly holding, but accused Russia of breaking it with attack drones, artillery and gunfire. He said people had been killed and wounded.
+On 14 December, Bloomberg reported that Turkey had begun moving the systems to Indonesia, citing one person with direct knowledge. Indonesia&\#x27;s Defence Ministry denied this on 16 December, saying there was no decision or plan to acquire them. Turkish President Recep Tayyip Erdogan later said there had been talks with Indonesia and that Russia was being consulted.
 
-Kyiv also proposed joining the three holiday truces into one unbroken pause of about two weeks. Kremlin spokesman Dmitry Peskov said there had been no talks on an extension, and that existing agreements must be respected first. He warned that Russia would respond to violations immediately and on a massive scale.
+The Kremlin, Russia&\#x27;s presidential office, has also confirmed contacts. Its spokesman, Dmitry Peskov, said in mid-December that Russia was in touch with its Turkish partners on the issue.
 
-Ukrainian negotiator David Arakhamia said a US system to monitor the truce had started work at US European Command, the American military headquarters for Europe. He said Ukrainian and Russian intelligence officials were in the same monitoring group. Peskov said Russia did not know of any such system.
+The Turkish ministry also said it is discussing with the US Department of War, the name the US government now uses for its Defence Department, whether Turkish shipyards could build warships for the United States.
 
-**「Key facts」** Britain, France, Germany, Italy and Poland called for a full ceasefire from 24 December to 8 January.
+**「Key facts」** A US law from 2019 bars F-35 transfers to Turkey while it has the S-400.
 
-The Europeans want the pause to cover land, sea and air, with the option of extending it.
+US sanctions of December 2020 targeted Turkey&\#x27;s defence buying agency and four of its officials.
 
-Trump said each country would release 1,702 prisoners before the holidays; each freed 500 on 15 December and 502 on 16 December.
+Guler said on 18 December that Turkey wants to get rid of the systems because priorities have changed.
 
-US envoy Jared Kushner said work continued on the final phase, 700 from each side, bringing home 1,400 military personnel.
+Greece, a neighbour and rival of Turkey, has ordered 20 F-35s of its own.
 
-**「Why it matters」** For civilians and soldiers, the truces offer short breaks from attacks in the holiday season. The strikes just before this one showed the danger people face, including in the capital.
+**「Why it matters」** The move could help repair a long dispute between the United States and Turkey, two members of the NATO military alliance, and reopen Turkey&\#x27;s path to advanced fighter jets.
 
-The pause is also a test of whether US-led diplomacy can produce something longer. Europe&\#x27;s five signatories and Ukraine want an unbroken ceasefire, but Russia has not agreed to one. Al Jazeera noted that earlier short truces between the two countries quickly fell apart.
+It also worries some of Turkey&\#x27;s neighbours. Greek Defence Minister Nikos Dendias has said Greece would not welcome F-35s for Turkey. Israel also objects, concerned that they could weaken its air force&\#x27;s military edge. Trump has dismissed Israel&\#x27;s opposition.
 
-**「Background」** On 11 December, Trump announced pauses for the New Year and for Orthodox Christmas, which many Christians in Russia and Ukraine mark on 7 January. The Kremlin, the Russian president&\#x27;s office, presented them as President Vladimir Putin&\#x27;s proposal.
+Some members of the US Congress oppose Turkey&\#x27;s return too, so giving up the S-400s may not end the argument.
 
-Dates for the 24-26 December pause were still a sticking point then. Putin had not yet accepted a US and Ukrainian request to include them. Trump later said both sides had agreed.
+**「Background」** The S-400 is a Russian system designed to shoot down aircraft and missiles. Turkey&\#x27;s purchase led to its removal in 2019 from the F-35 programme, a US-led project with several countries to build and buy the jet.
 
-A previous truce, over Orthodox Easter in April 2026, ended with both sides accusing each other of violations along the front line.
+The F-35 is designed to be hard to detect. Washington argued that the Russian system could put data about the jet at risk. Turkey disputed this.
 
-**「What comes next」** The current truce is due to end at 11:01 p.m. Kyiv time on 25 December. The next pauses are set to run from 31 December to 2 January and from 6 to 8 January.
+The 2020 sanctions were imposed under CAATSA, the Countering America&\#x27;s Adversaries Through Sanctions Act. This US law can penalise those who make major deals with Russia&\#x27;s defence sector.
 
-**「Still unclear」** Neither side&\#x27;s claims of violations have been independently confirmed. The number of people killed or wounded during the truce is not known. The final death toll from the strikes before it may also change.
+**「What comes next」** The US must verify that the S-400s are gone before Trump decides on an F-35 sale. Congress also has review powers. Representative Nicole Malliotakis has said a resolution opposing Turkey&\#x27;s return will be introduced in the next session of Congress.
+
+**「Still unclear」** Turkey has not said where the S-400s will go, on what terms or by what date. Indonesia has denied any plan to acquire them. It is also not clear whether Russia will approve a transfer.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/">Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins - CBS News</a></li>
-<li><a href="https://www.local10.com/business/2026/12/23/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-16-in-ukraine/">An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire">Russian strikes kill at least 20 across Ukraine before Christmas ceasefire</a></li>
-<li><a href="https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire">Exclusive: Zelensky says he warned Trump hours before massive Russian attack</a></li>
-<li><a href="https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/">U.S.-brokered holiday truce begins between Ukraine and Russia - CBS News</a></li>
-<li><a href="https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace">Trump says Russia-Ukraine Christmas ceasefire is &#x27;in effect NOW,&#x27; calls it &#x27;step forward toward PEACE&#x27;</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes">Ukraine’s Zelenskyy calls for truce extension as Russia reports violations</a></li>
-<li><a href="https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/">Russia and Ukraine accuse each other of violating two-day Christmas ceasefire</a></li>
-<li><a href="https://en.lb.ua/news/2026/12/24/55982_us_launches_monitoring.html">US Launches Monitoring of Ukraine-Russia Christmas Ceasefire Arakhamia Says</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/us-begins-monitoring-christmas-ceasefire-075300192.html">US begins monitoring Christmas ceasefire</a></li>
-<li><a href="https://www.washingtontimes.com/news/2026/dec/24/russia-ukraine-christmas-ceasefire-begins-europe-pushes-permanent/">Russia-Ukraine Christmas ceasefire begins as Europe pushes for permanent peace</a></li>
-<li><a href="https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/">Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold">Russia-Ukraine ceasefire begins. History suggests these deals rarely hold</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/zelensky-backs-extending-holiday-ceasefire-114836479.html">Zelensky backs extending holiday ceasefire; Russia reports violations</a></li>
-<li><a href="https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says">Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says — MercoPress</a></li>
-<li><a href="https://www.kyivpost.com/post/92751">Putin, Trump Agree on New Year, Orthodox Christmas Ceasefires</a></li>
-<li><a href="https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays">Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point</a></li>
-<li><a href="https://www.indiatvnews.com/news/world/russia-ukraine-agreed-to-three-day-truce-over-christmas-donald-trump-2026-12-15-1061869">Russia-Ukraine agreed to three-day truce over Christmas: Donald Trump - India TV News</a></li>
-<li><a href="https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296">An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - ABC News</a></li>
-<li><a href="https://www.usnews.com/news/world/articles/2026-12-23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire">Russian Missile Barrages Kill Civilians in Ukrainian Cities on Eve of Christmas Ceasefire</a></li>
-<li><a href="https://www.spokesman.com/stories/2026/dec/23/russia-mounts-massive-attack-on-kyiv-a-day-before-/">Russia mounts massive attack on Kyiv a day before truce</a></li>
-<li><a href="https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys">Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys</a></li>
-<li><a href="https://en.lb.ua/news/2026/12/24/55980_kushner_1400_more_prisoners_war.html">Kushner: 1400 More Prisoners of War Could Return Home Before Holidays</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/us-envoy-kushner-kushner-working-060400970.html">US envoy Kushner: We are working to arrange 700-for-700 prisoner exchange between Ukraine and Russia over festive period</a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/turkiye-begins-transfer-russian-400-114344221.html">Turkiye begins transfer of Russian S-400 missile systems</a></li>
+<li><a href="https://www.turkishminute.com/2026/12/24/turkey-confirms-start-of-s-400-transfer-process-in-bid-to-acquire-f-35s/">Turkey confirms start of S-400 transfer process in bid to acquire F-35s - Turkish Minute</a></li>
+<li><a href="https://www.turkishminute.com/2026/12/01/turkish-defense-chief-seeks-end-to-f-35-dispute-on-us-visit/">Turkish defense chief seeks end to F-35 dispute on US visit - Turkish Minute</a></li>
+<li><a href="https://www.thejakartapost.com/indonesia/2026/12/16/indonesia-denies-plan-to-buy-russian-s-400-missile-systems-from-turkey">Indonesia denies plan to buy Russian S-400 missile systems from Turkey - Politics - The Jakarta Post</a></li>
+<li><a href="https://cyprus-mail.com/2026/12/14/indonesia-denies-plans-to-purchase-turkeys-russian-s-400-systems">Indonesia denies plans to purchase Turkey’s Russian S-400 systems</a></li>
+<li><a href="https://1news.az/en/news/20261215140510674-Peskov-Russia-in-contact-with-Turkey-on-the-S-400-issue">Peskov: Russia in contact with Turkey on the S-400 issue</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/IN/HTML/IN12710.html">Congress</a></li>
+<li><a href="https://www.sabah.com.tr/gundem/2026/12/18/milli-savunma-bakani-gulerden-s-400-aciklamasi">Milli Savunma Bakanı Yaşar Güler&#x27;den &#x27;S-400&#x27; açıklaması: Elimizden çıkarmak istiyoruz - Son Dakika Haberler</a></li>
+<li><a href="https://greekcitytimes.com/2026/12/02/trump-turkey-f35-s400-greece/">Trump Says Turkey Will Get F-35s After Agreeing to Drop Russian S-400s</a></li>
+<li><a href="https://neoskosmos.com/en/2026/07/11/news/greece/erdogan-brushes-aside-greek-and-israeli-objections-to-possible-f-35-sale/">Erdogan brushes aside Greek and Israeli objections to possible F-35 sale - Neos Kosmos</a></li>
+<li><a href="https://greekreporter.com/2026/12/08/turkey-f-35-program-debate/">Greek-American and Jewish Groups Warn Against Turkey’s Return to F-35 Program - GreekReporter.com</a></li>
+<li><a href="https://thehill.com/policy/defense/6286184-congress-opposes-turkey-f35-sale/">Trump faces GOP revolt over fighter jet deal with Turkey</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Russia-Ukraine war`, `#Christmas ceasefire`, `#US mediation`, `#Russian strikes`, `#Ukrainian civilians`
+**Tags**: `#Turkiye`, `#S-400`, `#US-Turkiye relations`, `#F-35`, `#CAATSA sanctions`
 
 ---
 
 <a id="item-world-news-5"></a>
-### [Turkey starts process to give up S-400s in F-35 bid](https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss) ⭐️ 7.0/10
+### [Suicide bomber kills at least 27 at Pakistan funeral](https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan) ⭐️ 7.0/10
 
-Turkey said on Thursday 24 December that it had started giving up ownership of its Russian S-400 air defence systems. The step aims to unlock US F-35 fighter jets, including six already paid for.
+A suicide bomber killed at least 27 people at a funeral in northwest Pakistan on 24 December, officials said. Police blamed the Pakistani Taliban, which denied any involvement.
 
-rss · Al Jazeera · Dec 24, 14:39
+rss · France 24 · Dec 24, 10:07
 
-**「What happened」** Defence Ministry spokesman Rear Admiral Zeki Aktürk announced the move at a weekly briefing. He linked it to Defence Minister Yaşar Güler&\#x27;s visit to Washington in late November. The ministry did not name who would receive the systems or give a timetable.
+**「What happened」** The bomber struck on Thursday, 24 December, in Qambar Khel, a village in the Bara area of Khyber district. The district is in Khyber Pakhtunkhwa province, which borders Afghanistan. Mourners had gathered for funeral prayers when the explosion hit.
 
-Ankara said that once the transfer is complete, two things can move forward at the same time. One is lifting US sanctions. The other is removing the legal barriers to buying F-35s.
+News reports said the funeral was for a member of a local peace committee, a community group that opposes militants. Gunmen had killed him and his police guard the night before.
 
-Güler met US Defence Secretary Pete Hegseth at the Pentagon on 30 November. Güler said returning to the F-35 programme, and receiving Turkey&\#x27;s original order of 100 jets, remained among the top priorities.
+The reported death toll climbed during the day. Officials first spoke of at least 14 dead. Samar Haroon Bilour, a spokesperson for the provincial government, later put the figure at 27 after visiting a hospital. Counts of the wounded differ, from about 20 to more than 50. Hospitals were placed on emergency alert, and doctors were ordered back from leave.
 
-Soon afterwards, US President Donald Trump said Turkey had agreed to get rid of the S-400s and that the United States would then get it F-35s. Hegseth said Washington would need to check that the systems had been transferred before any sale could move ahead.
+Provincial police blamed &quot;Khawarij&quot;. This is the government&\#x27;s label for militants, including the Pakistani Taliban, known as the TTP. Police also said they had credible information pointing to the TTP.
 
-Indonesia has been discussed as a possible new owner. On 16 December, President Recep Tayyip Erdoğan said Turkey had held talks with Indonesia. On 18 December, Güler said Turkey wanted to part with the systems, but did not name a new owner. Indonesia&\#x27;s Defence Ministry had already denied having any decision or plan to buy them.
+The TTP denied any part in the attack and condemned it. The group said it targets security forces and people who work with them, and opposes attacks on funerals, mosques and hospitals. Early reports said no group had claimed the bombing.
 
-Russia, which built the S-400, has confirmed talks with Turkey about moving the systems to another country. On 16 December, Kremlin spokesman Dmitry Peskov called the matter extremely sensitive.
+Prime Minister Shehbaz Sharif called the attackers &quot;enemies of humanity&quot; who deserve no mercy, and asked for the wounded to receive immediate care. President Asif Ali Zardari also denounced the bombing, calling it cruel and deeply cowardly. Grief was expressed by Mohsin Naqvi, the interior minister, who is responsible for domestic security.
 
-**「Key facts」** The first S-400 equipment arrived at Murted Air Base, near Ankara, in July 2019.
+**「Key facts」** Place: Qambar Khel village, Bara area, Khyber district, in Pakistan&\#x27;s Khyber Pakhtunkhwa province.
 
-A 2020 US defence law bars F-35 transfers while Turkey still has the S-400 system.
+Deaths: at least 27, according to provincial government spokesperson Samar Haroon Bilour.
 
-Lifting that ban requires the US defence and state secretaries to certify conditions to Congress.
+Wounded: about 20 in the Associated Press account; some other reports say more than 50.
 
-After certifying, the two secretaries must wait at least 90 days before waiving the ban.
+Treatment: injured people were taken to hospitals in Peshawar, the provincial capital, including Hayatabad Medical Complex.
 
-**「Why it matters」** A deal could end a dispute that has divided Turkey and the United States, both members of the NATO military alliance, since 2019.
+**「Why it matters」** The bombing hit people at a religious gathering in a province already under heavy strain. The International Crisis Group, which studies conflicts, says the rise in militant violence in Pakistan&\#x27;s western border areas is the deadliest in more than ten years.
 
-It also worries some of Turkey&\#x27;s neighbours. Greece&\#x27;s Defence Minister Nikos Dendias has said Athens would not welcome F-35s for Turkey. Israeli leaders have also objected. President Recep Tayyip Erdoğan said in July that such concerns would not influence talks with Washington.
+It also comes at a tense moment with Afghanistan. Pakistan carried out air strikes there on 23 December. Afghan officials said 12 people died, most of them women and children. The United Nations mission in Afghanistan counted at least eight civilian deaths. Pakistan said it hit militant hideouts, with first reports showing 19 militants killed, and called the Taliban&\#x27;s claim of civilian deaths a fabrication.
 
-In the US Congress, Representative Nicole Malliotakis has said lawmakers from both parties plan to oppose Turkey&\#x27;s return.
+**「Background」** The TTP is separate from Afghanistan&\#x27;s Taliban government but closely allied with it. Pakistan says Kabul shelters the group, which Afghan authorities deny. Fighting between the two countries has grown since February 2026, when Pakistani air strikes led Afghanistan to hit back.
 
-**「Background」** Turkey agreed with Russia on the S-400 purchase in 2017. The S-400 is a long-range system designed to shoot down aircraft and missiles.
+Peace committees have been targets before. The TTP has called their members traitors. In January 2026, a suicide bomber attacked a wedding at a building housing committee members in Dera Ismail Khan, also in Khyber Pakhtunkhwa.
 
-The F-35 is a US-led stealth jet, meaning it is built to be hard to detect. Washington feared that using the S-400 near it could expose its secrets. Turkey argued it could safely use both. The US removed Turkey from the F-35 programme in 2019 and kept the six jets Turkey had paid for.
+In October, the province was placed under emergency rule, which authorities linked to the provincial government&\#x27;s failure to act against militants. The PTI party, which had governed the province, condemned the move, which came as it campaigned for the release of its jailed leader Imran Khan. In November, gunmen killed 10 police officers in Kohat district. On 10 December, TTP fighters attacked three police checkpoints and briefly held officers captive.
 
-In December 2020, the US also sanctioned, or penalised, Turkey&\#x27;s state defence industry agency. It used a law known as CAATSA, which targets major deals with Russia&\#x27;s defence sector, among other things.
+**「What comes next」** Prime Minister Sharif has ordered an immediate investigation into the bombing. The reports give no date for its findings.
 
-**「What comes next」** Turkey must complete the transfer, and the US would need to verify it. Malliotakis has said a resolution opposing Turkey&\#x27;s return to the F-35 programme will be introduced in the next session of Congress.
-
-**「Still unclear」** It is not known who will take the S-400s, when they will leave Turkey or whether Russia will approve. It is also unclear when sanctions might be lifted or any F-35s delivered.
+**「Still unclear」** It is not known who carried out the attack: police point to the TTP, which denies it. The number of wounded differs widely between reports, and the death toll could still change.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://bianet.org/haber/turkey-begins-relinquishing-ownership-of-s-400-systems-ministry-announces-326602">Turkey begins relinquishing ownership of S-400 systems, ministry announces</a></li>
-<li><a href="https://www.turkishminute.com/2026/12/24/turkey-confirms-start-of-s-400-transfer-process-in-bid-to-acquire-f-35s/">Turkey confirms start of S-400 transfer process in bid to acquire F-35s - Turkish Minute</a></li>
-<li><a href="https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s">Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s</a></li>
-<li><a href="https://www.nationpress.com/international/turkey-pushes-for-f-35-return-at-pentagon">Turkey seeks F-35 return, 100-jet order in Pentagon talks</a></li>
-<li><a href="https://www.thejakartapost.com/indonesia/2026/12/16/indonesia-denies-plan-to-buy-russian-s-400-missile-systems-from-turkey">Indonesia denies plan to buy Russian S-400 missile systems from Turkey - Politics - The Jakarta Post</a></li>
-<li><a href="https://ssbulten.com.tr/en/gundem/detay/turkey-seeks-to-transfer-s-400-air-defense-systems-to-indonesia-defense-minister-says--33456">Turkey seeks to transfer S-400 air defense systems to Indonesia, defense minister says</a></li>
-<li><a href="https://www.hurriyetdailynews.com/kremlin-talks-ongoing-for-transfer-of-s-400s-227558">Kremlin: Talks ongoing for transfer of S-400s - World News</a></li>
-<li><a href="https://abc6onyourside.com/news/nation-world/despite-us-warnings-russian-s-400-systems-land-in-turkey">Despite US warnings, Russian S-400 systems land in Turkey</a></li>
-<li><a href="https://neoskosmos.com/en/2026/07/11/news/greece/erdogan-brushes-aside-greek-and-israeli-objections-to-possible-f-35-sale/">Erdogan brushes aside Greek and Israeli objections to possible F-35 sale - Neos Kosmos</a></li>
-<li><a href="https://greekcitytimes.com/2026/12/02/trump-turkey-f35-s400-greece/">Trump Says Turkey Will Get F-35s After Agreeing to Drop Russian S-400s</a></li>
-<li><a href="https://www.jpost.com/international/article-902066">Greece says US selling F-35s to Erdogan is concerning, demands security guarantees from Ankara</a></li>
-<li><a href="https://www.dailysabah.com/politics/greek-lobby-in-us-seeks-to-block-turkiyes-return-to-f-35-program/news">Greek lobby in US seeks to block Türkiye&#x27;s return to F-35 program</a></li>
-<li><a href="https://www.chathamhouse.org/2026/07/turkeys-s-400-saga-shows-hard-realities-defence-procurement">Turkey’s S-400 saga shows the hard realities of defence procurement</a></li>
-<li><a href="https://2017-2021.state.gov/the-united-states-sanctions-turkey-under-caatsa-231/">The United States Sanctions Turkey Under CAATSA 231 - United States Department of State</a></li>
-<li><a href="https://www.hurriyetdailynews.com/turkiye-moves-to-give-up-s-400s-in-bid-for-f-35s-230954">Türkiye starts S-400 exit process: Defense officials - Türkiye News</a></li>
-<li><a href="https://www.thestar.com.my/news/world/2026/12/19/turkey-wants-to-dispose-of-russian-s-400s-defence-minister-says">Turkey wants to dispose of Russian S-400s, defence minister says</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme">Turkiye in talks with Indonesia over S-400 systems, says Erdogan</a></li>
-<li><a href="https://www.hurriyetdailynews.com/turkiye-outlines-steps-toward-f-35-return-as-s-400-talks-continue-230760">Türkiye outlines steps toward F-35 return as S-400 talks continue - Türkiye News</a></li>
+<li><a href="https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan">Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan</a></li>
+<li><a href="https://www.bangkokpost.com/world/3378221/suicide-bomber-kills-at-least-27-in-northwest-pakistan">Bangkok Post - Suicide bomber kills at least 27 in northwest Pakistan</a></li>
+<li><a href="https://gmanetwork.com/news/topstories/world/1013639/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say/story">Bombing at funeral in northwest Pakistan kills at least 19, police say</a></li>
+<li><a href="https://dailytimes.com.pk/1601272/suicide-attack-kills-27-during-funeral-prayers-in-khyber/">Suicide attack kills 27 during funeral prayers in Khyber - Daily Times</a></li>
+<li><a href="https://english.aaj.tv/news/330486234/khyber-funeral-blast-kills-12-pm-orders-immediate-probe">Khyber funeral blast kills 12, PM orders immediate probe - Pakistan - Aaj English TV</a></li>
+<li><a href="https://tribune.com.pk/story/2647202/12-killed-several-injured-in-explosion-during-funeral-prayer-in-khyber-dpo">At least 21 killed, several injured in suicide attack during funeral prayer in Khyber</a></li>
+<li><a href="https://www.crisisgroup.org/sites/default/files/2026-12/pakistan-responding-militant-surge-afghan-border.pdf">Pakistan: Responding to the Militant Surge on the Afghan Border</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike">Afghanistan claims attacks on Pakistan after deadly air raids in Paktika</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/1/24/suicide-bombing-at-wedding-in-northwest-pakistan-kills-seven">Suicide bombing at wedding in northwest Pakistan kills seven</a></li>
+<li><a href="https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan">Conflict Between Afghanistan and Pakistan</a></li>
+<li><a href="https://thedefensepost.com/2026/12/24/pakistan-militant-hideouts-paktika/">Pakistan Says It Struck Militant Hideouts in Afghanistan&#x27;s Paktika</a></li>
+<li><a href="https://asianews.network/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika/">Pakistan strikes terrorist camps, hideouts in Afghanistan’s Paktika</a></li>
+<li><a href="https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates">Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates - France 24</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/10/12/what-do-emergency-and-governor-rule-in-pakistans-khyber-pakhtunkhwa-mean">What do emergency and governor rule in Pakistan’s Khyber Pakhtunkhwa mean?</a></li>
+<li><a href="https://www.thenationalnews.com/news/2026/10/13/pakistan-detains-imran-khan-ally-in-stronghold-province/">Tension remains high on the streets of Peshawar, the capital of the Pakistani province of Khyber Pakhtunkhwa. AFP</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Turkey`, `#S-400`, `#F-35`, `#US-Turkey relations`, `#Russian arms exports`
+**Tags**: `#Pakistan`, `#Khyber Pakhtunkhwa`, `#suicide bombing`, `#militancy`, `#Pakistan-Afghanistan tensions`
 
 ---
 
 ## Tech
 
 <a id="item-tech-news-1"></a>
-### [Dutch court orders Meta to stop selling its smart glasses](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) ⭐️ 8.0/10
+### [SpaceX safely returns both Starship stages in step toward reuse](https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/) ⭐️ 8.5/10
 
-On 24 December, an Amsterdam court ordered Meta to immediately stop selling its camera glasses in the Netherlands, citing privacy. Two rulings each carry fines of up to €10 million. Meta will appeal.
-
-hackernews · dkams · Dec 24, 11:45 · [Discussion](https://news.ycombinator.com/item?id=51036267)
-
-**「What happened」** The Amsterdam District Court ruled in two urgent cases. One was brought by Offlimits and The Firewall, two Dutch campaign groups. The other came from the Consumentenbond, the country&\#x27;s main consumer association. The hearing was on 26 November.
-
-The court found that the glasses&\#x27; discreet design makes it easier to film people without their knowledge. A small light is meant to show when the camera is recording. The court said Meta had not shown that it works as a warning. It saw a risk of &quot;large-scale and structural&quot; unlawful invasions of privacy.
-
-The sales ban covers Meta&\#x27;s own models and those made with the Ray-Ban and Oakley brands. The court also barred Meta from using recordings of people living in the Netherlands to train its artificial intelligence \(AI\) systems.
-
-Meta had argued that wearers choose what to film and are responsible for misuse. The court agreed that users can be held responsible for unlawful behaviour. But it said Meta is still responsible for selling the glasses without good enough protection for other people.
-
-The campaigners did not win everything. The court refused to order changes to glasses already sold. It also rejected the claims against Luxottica, the Ray-Ban owner, because they were not supported well enough.
-
-Meta said it &quot;fundamentally disagrees&quot; with the decision. A spokesperson said it rests on a wrong assessment of how the products and their privacy protections work. The company says the glasses follow European rules and protect privacy better than smartphones do.
-
-The Consumentenbond welcomed the ruling. Offlimits director Robbert Hoving called it fantastic news. Eric Smit, chairman of The Firewall, said it was of basic importance for democracy and the rule of law.
-
-**「Key facts」** Fines in each of the two cases: €100,000 a day, up to €10 million.
-
-The ruling takes effect even while Meta appeals.
-
-The ban is on selling. Glasses bought in another country, such as Germany, may still be used.
-
-**「Why it matters」** Dutch shoppers should no longer be able to buy these Meta glasses at home. The case also concerns bystanders, who may not know they are being recorded.
-
-The issue reaches well beyond the Netherlands. More than 7 million Meta glasses were sold in 2025, according to the Associated Press. A German consumer federation is also taking legal action over the recording light.
-
-Gene Munster, a technology investor, predicted that the ruling would have little or no effect on Meta.
-
-**「Background」** Meta&\#x27;s Ray-Ban smart glasses went on sale in 2021. They look much like ordinary glasses but have a built-in camera.
-
-In March 2026, Swedish newspapers reported that contract workers in Kenya had viewed private footage from users&\#x27; glasses. A lawsuit in the United States followed. Meta said human review applies when users choose to share material with its AI assistant.
-
-In October, the European Data Protection Board, which brings together EU privacy regulators, warned that recording lights often fail to alert people.
-
-In November, the Dutch privacy watchdog advised consumers not to buy AI camera glasses for now. Among other problems, its tests found recording lights that were hard to see and easy to cover.
-
-**「What comes next」** Meta has until 17 January 2027 to show in writing how it is obeying the ruling. Fines can apply from 18 January. Separately, Dutch ministers have so far held back from a blanket ban on camera glasses. They have argued that current laws already give ways to tackle misuse.
-
-**「Still unclear」** It is not known when an appeal will be heard, or whether Meta could change the glasses enough to sell them again in the Netherlands.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.usnews.com/news/business/articles/2026-12-24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns">Dutch Court Bans Sales of Meta Glasses in the Netherlands, Citing Privacy Concerns</a></li>
-<li><a href="https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/">Dutch court orders Meta to halt sales of smart glasses</a></li>
-<li><a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">Dutch court bans sale of Meta &#x27;pervert glasses&#x27; citing public privacy risks</a></li>
-<li><a href="https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Offlimits en The Firewall winnen kort geding: rechter verbiedt Meta-bril per direct</a></li>
-<li><a href="https://www.rd.nl/a/consumentenbond-ontzettend-blij-met-verbod-op-verkoop-meta-bril">Consumentenbond ‘ontzettend blij’ met verbod op verkoop Meta-bril</a></li>
-<li><a href="https://money.usnews.com/investing/news/articles/2026-12-23/factbox-smart-glasses-face-growing-global-privacy-pushback">Factbox-Smart Glasses Face Growing Global Privacy Pushback</a></li>
-<li><a href="https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12601">ECLI:NL:RBAMS:2026:12601, Rechtbank Amsterdam, C/13/795186 / KG ZA 26-899</a></li>
-<li><a href="https://www.rd.nl/a/offlimits-en-the-firewall-big-tech-staat-niet-boven-de-wet">Offlimits en The Firewall: big tech staat niet boven de wet</a></li>
-<li><a href="https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html">Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple</a></li>
-<li><a href="https://euronews.com/next/2026/03/06/meta-faces-privacy-lawsuit-over-ai-smart-glasses">meta faces privacy lawsuit over ai smart glasses</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/10/13/eu-watchdog-urges-smart-glasses-to-clearly-signal-when">EU watchdog urges smart glasses to clearly signal when recording</a></li>
-<li><a href="https://petapixel.com/2026/11/23/dutch-watchdog-says-smart-glasses-that-record-people-are-unsafe/">Dutch Watchdog Says Smart Glasses That Record People Are ‘Unsafe’</a></li>
-<li><a href="https://itdaily.com/news/security/ai-camera-glasses-data-watchdog-advises-against/">Itdaily - Dutch data watchdog advises against AI glasses after test</a></li>
-<li><a href="https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland">Rechter verbiedt verkoop van Meta-camerabrillen in Nederland</a></li>
-<li><a href="https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks">Meta barred from selling smart glasses in Netherlands over privacy risks</a></li>
-<li><a href="https://abcnews.com/International/wireStory/privacy-concerns-put-smart-glasses-scrutiny-norway-seeks-136997617">Privacy concerns put smart glasses under scrutiny as Norway seeks temporary ban</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Meta smart glasses`, `#GDPR`, `#Dutch court ruling`, `#wearable privacy`, `#sales injunction`
-
----
-
-<a id="item-tech-news-2"></a>
-### [SpaceX says it slowed Starlink in Ukraine over unauthorised drone use](https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use) ⭐️ 8.0/10
-
-SpaceX said on 23 December that it capped Starlink satellite internet speeds in Ukraine at 80mph \(129km/h\) in October over unauthorised drone use. Ukraine disputes the company&\#x27;s account.
-
-rss · France 24 · Dec 24, 11:08
-
-**「What happened」** Ukraine reported in mid-October that a speed limit was cutting links to its drones. The reports focused on Starshield, the government version of Starlink. SpaceX now says its speed limit applied to Starlink-based links across Ukraine, including shop-bought terminals. An adviser to President Volodymyr Zelensky, Serhii Beskrestnov, put the limit at 100mph.
-
-SpaceX chief Elon Musk said then that the US military, and ultimately the president, decided such limits. The Wall Street Journal reported that Musk himself had ordered the slowdown. President Donald Trump denied giving any such instruction. Musk also accused Ukraine of breaking Starlink&\#x27;s rules by using it for drone attacks.
-
-In its 23 December statement, SpaceX said it acted after learning in mid-October that certain connections could be used for drone warfare. It said its US Air Force contract covers about 3,500 connections for Ukraine, for use on land and sea, not in aircraft.
-
-The company said it later found widespread unauthorised use. Much of it involved small commercial Starlink terminals bought in shops. SpaceX said Air Force Secretary Troy Meink had written that the company followed the contract.
-
-According to SpaceX, it has since lifted the 80mph limit on the contracted connections in territory held by Ukraine. The limit remains in Russian-occupied areas, to stop drones being used for attacks there.
-
-Ukraine rejects the explanation. Denys Sienik, who heads its embassy in Washington as chargé d&\#x27;affaires, said the agreement did provide for slow-moving aircraft. He also said Ukraine had received no warning of any misuse before the limits began.
-
-**「Key facts」** Ukraine says service was restored on 24 October, after nearly two weeks of disruption.
-
-Zelensky said on 12 November that limits had returned. SpaceX denied making any change.
-
-Nine US senators asked the Pentagon&\#x27;s inspector general, an internal watchdog, to investigate. The office declined.
-
-Representative Sam Liccardo&\#x27;s bill would pause new federal money to SpaceX until investigations into the restrictions end.
-
-**「Why it matters」** The limits affect how Ukraine defends itself. Zelensky said in November that the speed caps made it much harder to shoot down fast, jet-powered Shahed attack drones arriving from occupied areas.
-
-The case also raises questions about who controls a vital wartime network. Democratic Senator Richard Blumenthal said SpaceX had not revealed who decided on the cuts, or what power it keeps to restrict military communications. Senator Ruben Gallego, also a Democrat, accused Musk of acting alone to change the course of the war and then misleading the public.
-
-**「Background」** Starlink is SpaceX&\#x27;s network of satellites that provides internet access. Ukraine has depended on it since Russia&\#x27;s full-scale invasion in February 2022, including to coordinate troops and guide drones. Interceptor drones are used to destroy incoming enemy drones.
-
-In early 2026, SpaceX and Ukraine&\#x27;s Defence Ministry worked together to stop Russia using Starlink to steer its attack drones. Ukraine began allowing only checked and registered terminals to work.
-
-In a BBC interview published on 26 November, Zelensky said that service was back to normal in Ukrainian-held territory, but limits remained in occupied areas.
-
-**「What comes next」** Democrats, who take control of both houses of Congress in January, have said they intend to investigate SpaceX and Musk over the restrictions.
-
-**「Still unclear」** Accounts conflict over who was behind the October decision, given Musk&\#x27;s earlier reference to US authorities and Trump&\#x27;s denial. SpaceX&\#x27;s 80mph figure also differs from the 100mph limit that Ukraine reported.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html">SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits</a></li>
-<li><a href="https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184">SpaceX says it slowed Starlink in Ukraine over unauthorized drone use</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract">Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?</a></li>
-<li><a href="https://unn.ua/en/news/the-ukrainian-side-responded-to-spacexs-statement-about-limiting-starlink-speeds">The Ukrainian side responded to SpaceX&#x27;s statement about limiting Starlink speeds</a></li>
-<li><a href="https://www.satellitetoday.com/connectivity/2026/10/14/musk-says-u-s-government-is-in-control-of-starlink-speeds-for-ukraines-military/">Musk Says U.S. Government is in Control of Starlink Speeds for Ukraine’s Military</a></li>
-<li><a href="https://scmp.com/news/world/russia-central-asia/article/3371563/musk-ordered-slowdown-starlink-service-ukraine-military-relies-report-says">Musk ordered slowdown of Starlink service Ukraine military relies on, report says</a></li>
-<li><a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits">SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington</a></li>
-<li><a href="https://forbes.ua/news/obmezennia-starshield-vid-spacex-prizveli-do-zrivu-vsix-misii-ukrayinskix-droniv-axios-13112026-43742">Усі місії дронів зривалися через обмеження Starshield. SpaceX заперечує будь-які зміни в роботі системи — Forbes.ua</a></li>
-<li><a href="https://abcnews.com/International/pentagon-inspector-general-declines-investigate-starlink-disruptions-ukraine/story?id=137662539">Pentagon inspector general declines to investigate Starlink disruptions in Ukraine - ABC News</a></li>
-<li><a href="https://thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds">Russia and Ukraine begin ceasefire as Starlink admits limiting drone speeds</a></li>
-<li><a href="https://english.nv.ua/nation/lawmakers-slam-spacex-s-brazen-throttling-of-ukraine-s-starshield-50670674.html">Lawmakers slam SpaceX’s ‘brazen’ throttling of Ukraine’s Starshield / The New Voice of Ukraine</a></li>
-<li><a href="https://euronews.com/2026/02/02/musks-spacex-and-ukraines-defence-ministry-to-block-russias-use-of-starlink">Newsletter Newsletters Events Events Podcasts Videos Africanews</a></li>
-<li><a href="https://united24media.com/war-in-ukraine/starlink-is-back-to-normal-in-ukraine-but-one-restriction-still-helps-russian-jet-drones-get-through-24761">Starlink Is Back to Normal in Ukraine—But One Restriction Still Helps Russian Jet Drones Get Through — UNITED24 Media</a></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/democrats-vow-investigate-elon-musk-102945130.html">Democrats vow to investigate Elon Musk and SpaceX over restrictions on Ukraine’s wartime use of Starlink</a></li>
-<li><a href="https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/">SpaceX Confirms It Slowed Ukraine’s Starlink Access - Via Satellite</a></li>
-<li><a href="https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/">SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use</a></li>
-<li><a href="https://rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html">Breaking News</a></li>
-<li><a href="https://benton.org/node/362352">New Bill will Hold Government Contractors Accountable for Throttling Ukraine’s Defenses</a></li>
-<li><a href="https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/">Starshield restrictions still hampering Ukraine&#x27;s drone defenses, Zelensky tells BBC</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Starlink`, `#SpaceX`, `#Ukraine war`, `#satellite internet`, `#drones`
-
----
-
-<a id="item-tech-news-3"></a>
-### [SpaceX safely returns both stages of its Starship rocket](https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/) ⭐️ 8.0/10
-
-SpaceX has recovered both parts of its Starship rocket from a single test flight for the first time, catching the booster on 21 December and the spacecraft on 22 December, more than 22 hours later.
+SpaceX caught both stages of its giant Starship rocket after one test flight for the first time, grabbing the booster on 21 December and the upper craft about 22 hours later, on 22 December.
 
 rss · Ars Technica · Dec 23, 15:34
 
-**「What happened」** Starship&\#x27;s 16th test flight lifted off from Starbase, SpaceX&\#x27;s site in South Texas, on 21 December. The rocket has two parts. The lower one, called Super Heavy, is a booster that provides the first push. The upper one, called the ship, continues into space.
+**「What happened」** Starship lifted off from Texas on 21 December on its 16th test flight. It has two parts. The lower booster, called Super Heavy, provides the first push. The upper craft, known as the ship, continues into space.
 
-About six and a half minutes after launch, the booster flew back to the launch site. Large mechanical arms on the launch tower caught it in the air. It was the first catch of the newest booster design, known as Version 3.
+About six and a half minutes after launch, the booster flew back to the launch tower. Two large mechanical arms caught it. It was the first catch of the newest booster design, Version 3.
 
-The ship stayed in orbit for about a day and released 24 new Starlink internet satellites. On 22 December it returned to Texas, where tower arms caught it too.
+The ship went on into orbit and released 24 new Starlink internet satellites. Starlink is SpaceX&\#x27;s satellite internet network. On 22 December, the ship returned to the same site, and the tower arms caught it too.
 
-The success followed a partial one. On the previous flight, in November, the tower caught the ship, but the booster ran low on fuel and ended up in pieces in the Gulf of Mexico. SpaceX then kept more fuel in reserve for the booster&\#x27;s return.
+SpaceX had tried for this double success on its previous flight in November. The ship was caught then, but the booster&\#x27;s catch failed.
 
-Elon Musk, who leads SpaceX, said both parts were in good shape and would fly again. Jared Isaacman, the head of NASA, attended the launch. He called the result &quot;an extraordinary threshold crossed in space exploration&quot;.
+Elon Musk, SpaceX&\#x27;s chief, said both parts were in good shape and would fly again. The company said the ship lost only a couple of tiles from its heat shield. This is the layer that protects it from extreme heat on the way back to Earth.
 
-Catching the vehicles is not the same as reusing them quickly. SpaceX still has to show that it can bring them back regularly and that the ship&\#x27;s heat shield can be used again soon. The shield protects the ship from intense heat as it returns through the air.
+Jared Isaacman, the head of the US space agency NASA, congratulated Musk and SpaceX. He called the flight &quot;an extraordinary threshold crossed in space exploration.&quot;
 
-**「Key facts」** Starship stands about as tall as a 40-storey building.
+Outlets covering the flight described it as the first time all the main parts of an orbital rocket had been recovered. An orbital rocket is one powerful enough to put objects into orbit around Earth.
 
-NASA&\#x27;s safety advisers estimated in October that one Moon landing could need about 22 refuelling launches.
+**「Key facts」** The launch and both catches took place at Starbase, SpaceX&\#x27;s site in Texas.
 
-Musk disputed that estimate, saying the number would be more like six to eight.
+The vehicles on this flight were named Booster 23 and Ship 43.
 
-The first Starship booster for Florida launches arrived at NASA&\#x27;s Kennedy Space Center in December.
+The ship, the upper part of the rocket, is 52 metres tall.
 
-**「Why it matters」** NASA plans to use Starship to land astronauts on the Moon. Before going there, the ship must be refuelled in Earth orbit by other Starships acting as tankers. That means many launches, so reusing rockets quickly is important. Ars Technica reports that the current version would need about 20 refuelling flights.
+The launch tower with its catching arms is nicknamed &quot;Mechazilla.&quot;
 
-SpaceX also needs more frequent Starship launches to put more Starlink satellites into orbit. Isaacman said the recovery was clear progress towards the goals of Artemis, NASA&\#x27;s Moon programme.
+**「Why it matters」** Reusing both parts quickly is important for NASA, which wants Starship to land astronauts on the Moon. Before going there, a Starship must take on more fuel in Earth orbit, delivered by a series of tanker flights.
 
-**「Background」** In 2021, NASA chose Starship to carry astronauts to the lunar surface under Artemis. Testing since then has been difficult, with rockets exploding both on the ground and in flight.
+Eric Berger of the news site Ars Technica argues that the double catch therefore helps NASA too. His reporting suggests the Version 3 ship would need about 20 refuelings. Musk said in October that the number would be more like six to eight.
 
-NASA has since reshaped its plans. Artemis III, due in 2027, is now a test in orbit around Earth. The astronauts&\#x27; Orion capsule is to practise docking, or joining up, with Starship and with Blue Moon, a rival lander from Jeff Bezos&\#x27; company Blue Origin. A crewed Moon landing would follow on Artemis IV, as soon as 2028.
+**「Background」** In 2021, NASA chose Starship as a Moon lander for Artemis, its programme to return astronauts to the Moon.
 
-In October 2026, NASA&\#x27;s Aerospace Safety Advisory Panel, an independent group of advisers, raised concerns about the number of refuelling launches. It called for a review of the plans for Artemis IV.
+The number of fuel flights became a public dispute on 22 October 2026. Charlie Precourt, a former astronaut on NASA&\#x27;s independent safety panel, said the last estimate was about 22. In his view, the fuel transfers are a serious danger for Artemis IV, a mission that aims to put a crew on the Moon in 2028.
 
-**「What comes next」** SpaceX is preparing Starship&\#x27;s first launch from Florida in early 2027. It also plans its first test in 2027 of moving super-cold fuel from one Starship to another in orbit.
+Musk said that figure was far too high. The next day, NASA&\#x27;s Artemis programme manager, Jeremy Parsons, said the agency&\#x27;s estimate was not as high as 22. He said six to eight was closer to SpaceX&\#x27;s plans.
 
-**「Still unclear」** It is not known when a recovered ship or booster will fly again, or how much repair they will need. The number of tanker flights needed for a Moon landing is also disputed.
+**「What comes next」** Starship&\#x27;s first launch from Florida could come as soon as late January 2027. SpaceX plans to try moving fuel between two ships in 2027. NASA is aiming for mid-2027 for Artemis III, which will practise docking with Moon landers in Earth orbit.
+
+**「Still unclear」** SpaceX has not given a date for flying this booster or ship again. It is also not known how much repair work they will need, or exactly how many fuel flights a Moon landing will require.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase">SpaceX achieves &#x27;holy grail of rocketry&#x27; with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket</a></li>
 <li><a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/">Double catch: historic milestone for SpaceX’s revolutionary Starship launcher — Spaceflight Now</a></li>
-<li><a href="https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890">SpaceX completes historic &#x27;double catch&#x27; - ABC News</a></li>
-<li><a href="https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas">SpaceX catches both stages of Starship rocket in South Texas</a></li>
-<li><a href="https://www.ksl.com/article/51653942/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability">SpaceX scores its first double catch of Starship in Elon Musk&#x27;s drive for full rocket reusability</a></li>
-<li><a href="https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16">SpaceX recovers Super Heavy booster in its second Starship double catch attempt</a></li>
-<li><a href="https://abc7.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/">SpaceX scores its first double catch of Starship in Musk&#x27;s drive for full rocket reusability</a></li>
+<li><a href="https://www.bnnbloomberg.ca/business/technology/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/">SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability</a></li>
+<li><a href="https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability">SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability - Universe Today</a></li>
+<li><a href="https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html">SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy ...</a></li>
+<li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success</a></li>
+<li><a href="https://www.tbsnews.net/tech/spacex-achieves-first-double-catch-starship-advances-full-rocket-reusability-1640711">SpaceX achieves first double catch of Starship, advances full rocket reusability</a></li>
 <li><a href="https://satnews.com/2026/10/24/nasa-safety-panel-urges-architecture-review-over-lunar-lander-refueling-demands/">NASA Safety Panel Urges Architecture Review Over Lunar Lander Refueling Demands</a></li>
-<li><a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/">SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing — Spaceflight Now</a></li>
-<li><a href="https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast">What&#x27;s next for Starship? SpaceX&#x27;s giant rocket is headed to the historic Space Coast in Florida for next launch</a></li>
+<li><a href="https://keeptrack.space/x-report/spacex-brief-2026-10-23">Musk Says 6-8 Flights, NASA Panel Says 22 - KeepTrack</a></li>
 <li><a href="https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/">SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight</a></li>
-<li><a href="https://www.space.com/space-exploration/artemis/do-we-know-how-many-starship-launches-spacex-will-need-to-get-nasa-astronauts-to-the-moon-no-will-its-refuelling-plan-be-simple-also-no">Do we know how many Starship launches SpaceX will need to get NASA astronauts to the moon? No. Will its refuelling plan be simple? Also no.</a></li>
+<li><a href="https://www.archyde.com/nasa-targets-mid-2027-artemis-iii-launch-for-dual-lander-tests/">NASA Targets Mid-2027 Artemis III Launch for Dual Lander Tests</a></li>
+<li><a href="https://tech.yahoo.com/science/articles/spacex-achieves-rocket-holy-grail-205000101.html">SpaceX achieves rocket ‘holy grail’ catching both Starship booster and spacecraft</a></li>
 
 </ul>
 </details>
@@ -574,67 +418,151 @@ In October 2026, NASA&\#x27;s Aerospace Safety Advisory Panel, an independent gr
 
 ---
 
-<a id="item-tech-news-4"></a>
-### [ProPublica traces crypto money to wallets it links to the Trumps](https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/) ⭐️ 7.5/10
+<a id="item-tech-news-2"></a>
+### [Dutch court bans sales of Meta&\#x27;s smart glasses](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) ⭐️ 8.0/10
 
-ProPublica reported on 22 December that $366 million from World Liberty Financial, the Trumps&\#x27; crypto firm, reached digital wallets it links to the family. Ownership is not proven. Trump has denied wrongdoing in his crypto business.
+On 24 December, an Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands immediately, citing privacy risks. Fines can reach €10 million if it disobeys. Meta says it will appeal.
 
-rss · Ars Technica · Dec 23, 15:30
+hackernews · dkams · Dec 24, 11:45 · [Discussion](https://news.ycombinator.com/item?id=51036267)
 
-**「What happened」** ProPublica, a US news organisation, followed payments on the blockchain, the public record of crypto transactions. It said more than $256 million of the total went to wallets it links to President Donald Trump. Other money went to wallets it connects to his sons Donald Trump Jr. and Eric.
+**「What happened」** The Amsterdam District Court ruled in two urgent cases heard together. One was brought by Offlimits and The Firewall, two Dutch foundations. The other came from the Consumentenbond, the national consumers&\#x27; association. The sales ban covers Meta&\#x27;s own models and those released with Ray-Ban and Oakley.
 
-A crypto wallet is an account identified by a string of letters and numbers, not a name. ProPublica made the link because payment dates and amounts closely matched details released by Trump and World Liberty. It said only internal company records could settle who owns the wallets.
+The judges found that the discreet design and a small recording light that does not work well enough make secret filming easier. They held Meta responsible too, not only the people wearing the glasses, because it sells them without good enough safeguards.
 
-The money moved in three rounds in 2025: January, February and June. The first included about $38 million in ether, a major cryptocurrency, days before Trump returned to office. February&\#x27;s round was the largest, at about $268 million.
+The court also dealt with data. Meta may not process recordings of people living in the Netherlands without a legal basis under European privacy law. It also may not use them to train its artificial intelligence \(AI\) systems.
 
-That February round included $186 million in ether. Hours after that payment, Eric Trump publicly encouraged people to buy ether, according to accounts of ProPublica&\#x27;s findings. A World Liberty spokesperson said there is &quot;nothing improper&quot; about believing in ether&\#x27;s long-term value.
+If Meta does not obey, penalties of €100,000 a day can apply from 18 January 2027, up to €10 million. The ruling takes effect even while an appeal is under way. Claims against EssilorLuxottica, Meta&\#x27;s eyewear partner, were rejected because they were not supported well enough.
 
-The White House, Trump and his sons did not answer ProPublica&\#x27;s requests for comment. World Liberty would not discuss the wallets. A spokesperson said publicly tying addresses to named people exposes them to fraud and attacks.
+Meta said it fundamentally disagrees. It argues that the court wrongly judged how its products and privacy protections work, and that the glasses follow privacy law. It says their safeguards go further than those on smartphones. At the hearing on 26 November, Meta argued that a maker cannot be blamed for every deliberate misuse. It also said the recording light shows when someone is filming.
 
-The company also said all buyers of its tokens pass identity and anti-money-laundering checks. Its lawyers told ProPublica that buying tokens does not buy access to, or influence over, anyone in the federal government.
+The Consumentenbond welcomed the ruling and called the glasses a danger to privacy. Offlimits director Robbert Hoving called it fantastic news for everyone.
 
-Trump had already defended his crypto earnings in a CNBC interview in July, after his financial disclosure. He said he did not know about the ventures, although he could, and that there was &quot;nothing illegal&quot; about them.
+**「Key facts」** Court: Amsterdam District Court, ruling in summary proceedings, a fast procedure for urgent cases.
 
-**「Key facts」** Trump disclosed more than $1.4 billion in crypto-related income for 2025, Reuters reported.
+Deadline: Meta must show in writing by 17 January 2027 how it is complying.
 
-World Liberty produced nearly $800 million of that for Trump companies, according to Reuters.
+Case numbers: KG ZA 26-899 and KG ZA 26-901.
 
-Trump&\#x27;s meme coins, tokens built around a name or joke, brought in $635 million.
+Glasses already sold: the court refused the foundations&\#x27; demand that Meta change them to block recording.
 
-ProPublica&\#x27;s money trail ends at Coinbase, the crypto exchange where Trump holds his crypto.
+**「Why it matters」** Shoppers in the Netherlands should no longer be offered these glasses by Meta. The ruling also aims to protect bystanders, who may not know they are being recorded.
 
-**「Why it matters」** The findings concern money reaching a sitting president&\#x27;s family from a business with outside investors. House Democrats argue that World Liberty raises corruption concerns.
+The effect outside the country is limited for now, as the order covers only the Netherlands. Gene Munster, a technology investor, predicted little to no impact on Meta or Apple. The Dutch privacy watchdog, known as the AP, said privacy protection should not depend on lawsuits against manufacturers.
 
-Token buyers have also been hit. Reuters estimated that holders of World Liberty&\#x27;s token, WLFI, lost about $1.84 billion on paper in a three-day crash that began in late November. Paper losses are falls in value, not necessarily money lost through sales.
+**「Background」** Meta&\#x27;s glasses have built-in cameras. Complaints that people, especially women, were filmed without consent led to pressure in several countries.
 
-**「Background」** Early in 2025, Chinese-born crypto billionaire Justin Sun was a major World Liberty investor while facing a fraud case from the Securities and Exchange Commission \(SEC\), the US market regulator. The SEC paused that case in February 2025. In March 2026, it moved to end it, in a deal where a Sun-linked company agreed to pay $10 million without admitting or denying the claims.
+In September, the Dutch government said it saw no case for a general ban on camera glasses. In October, after Meta refused demands to stop selling them, the groups went to court.
 
-In February 2026, the Wall Street Journal reported that a company backed by Sheikh Tahnoon bin Zayed, a senior United Arab Emirates royal, had agreed to pay $500 million for 49% of World Liberty. The deal came days before Trump&\#x27;s January 2025 inauguration.
+On 19 November, the AP advised people not to buy AI camera glasses, after studying six models. It did not name Meta or call for a ban.
 
-On 23 December, the Journal reported that this stake had been donated to a new US charitable trust. The UAE said its government had encouraged the move.
+The privacy law at issue is the General Data Protection Regulation \(GDPR\). These European Union rules say organisations need a valid legal reason to collect or use personal information.
 
-**「What comes next」** Democrats, who won the House in November, plan to investigate Trump family crypto businesses after the new Congress meets in January. World Liberty also needs final approval for a bank charter, a licence that House Democrats want regulators to block or delay.
+**「What comes next」** Meta says it will appeal. It must report on compliance by 17 January 2027, and daily penalties can apply from 18 January. Because this is a temporary ruling, the dispute can still go to a full trial.
 
-**「Still unclear」** The wallet owners have not been confirmed. World Liberty&\#x27;s response did not settle whether the wallets ProPublica identified belong to Trump or his sons.
+**「Still unclear」** What the ruling means for glasses already sold. The Consumentenbond says Meta must adjust them to meet privacy law. A court spokesperson stressed that the ruling bans sales and is not a general ban on using them.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland">Rechter verbiedt verkoop van Meta-camerabrillen in Nederland</a></li>
+<li><a href="https://www.ksat.com/business/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/">Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns</a></li>
+<li><a href="https://techcentral.co.za/dutch-court-bans-meta-smart-glasses/289852/">Dutch court bans sales of Meta&#x27;s smart glasses</a></li>
+<li><a href="https://nltimes.nl/2026/11/26/meta-defends-ai-glasses-court-dutch-groups-demand-ban">Meta defends AI glasses in court as Dutch groups demand ban</a></li>
+<li><a href="https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak">Verbod camerabril van Meta. Consumentenbond blij met uitslag</a></li>
+<li><a href="https://www.rd.nl/a/consumentenbond-ontzettend-blij-met-verbod-op-verkoop-meta-bril">Consumentenbond ‘ontzettend blij’ met verbod op verkoop Meta-bril</a></li>
+<li><a href="https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602">ECLI:NL:RBAMS:2026:12602, Rechtbank Amsterdam, C/13/795193 / KG ZA 26-901</a></li>
+<li><a href="https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12601">ECLI:NL:RBAMS:2026:12601, Rechtbank Amsterdam, C/13/795186 / KG ZA 26-899</a></li>
+<li><a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Offlimits and The Firewall Win: Judge Bans Meta Glasses Effective Immediately</a></li>
+<li><a href="https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html">Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple</a></li>
+<li><a href="https://www.rd.nl/a/ap-privacy-mag-niet-afhangen-van-rechtszaken-tegen-fabrikanten">AP: privacy mag niet afhangen van rechtszaken tegen fabrikanten</a></li>
+<li><a href="https://nltimes.nl/2026/10/13/dutch-organization-preparing-lawsuit-meta-refuses-stop-selling-ai-glasses">Dutch organization preparing lawsuit after Meta refuses to stop selling AI glasses</a></li>
+<li><a href="https://nltimes.nl/2026/10/15/dutch-consumers-org-also-sues-meta-ai-glasses-hearing-set-november-26">Dutch consumers org. also sues Meta over AI glasses; Hearing set for November 26</a></li>
+<li><a href="https://www.njb.nl/nieuws/ai-camerabrillen-ernstige-risico-s-voor-gebruikers-en-omstanders/">ai camerabrillen ernstige risico s voor gebruikers en omstanders</a></li>
+<li><a href="https://www.bnr.nl/nieuws/tech-innovatie/10617798/verkoopverbod-meta-bril-in-nederland">Rechter verbiedt verkoop Meta-bril in Nederland, Meta gaat in beroep</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Meta smart glasses`, `#Privacy`, `#GDPR`, `#Court ruling`, `#Netherlands`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [SpaceX confirms it limited Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+
+SpaceX confirmed on 23 December that it in October capped the travel speed of connected Starlink devices in Ukraine at 80mph, alleging unauthorised drone use. Ukraine rejects that accusation. The company says limits remain in Russian-occupied areas.
+
+rss · BBC Technology · Dec 24, 12:52
+
+**「What happened」** In a statement on its website, SpaceX said it learned in mid-October that Ukraine&\#x27;s service plan could be used for drone warfare. It said this broke the terms of its contract with the US Air Force, which pays for the connections in question. It then set a default limit of 80mph \(129km/h\) on how fast a connected device could move and stay online.
+
+The company said it later found widespread unauthorised drone activity, including through Starlink equipment bought commercially. It argues that it never agreed to support this kind of use. It says military use is allowed only in limited cases, under separate government contracts.
+
+SpaceX said it quickly and voluntarily removed the 80mph cap on lines under Ukraine&\#x27;s group service plan, to protect civilians. It kept the cap in territory controlled by Russia, to stop attack drones using its network. It also said the US Air Force confirmed that the speed changes followed the agreement.
+
+Ukraine disputes the company&\#x27;s account. Denys Sienik, its acting ambassador in Washington, said slow-moving aircraft had been included in the contract. He said Ukraine had received no warning of any misuse before the limits began. Serhii Beskrestnov, an adviser to President Volodymyr Zelensky, has also denied that Ukraine broke the terms. Ukraine says its operations in occupied areas are defensive.
+
+The admission follows a different explanation from Elon Musk, who owns SpaceX. In October he said Starshield, the company&\#x27;s military satellite system, was controlled by the US government. President Donald Trump, Secretary of State Marco Rubio and Defense Secretary Pete Hegseth have denied that their side ordered the limits.
+
+**「Key facts」** The US Air Force contract covers about 3,500 Starshield mobile connections for Ukraine, SpaceX says.
+
+According to SpaceX, those connections are for use on land and sea, not in aircraft.
+
+Civilian connections were already limited to 35mph; SpaceX says it made only minor changes to them.
+
+Representative Sam Liccardo&\#x27;s bill seeking more openness about SpaceX contracts was introduced on 16 December.
+
+**「Why it matters」** Ukraine uses these links to defend against Russian attacks. Zelensky has said the speed limits stopped fast interceptor drones, which are used to shoot down Russia&\#x27;s jet-powered attack drones. According to him, the October limits grounded 2,000 interceptors paid for by a European country, and civilians died during the disruption.
+
+The case also raises the question of how much control a private company has over a country&\#x27;s war effort. Democratic Senator Ruben Gallego accused Musk of changing the course of a conflict on his own, at the cost of civilian lives.
+
+**「Background」** Starlink provides internet through satellites. Ukraine has relied on it, and on the military version, Starshield, since Russia&\#x27;s full-scale invasion in February 2022. In February 2026, SpaceX and Ukraine&\#x27;s defence ministry worked together to block Russian forces from using Starlink.
+
+In October, Ukraine reported new limits, saying drones lost their connection above about 100mph \(160km/h\). It later said service was restored on 24 October. In November, Zelensky said the limits were back, which SpaceX denied.
+
+Nine senators from both main US parties asked the Pentagon&\#x27;s internal watchdog to investigate. It declined in late October, pointing them to the Air Force and Space Force.
+
+**「What comes next」** Democrats in Congress have vowed to investigate SpaceX and Musk in January, when they take control of both the House of Representatives and the Senate.
+
+**「Still unclear」** It is disputed whether Ukraine&\#x27;s contract allowed the drone use. Accounts also differ on who ordered the limits and whether any still affect Ukrainian-held areas. SpaceX&\#x27;s figure of 80mph is lower than the roughly 100mph limit reported in October.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/">SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time</a></li>
+<li><a href="https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/">SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract">Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?</a></li>
+<li><a href="https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184">SpaceX says it slowed Starlink in Ukraine over unauthorized drone use</a></li>
+<li><a href="https://zn.ua/ukr/war/spacex-zajavila-shcho-v-ukrajini-masovo-vikoristovuvali-starlink-na-dronakh-bez-dozvolu-reuters.html">SpaceX заявила, що в Україні масово використовували Starlink на дронах без дозволу компанії — Reuters</a></li>
+<li><a href="https://fortune.com/2026/10/19/ukraine-starlink-starshield-drone-speed-limit-musk-trump/">Ukraine’s drones lose their Starlink link above 100 mph. Musk, Rubio, and Trump all say it wasn’t them</a></li>
+<li><a href="https://www.ibtimes.co.uk/lawmakers-press-elon-musk-who-ordered-ukraine-starshield-slowdown-trump-marco-rubio-deny-role-1834399">Lawmakers Press Elon Musk on Who Ordered Ukraine Starshield Slowdown as Trump and Marco Rubio Deny Role</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use">SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’</a></li>
+<li><a href="https://www.euronews.com/2026/11/12/zelenskyy-starlink-again-facing-restrictions-in-ukraine-hampering-russian-drone-intercepti">Zelenskyy: Starlink again facing restrictions in Ukraine, hampering Russian drone interceptions</a></li>
+<li><a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits">SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington</a></li>
+<li><a href="https://www.benzinga.com/markets/tech/26/12/64424906/spacex-starlink-ukraine-congressional">SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash - Benzinga</a></li>
+<li><a href="https://euronews.com/2026/02/02/musks-spacex-and-ukraines-defence-ministry-to-block-russias-use-of-starlink">Newsletter Newsletters Events Events Podcasts Videos Africanews</a></li>
+<li><a href="https://www.axios.com/2026/11/12/ukraine-starshield-restricted-spacex-russia-zelensky">Zelensky says Musk-owned satellite system throttled again, Space X denies it</a></li>
+<li><a href="https://www.cnn.com/2026/10/28/politics/pentagon-watchdog-declines-request-investigate-starshield-ukraine">Pentagon watchdog declines bipartisan request to investigate Starshield slowdowns in Ukraine</a></li>
+<li><a href="https://fortune.com/2026/12/24/democrats-investigate-elon-musk-spacex-ukraine-starlink/">Democrats vow to investigate Elon Musk and SpaceX over restrictions on Ukraine’s wartime use of Starlink</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#SpaceX`, `#Starlink`, `#Ukraine war`, `#drone warfare`, `#satellite internet`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [ProPublica links $366 million in crypto payments to Trump family](https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/) ⭐️ 7.5/10
+
+ProPublica reported on 22 December that it traced $366 million to crypto wallets \(accounts\) it linked to Trump&\#x27;s family, through their firm World Liberty Financial. Wallet ownership is not certain, and Trump has denied any conflict of interest.
+
+rss · Ars Technica · Dec 23, 15:30
+
+**「Background」** Trump started World Liberty with his sons, and it launched in 2024 planning to sell digital tokens giving buyers a limited say in the business. Trump&\#x27;s financial disclosure showed his earnings from the firm, but not exactly who paid or when.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771">ProPublica Traces $366 Million in Trump Family Crypto Payments</a></li>
 <li><a href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial">We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons</a></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/propublica-links-366m-crypto-transfers-183931493.html">ProPublica Links $366M in Crypto Transfers to Trump Wallets</a></li>
-<li><a href="https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds">Eric Trump Said &#x27;You Can Thank Me Later&#x27; Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Benzinga</a></li>
-<li><a href="https://news.bloomberglaw.com/ip-law/trump-insists-theres-nothing-wrong-with-his-big-crypto-gains">Trump Insists ‘There’s Nothing Wrong’ With His Big Crypto Gains</a></li>
-<li><a href="https://www.thestar.com.my/news/world/2026/07/01/trump-reports-over-14-billion-in-income-from-crypto-ventures">Trump reports over $1.4 billion in income from crypto ventures</a></li>
-<li><a href="https://liccardo.house.gov/media/press-releases/world-liberty-financials-token-crash-and-corruption-warrant-investigation">World Liberty Financial’s Token “Crash” and Corruption Warrant Investigation</a></li>
-<li><a href="https://financefeeds.com/house-democrats-urge-occ-to-block-trump-lonked-world-libertys-bank-charter-after-wlfi-crash/">World Liberty Charter: Democrats Cite $1.84B WLFI Losses</a></li>
-<li><a href="https://www.cnbc.com/2026/02/01/spy-sheikh-stake-trump-crypto.html">United Arab Emirates&#x27; &#x27;Spy Sheikh&#x27; bought secret stake in Trump crypto company: WSJ</a></li>
-<li><a href="https://www.al-monitor.com/originals/2026/12/uae-royal-sheikh-tahnoon-pulls-49-stake-trumps-crypto-firm">UAE royal Sheikh Tahnoon pulls 49% stake from Trump’s crypto firm - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012</a></li>
-<li><a href="https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats">Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations</a></li>
-<li><a href="https://www.foxbusiness.com/markets/trumps-stablecoin-chosen-2-billion-abu-dhabi-investment-binance-co-founder-says">Trump&#x27;s stablecoin chosen for $2 billion Abu Dhabi investment in Binance, co-founder says</a></li>
-<li><a href="https://paymentexpert.com/2026/11/05/trump-crypto-democratic-probe-midterm/">Trump crypto ties face Democratic probes after midterm wins</a></li>
-<li><a href="https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714">Democrats push to block World Liberty Financial bank charter after crypto turmoil</a></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/propublica-found-crypto-wallets-used-010418902.html">ProPublica Found The Crypto Wallets Used To Funnel Hundreds Of Millions To Trump And His Sons</a></li>
-<li><a href="https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496">Justin Sun, Tron Foundation Limited, BitTorrent Foundation Ltd., Rainberry, Inc., and DeAndre Cortez Way</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-03-05/sec-ends-case-against-crypto-billionaire-justin-sun">SEC Ends Case Against Crypto Billionaire Justin Sun</a></li>
 
 </ul>
 </details>
@@ -644,64 +572,71 @@ On 23 December, the Journal reported that this stake had been donated to a new U
 ---
 
 <a id="item-tech-news-5"></a>
-### [SpaceX cleared to launch up to 1 million data center satellites](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) ⭐️ 7.5/10
+### [US approves SpaceX plan for up to 1 million data satellites](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) ⭐️ 7.5/10
 
-Astronomers are warning that SpaceX&\#x27;s plan for up to 1 million data centre satellites could badly harm views of the night sky. US regulators approved it on 25 November. SpaceX says it will limit harmful interference.
+On 25 November, the US Federal Communications Commission approved, with conditions, SpaceX&\#x27;s plan for up to 1 million data center satellites. Astronomers warn of serious harm to night-sky research. SpaceX says it will limit interference.
 
 rss · The Verge · Dec 24, 12:00
 
-**「What happened」** On 25 November, the Federal Communications Commission \(FCC\) approved SpaceX&\#x27;s plan, called Starmind. The satellites would work as data centres, meaning computers that in this case run artificial intelligence \(AI\) from orbit. Amazon&\#x27;s satellite business, the satellite company Viasat and the American Astronomical Society \(AAS\) had opposed the application.
+**「What happened」** SpaceX calls the project Starmind. Its satellites would work as data centers, the computer sites that power services such as artificial intelligence \(AI\), but in orbit. The approval came from the Space Bureau, a part of the Federal Communications Commission \(FCC\), which regulates satellite communications.
 
-The approval has limits. The FCC accepted SpaceX&\#x27;s plan for handling space debris only for satellites below 600 kilometres. It has not yet approved that plan for those flying higher.
+The bureau did not give SpaceX everything it asked for. For now, the permission is limited in areas such as orbit height. Before using satellites above 600 km, SpaceX must submit a final plan for dealing with space debris. The bureau also postponed a decision on SpaceX&\#x27;s request to drop a rule on how quickly dead satellites must fall from orbit.
 
-The AAS reacted on 25 November with dismay. It raised concerns about reflected light, radio signals and waste heat. The next day, the European Southern Observatory \(ESO\), which runs major telescopes in Chile, also voiced concern.
+Amazon, which runs a rival satellite network, the internet company Viasat and the American Astronomical Society had asked the FCC to reject the plan. The bureau denied their petitions. Amazon had argued that the proposal was an ambition rather than a real plan. FCC Chairman Brendan Carr supported the project as part of progress in computing in space.
 
-SpaceX told the FCC in a filing that Starmind would reduce harmful interference with radio astronomy, optical \(visible light\) astronomy and science missions. The FCC accepted SpaceX&\#x27;s commitment to work with the US National Science Foundation as enough to address optical astronomy concerns. It said many other objections, including whether the idea can work, were outside its powers.
+The European Southern Observatory \(ESO\), which runs large telescopes in Chile, criticized the decision. It said the satellites would change the night sky for everyone. It also warned that the streaks in telescope images would be more than astronomers could correct.
 
-Critics are still pressing. DarkSky International, which campaigns against light pollution, has asked the FCC to reconsider. It is joined by Environment America and Public Employees for Environmental Responsibility, an advocacy group. The environmental law group Earthjustice represents all three.
+SpaceX told the FCC that Starmind would reduce harmful interference with optical astronomy, radio astronomy and science missions. In March, it said it had put huge resources into ways of limiting its satellites&\#x27; effects on astronomy.
 
-**「Key facts」** Just over 17,000 active satellites now orbit Earth, according to The Verge.
+ESO astronomer Olivier Hainaut has credited SpaceX with trying to make satellites reflect less light. But he says the very large size of the planned data centers would cancel much of that benefit.
 
-About 65% of today&\#x27;s active satellites belong to SpaceX, NPR reports.
+**「Key facts」** SpaceX must have its first satellite working in orbit by 25 November 2033.
 
-SpaceX must launch its first Starmind satellite by November 2033 to meet FCC conditions.
+It must deploy 10% of the fleet by November 2035 and half by November 2038.
 
-The FCC schedule requires 100,000 satellites by 2035, 500,000 by 2038 and 1 million by 2040.
+The deadline for the full fleet is 25 November 2040.
 
-**「Why it matters」** The change could affect both researchers and people who simply look up. An ESO study estimated that hundreds of Starmind satellites would be visible for much of each night, and at times several thousand.
+ESO says no more than 100,000 satellites, all too faint for the naked eye, should orbit Earth.
 
-ESO astronomer Olivier Hainaut has estimated that serious damage to ground-based astronomy begins at about 100,000 satellites in low orbit. Scientific American reports that sunlit satellites after dusk and before dawn would make tracking asteroids harder. Heat given off by the spacecraft could also disturb observations.
+**「Why it matters」** Professional astronomers could lose data. Hainaut estimates that ESO&\#x27;s Very Large Telescope in Chile could lose up to 10% of the pixels, or picture points, in every image.
 
-**「Background」** SpaceX, Elon Musk&\#x27;s rocket and satellite company, applied to the FCC on 30 January 2026. The FCC is the US agency that licenses satellite communications.
+The public could also notice. ESO&\#x27;s study found that hundreds of the satellites would be visible for much of each night, and sometimes several thousand.
 
-In July, groups represented by Earthjustice asked the FCC to pause orbital data centre applications and study their combined environmental effects. Their concerns included rocket pollution, debris and harm to astronomy.
+ESO also warns of radio noise that would disturb radio telescopes, pollution of the atmosphere from launches and falling satellites, and a risk of chain collisions in crowded orbits.
 
-Also in July, an ESO study warned that proposals for more than 1.7 million satellites, from various projects, would have &quot;devastating consequences&quot; for astronomy.
+**「Background」** SpaceX, led by Elon Musk, asked the FCC for permission in early 2026. The company already runs Starlink, a large network of internet satellites.
 
-Other companies want to put data centres in space too. Blue Origin, Jeff Bezos&\#x27;s space company, has asked to launch up to 51,600 satellites.
+Astronomers objected before the decision. ESO, the Royal Astronomical Society \(a British scientific body\) and the International Astronomical Union \(a world body of astronomers\) filed opposition. They also opposed a separate plan by the company Reflect Orbital for 50,000 mirrors in space.
 
-**「What comes next」** Musk has said the first AI satellites, using Nvidia chips, will start launching between October and December 2027. He expects significant numbers in 2028. The FCC is still reviewing other companies&\#x27; orbital data centre proposals.
+In March, Carr publicly criticized Amazon for launching its own satellites slowly, after it opposed SpaceX&\#x27;s plan.
 
-**「Still unclear」** It is not known exactly how bright the satellites will be, or when the FCC will answer the request to reconsider. The technology is also unproven, and the plan depends on SpaceX&\#x27;s giant Starship rocket being reused quickly and often.
+Satellites already cause problems for astronomy because they reflect sunlight. More than 17,000 active satellites now orbit Earth.
+
+**「What comes next」** SpaceX has said it expects to start launching Starmind satellites in 2027. Because the decision was made by an FCC bureau, not the full commission, it can still be challenged. DarkSky International, Environment America and the group PEER have already asked the FCC to reconsider, saying environmental and health effects were not studied.
+
+**「Still unclear」** Astronomers say SpaceX has not shared key technical details, so the satellites&\#x27; real brightness is uncertain. The timetable is also uncertain: large-scale launches depend on SpaceX&\#x27;s giant Starship rocket, which is still in development.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation">FCC Approves SpaceX’s 1-Million Satellite Orbital Data Center Constellation</a></li>
-<li><a href="https://www.geekwire.com/2026/fcc-clears-spacex-million-satellites-starmind-data-center/">fcc clears spacex million satellites starmind data center</a></li>
+<li><a href="https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/">FCC Approves SpaceX’s 1-Million Satellite Orbital Data Center Constellation - Via Satellite</a></li>
+<li><a href="https://ppc.land/spacex-wins-fcc-approval-for-up-to-1-million-data-centers-in-orbit/">SpaceX wins FCC approval for up to 1 million data centers in orbit</a></li>
+<li><a href="https://www.lexology.com/library/detail.aspx?g=8456d5aa-05e9-4615-8f8c-302d236097cc">FCC Conditionally Authorizes SpaceX Orbital Data Centers - Lexology</a></li>
+<li><a href="https://www.astronomy.com/science/fcc-approves-spacexs-million-satellite-data-center/">FCC approves SpaceX’s million-satellite data center</a></li>
 <li><a href="https://optics.org/news/eso-criticizes-us-fccs-approval-of-proposed-launch-of-one-million-space-data-centers">European Southern Observatory criticizes FCC approval of launching one million space data centers</a></li>
-<li><a href="https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/">Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan</a></li>
-<li><a href="https://peer.org/groups-call-on-fcc-reconsider-approval-for-spacex-one-million-data-centers/">Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space</a></li>
 <li><a href="https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers">Astronomers are alarmed about SpaceX’s plans for a million orbiting AI data centers : NPR</a></li>
-<li><a href="https://stockanalysis.com/news/astronomers-warn-spacex-starmind-night-sky/">Astronomers warn SpaceX&#x27;s million-satellite Starmind network would brighten the sky, cause other issues</a></li>
-<li><a href="https://cybrary.fomb.org/pages/Earthjustice%20FCC%20Dark%20Sky%20Internationa-PEER-Environment%20America%20Petition%20on%20Data%20Centers%20in%20Space%207-8-26.pdf">Before the FEDERAL COMMUNICATIONS COMMISSION Washington, D.C. 20554</a></li>
-<li><a href="https://www.datacenterdynamics.com/en/news/coalition-of-environmental-action-groups-petition-fcc-to-halt-orbital-data-center-applications/">Coalition of environmental action groups petition FCC to halt orbital data center applications - DCD</a></li>
-<li><a href="https://finance.yahoo.com/markets/stocks/article/spacex-orbital-data-center-launch-moved-up-to-2027-musk-says-142539276.html">SpaceX unveils Starbase launch site in Louisiana, moves up orbital data center launch timeline</a></li>
-<li><a href="https://nai500.com/blog/2026/08/spacex-s-space-data-bet-tests-physics-cash-and-musk-s-timeline/">SpaceX’s Space Data Bet Tests Physics, Cash and Musk’s Timeline</a></li>
+<li><a href="https://www.eso.org/public/news/eso2607/">&quot;Beyond the limit&quot;: one million satellites and mirrors in space pose grave threat to the night sky</a></li>
+<li><a href="https://www.space.com/space-exploration/satellites/spacexs-1-million-orbiting-ai-data-centers-could-ruin-astronomy-scientists-say">SpaceX plan for 1 million orbiting AI data centers could ruin astronomy, scientists say</a></li>
+<li><a href="https://fortune.com/2026/02/01/spacex-fcc-approval-filing-data-center-constellation-space-construction-ai/?rand=8593">spacex fcc approval filing data center constellation space construction ai</a></li>
+<li><a href="https://www.ras.ac.uk/news-and-press/news/spacex-and-reflect-orbital-plans-would-permanently-scar-night-sky">SpaceX and Reflect Orbital plans would &#x27;permanently scar&#x27; night sky</a></li>
+<li><a href="https://www.cnbc.com/2026/03/11/fcc-chair-amazon-spacex-data-center-space.html">FCC chair slams Amazon for slow satellite launches after it opposed SpaceX data center plan</a></li>
+<li><a href="https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html">What is SpaceX&#x27;s Starmind, Elon Musk&#x27;s plan to put data centers in space?</a></li>
+<li><a href="https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites">Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites</a></li>
+<li><a href="https://peer.org/groups-call-on-fcc-reconsider-approval-for-spacex-one-million-data-centers/">Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#orbital data centers`, `#SpaceX Starmind`, `#FCC regulation`, `#satellite megaconstellations`, `#astronomy and night sky`
+**Tags**: `#orbital data centers`, `#SpaceX Starmind`, `#FCC regulation`, `#satellite megaconstellations`, `#astronomy`
 
 ---
 

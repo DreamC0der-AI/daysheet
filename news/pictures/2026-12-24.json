@@ -1,4 +1,69 @@
 {
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
+    "file": "Shanghai-Yangshan-Port-Containers2013-01.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Shanghai-Yangshan-Port-Containers2013-01.JPG/960px-Shanghai-Yangshan-Port-Containers2013-01.JPG",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Shanghai-Yangshan-Port-Containers2013-01.JPG/1920px-Shanghai-Yangshan-Port-Containers2013-01.JPG",
+    "width": 960,
+    "height": 639,
+    "credit": "Bruno Corpet (Quoique)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shanghai-Yangshan-Port-Containers2013-01.JPG",
+    "caption": "The container terminal at Yangshan deep-water port, Shanghai, 2013.",
+    "alt": "Western end of the container terminal at Yangshan deep-water port."
+  },
+  "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss": {
+    "file": "Puno cityscape.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Puno_cityscape.jpg/960px-Puno_cityscape.jpg",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Puno_cityscape.jpg/1920px-Puno_cityscape.jpg",
+    "width": 960,
+    "height": 640,
+    "credit": "Tydence Davis from Las Vegas",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puno_cityscape.jpg",
+    "caption": "The city of Puno, built up the cliffs, in 2016.",
+    "alt": "View of Puno's buildings rising up steep slopes."
+  },
+  "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss": {
+    "file": "С-400 «Триумф».JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/1920px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+    "width": 960,
+    "height": 640,
+    "credit": "Соколрус",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+    "caption": "An S-400 Triumf air defence system, photographed in 2015.",
+    "alt": "An S-400 Triumf air defence missile system."
+  },
+  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": {
+    "file": "Starbase.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Starbase.jpg/960px-Starbase.jpg",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Starbase.jpg/1920px-Starbase.jpg",
+    "width": 960,
+    "height": 640,
+    "credit": "Jenny Hautmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Starbase.jpg",
+    "caption": "Starship craft and a booster at SpaceX's Starbase in Texas, 2023.",
+    "alt": "Starbase sign beside a highway, with a booster, Starships and tall assembly buildings."
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602": {
+    "file": "Meta HQ 2023.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1920px-Meta_HQ_2023.png",
+    "width": 960,
+    "height": 519,
+    "credit": "InvadingInvader",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+    "caption": "Meta's main headquarters seen from the air, 2023.",
+    "alt": "Aerial view of Meta's headquarters with its sign in view."
+  },
   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
     "file": "Starlink Dish 20250111 101122.jpg",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Starlink_Dish_20250111_101122.jpg/960px-Starlink_Dish_20250111_101122.jpg",
@@ -10,6 +75,19 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Starlink_Dish_20250111_101122.jpg",
     "caption": "A Starlink dish on a cruise ship, 2025.",
-    "alt": "A Starlink satellite internet dish aboard a cruise ship."
+    "alt": "A Starlink satellite internet dish mounted on a cruise ship."
+  },
+  "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/": {
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "src2x": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "width": 960,
+    "height": 1200,
+    "credit": "Daniel Torok",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "caption": "President Donald Trump in his official second-term portrait, 2025.",
+    "alt": "Official portrait of President Donald Trump."
   }
 }
