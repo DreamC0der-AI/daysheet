@@ -15,11 +15,12 @@ The AI work uses the Claude plan you are signed in to in Claude Code, so there i
 It counts toward your plan's usage limits. If a run says "Not logged in", run `claude`, then `/login`.
 `run_horizon.py` makes this connection; Horizon's own code is not changed.
 
-## Saving an edition to GitHub
+## Publishing an edition
 
     ./publish.sh
 
 This uploads the new edition (`news/` and `site/`) to the `main` branch. Changes to the scripts are not included.
+GitHub Pages then puts `site/` online in a minute or two (`.github/workflows/publish.yml`).
 If editions are also made on another computer, run `git pull` before `./daily.sh`.
 
 ## Story pages
