@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" style="$day_colors">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | Daysheet</title>
+<meta name="description" content="$description">
+<meta property="og:title" content="$title">
+<meta property="og:description" content="$description">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../index.html#how">How it works</a>
+      <a href="../../index.html#launch">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>$group</b> <time datetime="$iso">$long_date</time></p>
+          <h1>$title</h1>
+$summary
+        </div>
+$picture
+        <p class="date" aria-hidden="true"><b>$day_number</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+$sections
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. $check AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+$sources
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+$turn
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; $year Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>

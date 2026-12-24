@@ -1,0 +1,8 @@
+# Secrets and local environments
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# Horizon is a separate download: github.com/Thysrael/Horizon
+/horizon/

@@ -1,0 +1,149 @@
+{
+  "ai": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "api_key_env": "NOT_USED_SEE_RUN_HORIZON",
+    "analysis_concurrency": 6,
+    "enrichment_concurrency": 4,
+    "languages": [
+      "en"
+    ]
+  },
+  "processing": {
+    "profiles_dir": "../news/profiles",
+    "default_profile": "world-news",
+    "profile_settings": {
+      "world-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "tech-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      }
+    }
+  },
+  "sources": {
+    "rss": [
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "category": "world",
+        "profile": [
+          "world-news",
+          "tech-news"
+        ],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "category": "world",
+        "profile": [
+          "world-news",
+          "tech-news"
+        ],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/rss",
+        "category": "world",
+        "profile": [
+          "world-news",
+          "tech-news"
+        ],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://feeds.npr.org/1004/rss.xml",
+        "category": "world",
+        "profile": [
+          "world-news",
+          "tech-news"
+        ],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "DW",
+        "url": "https://rss.dw.com/rdf/rss-en-world",
+        "category": "world",
+        "profile": [
+          "world-news",
+          "tech-news"
+        ],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "BBC Technology",
+        "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "category": "tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "category": "tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "category": "tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/feed/",
+        "category": "tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/",
+        "category": "tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      }
+    ],
+    "hackernews": {
+      "enabled": true,
+      "fetch_top_stories": 20,
+      "min_score": 200,
+      "category": "tech",
+      "profile": "tech-news"
+    }
+  },
+  "collection": {
+    "time_window_hours": 24
+  },
+  "digest": {
+    "max_items": 10,
+    "group_by": "profile",
+    "profile_order": [
+      "world-news",
+      "tech-news"
+    ],
+    "category_groups": {
+      "world": {
+        "name": "World",
+        "limit": 5,
+        "categories": [
+          "world-news"
+        ]
+      },
+      "tech": {
+        "name": "Tech",
+        "limit": 5,
+        "categories": [
+          "tech-news"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": {
+    "title": "Iraq says oil exports continue after three tankers are attacked",
+    "checked": "2026-12-24T16:29+08:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: Iraq says exports continue after three tankers were hit on 23 December; a security official told Al Jazeera Iraq could not export that day",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Floria was hit at 13:45, Wildebeest at 15:00 and then Stella, with no casualties reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "Investigators found the attacks were not launched from Iraqi territory",
+        "finding": "supported"
+      },
+      {
+        "claim": "Exports were slightly above 3 million barrels a day before the attacks, after falling below 1 million between March and June 2026",
+        "finding": "supported"
+      },
+      {
+        "claim": "Iraqi security officials have counted more than 10 drone attacks on tankers off Basra",
+        "finding": "not found"
+      },
+      {
+        "claim": "On 20 December pumping was reported stopped, and Basra Oil Company denied that exports had stopped",
+        "finding": "disputed"
+      },
+      {
+        "claim": "The Prime Minister ordered two committees on 22 December, one led by al-Aboudi to investigate and one led by al-Amiri to visit Iran",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Background",
+        "old": "crude oil pumping there had been temporarily stopped after a drone hit a tanker in Iraqi waters and debris struck a second ship.",
+        "new": "crude oil pumping there had been temporarily stopped after a drone hit a tanker in Iraqi waters and debris struck a second ship. The state-run Basra Oil Company denied that crude exports had stopped, the Iraqi News Agency reported.",
+        "why": "The company responsible for the exports publicly denied a stoppage, and the story leaves this out.",
+        "sources": [
+          "https://ina.iq/ar/local/283287-.html",
+          "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D9%85%D8%B5%D8%AF%D8%B1-%D9%8A%D9%86%D9%81%D9%8A-%D9%84%D8%B4%D9%81%D9%82-%D9%86%D9%8A%D9%88%D8%B2-%D8%AA%D9%88%D9%82%D9%81-%D8%B6%D8%AE-%D9%88%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
+    "title": "US and China extend trade truce by six months",
+    "checked": "2026-12-24T16:30+08:00",
+    "claims": [
+      {
+        "claim": "Truce extended by six months, to 10 July 2027, announced by Bessent and Greer on 23 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry confirmed the extension on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said tariffs would stay at their current levels",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Congress passed the chip bill; the House vote was 331-0",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump warned of a trade war and has not announced a veto decision",
+        "finding": "supported"
+      },
+      {
+        "claim": "China is weighing rare earth limits or a ban, per two unnamed Reuters sources",
+        "finding": "supported"
+      },
+      {
+        "claim": "Truce was due to end on 10 January 2027 after a two-month extension in September",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cutler said the extension was longer than expected and tensions could still rise in 2027",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:16+08:00",
+        "section": "Background",
+        "old": "As of 22 December, he had not indicated whether he would sign it into law.",
+        "new": "He has warned it could cause a trade war, hinting at a veto, but as of 23 December had not said whether he would sign it.",
+        "why": "Reports on 23 December say Trump signalled a possible veto, so the 22 December position is out of date.",
+        "sources": [
+          "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "What happened",
+        "old": "President Donald Trump said tariffs, which are taxes on imports, would stay at their current levels.",
+        "new": "President Donald Trump said both sides would avoid further escalation on tariffs, which are taxes on imports.",
+        "why": "Reports of Trump's remarks quote him on avoiding further escalation and mentioning some increases, not saying tariffs would stay at current levels.",
+        "sources": [
+          "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+          "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss": {
+    "title": "Coalition reports downing Houthi drones as Iran reports mine strikes",
+    "checked": "2026-12-24T16:29+08:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: the coalition says it downed four Houthi drones aimed at Riyadh, and Iran reports mine strikes",
+        "finding": "supported"
+      },
+      {
+        "claim": "The coalition destroyed a ballistic missile heading for eastern Saudi Arabia, with no injuries from debris",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Houthis claimed attacks on energy sites in Riyadh and Yanbu, and Saudi Arabia has not confirmed hits",
+        "finding": "supported"
+      },
+      {
+        "claim": "Iran says 11 vessels hit mines in two days, with no independent confirmation",
+        "finding": "not found"
+      },
+      {
+        "claim": "US Central Command rejected a similar mine claim on 13 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Brent settled at $93.90 on 22 December and fell more than 3% on 23 December after Trump's remarks",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Saudi defence minister arrived in Beijing on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Britain, France, Greece and Italy have committed military resources to Saudi air defence",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:12+08:00",
+        "section": "What happened",
+        "old": "\"unauthorized channels\" through the strait.",
+        "new": "\"unauthorized channels\" through the strait. The US military has disputed Iran's mine reports: around 13 December, its Central Command said no ship had ever hit a mine in the strait's internationally recognised shipping lanes.",
+        "why": "The story gives Iran's mine claims without the US military's public rejection of an earlier, similar claim.",
+        "sources": [
+          "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+          "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+          "https://gcaptain.com/u-s-rejects-irans-mine-claim-as-hormuz-shipping-threat-remains-severe/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss": {
+    "title": "Catherine Pollard sworn in as interim UN chief",
+    "checked": "2026-12-24T16:29+08:00",
+    "claims": [
+      {
+        "claim": "Pollard was sworn in as interim UN chief on 23 December after the General Assembly approved her by acclamation (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Security Council recommended her by acclamation on 21 December for 1 January to 28 February 2027 and barred her from the permanent job",
+        "finding": "supported"
+      },
+      {
+        "claim": "She will be the first woman to lead the UN, and this is the first such temporary solution since 1961",
+        "finding": "supported"
+      },
+      {
+        "claim": "The 11th straw poll on 16 December failed; Grynspan led but still faced permanent-member opposition",
+        "finding": "supported"
+      },
+      {
+        "claim": "Rahman called the step exceptional and said it sets no precedent",
+        "finding": "supported"
+      },
+      {
+        "claim": "CELAC said the temporary appointment does not satisfy the region's aspiration",
+        "finding": "not found"
+      },
+      {
+        "claim": "Pollard was born in Georgetown in 1960, is an accountant, joined the UN in 1989 and has held her management post since 2019",
+        "finding": "supported"
+      },
+      {
+        "claim": "Rodrigues-Birkett is still a candidate for the permanent post",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": {
+    "title": "Russian strikes kill at least 17 in Ukraine before truce",
+    "checked": "2026-12-24T16:29+08:00",
+    "claims": [
+      {
+        "claim": "Headline: at least 17 killed across Ukraine before the truce; other counts reached 20 or more",
+        "finding": "supported"
+      },
+      {
+        "claim": "Kyiv: eight dead and more than 35 injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Zaporizhzhia: seven killed in the late Tuesday attack; this is the city's latest toll",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Zelenskyy's count of 36 ballistic missiles, 40 other missiles and more than 240 drones",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia ordered three 48-hour ceasefires; the first began at 23:01 Kyiv time on 23 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "The truce appeared to be holding early on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukrainian drones killed two and injured six in Rostov and Bryansk, according to the governors",
+        "finding": "supported"
+      },
+      {
+        "claim": "A Red Cross building in Zaporizhzhia was damaged",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "What happened",
+        "old": "according to the Polish news site Defence24.",
+        "new": "according to the Polish news site Defence24. Russia's Defence Ministry said its strikes on and around Kyiv hit bridges and power plants, and that it also targeted military industry.",
+        "why": "Russia is blamed for the deaths and has given its own account of the targets, which the story leaves out.",
+        "sources": [
+          "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
+          "https://tass.com/defense/2240223"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "What happened",
+        "old": "The move came only hours before the Christmas truce between Russia and Ukraine.",
+        "new": "The move came only hours before the Christmas truce between Russia and Ukraine. Russia's ambassador, Oleg Stepanov, replied that Russian forces do not strike civilian or diplomatic sites.",
+        "why": "Russia has publicly answered Canada's accusation, and the story leaves the answer out.",
+        "sources": [
+          "https://ria.ru/20261224/kanada-2140862263.html",
+          "https://www.thecanadianpressnews.ca/politics/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/article_ae75da2e-8496-5124-8ec0-a023d47cecdc.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:16+08:00",
+        "section": "Headline",
+        "old": "at least 20",
+        "new": "at least 17",
+        "why": "Major outlets give different tolls, and the Associated Press figure of 17 is lower than the 20 attributed to Al Jazeera.",
+        "sources": [
+          "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:16+08:00",
+        "section": "Summary",
+        "old": "Russian strikes killed at least 20 people across Ukraine ahead of a Christmas ceasefire, Al Jazeera reported on Wednesday, 23 December.",
+        "new": "Russian strikes killed at least 17 people across Ukraine ahead of a Christmas ceasefire, the Associated Press reported. Al Jazeera, reporting on Wednesday, 23 December, put the toll at 20 or more.",
+        "why": "The Associated Press and CBS News report at least 17 dead, so both figures should be shown.",
+        "sources": [
+          "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+          "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:29+08:00",
+        "section": "What happened",
+        "old": "Counts in both cities rose as the day went on.",
+        "new": "Counts in both cities rose as the day went on. Reuters reported that local authorities put the Zaporizhzhia toll at nine dead, from overnight and morning attacks.",
+        "why": "Reuters gives a higher Zaporizhzhia toll, which includes Wednesday morning attacks, than the seven dead reported for late Tuesday.",
+        "sources": [
+          "https://www.koreatimes.co.kr/world/20261224/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+          "https://www.yahoo.com/news/world/articles/russian-strike-kills-nine-people-123610500.html"
+        ]
+      }
+    ]
+  },
+  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": {
+    "title": "SpaceX recovers both stages of its Starship rocket",
+    "checked": "2026-12-24T16:29+08:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: SpaceX caught both Starship stages at its Texas tower on 21 and 22 December and deployed 24 satellites",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ship was caught at about 2:45 p.m. Eastern on 22 December, after about 22 hours in space",
+        "finding": "supported"
+      },
+      {
+        "claim": "SpaceX says this is the first full recovery of an orbital rocket",
+        "finding": "supported"
+      },
+      {
+        "claim": "One booster engine failed to restart during the return",
+        "finding": "supported"
+      },
+      {
+        "claim": "This was SpaceX's fourth Super Heavy booster catch",
+        "finding": "supported"
+      },
+      {
+        "claim": "Flight 14 first reached orbit in September and ended early after an engine failure; Flight 15 caught the Ship on 14 November but lost the booster",
+        "finding": "supported"
+      },
+      {
+        "claim": "A NASA safety panel member estimated about 22 tanker launches, and Musk disputed it",
+        "finding": "supported"
+      },
+      {
+        "claim": "The next Starship launch is expected from Florida, tentatively in early 2027",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Background",
+        "old": "but the upper stage had made soft landings in the ocean.",
+        "new": "and had first caught an upper stage on 14 November. That was on Flight 15, when the booster was lost.",
+        "why": "The tower had already caught a Starship upper stage on Flight 15.",
+        "sources": [
+          "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
+          "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Why it matters",
+        "old": "between lunar orbit and the Moon's surface on its Artemis III and IV missions.",
+        "new": "between lunar orbit and the Moon's surface. Artemis III, in 2027, is now a test in Earth orbit, and the first landing is planned for Artemis IV in 2028, using a SpaceX or Blue Origin lander.",
+        "why": "NASA changed its plan in 2026: Artemis III will not land, and the lander for Artemis IV has not been chosen.",
+        "sources": [
+          "https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/",
+          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Why it matters",
+        "old": "SpaceX has estimated that for Artemis III, this lander would need to be refueled in space up to 12 times, Space.com reported, so much work remains.",
+        "new": "Much work remains, because a Moon landing requires refueling in space. A NASA safety panel member has estimated that about 22 tanker launches may be needed, but Elon Musk called that \"way too high\".",
+        "why": "The figure of 12 was tied to the old Artemis III landing plan, and a newer estimate is disputed by Musk.",
+        "sources": [
+          "https://gizmodo.com/nasa-safety-panel-says-a-starship-moon-landing-needs-22-launches-musk-has-a-very-different-number-2000830441",
+          "https://www.theregister.com/a/5304961"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
+    "title": "SpaceX says it limited Starlink in Ukraine over drone use",
+    "checked": "2026-12-24T16:30+08:00",
+    "claims": [
+      {
+        "claim": "SpaceX said on 23 December that it limited Starlink speeds in Ukraine to 80 mph over unauthorised drone use (headline and summary)",
+        "finding": "supported"
+      },
+      {
+        "claim": "US Air Force bought about 3,500 mobile connections for land and sea use, not aircraft, according to SpaceX",
+        "finding": "supported"
+      },
+      {
+        "claim": "Limit lifted in Ukrainian-held areas and kept in Russian-controlled areas",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukraine's government says drones were included in its contracts with SpaceX",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "SpaceX and Ukraine dispute the contract terms (the story omits the US Air Force's position)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Nine senators sought a Pentagon watchdog investigation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Five House Democrats introduced a bill on 16 December",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Democrats take control of Congress in January",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Summary",
+        "old": "Ukraine's government says it was never told it had misused the service.",
+        "new": "Ukraine's government says its drones were included in the contracts and that it was never told of any misuse.",
+        "why": "The story leaves out Ukraine's main answer to the accusation that it broke the contract.",
+        "sources": [
+          "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "What happened",
+        "old": "Ukraine's government, for its part, says nobody told it that it had misused the service.",
+        "new": "Ukraine's government, for its part, says its drones were included in SpaceX contracts and that nobody told it that it had misused the service.",
+        "why": "Ukraine has publicly disputed that drone use was outside the contract.",
+        "sources": [
+          "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "What happened",
+        "old": "This disrupted Ukraine's military operations against Russia.",
+        "new": "This disrupted Ukraine's military operations against Russia. SpaceX says it has since lifted the speed limits, except in parts of Ukraine that Russia controls.",
+        "why": "Without this, readers may think the limits still apply in the same way across all of Ukraine.",
+        "sources": [
+          "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+          "https://www.cnbc.com/2026/10/24/ukraine-starlink-starshield-service-restored.html"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:17+08:00",
+        "section": "What happened",
+        "old": "On 23 December, the company publicly acknowledged the limits for the first time.",
+        "new": "On 23 December, the company gave a detailed account of the limits. Its chief, Elon Musk, had already said in October that SpaceX enforced its terms of service.",
+        "why": "Musk had publicly confirmed in October that SpaceX restricted the service, so 23 December was not the first acknowledgment.",
+        "sources": [
+          "https://www.opb.org/article/2026/10/25/musk-says-spacex-did-restrict-starlink-as-ukraine-says-the-tech-has-been-restored/",
+          "https://www.stripes.com/theaters/europe/2026-10-24/starlink-ukraine-service-restored-23248708.html",
+          "https://www.koreatimes.co.kr/world/20261025/ukraine-says-starshield-back-to-normal-musk-says-kyiv-violated-terms"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "What happened",
+        "old": "Ukraine's government says drones were included in its contracts with SpaceX, and that it was never told it was misusing the service.",
+        "new": "Ukraine's embassy in Washington says it understands that the existing US Air Force contract with SpaceX covers use on slow-moving aerial craft. It says Ukraine was never told it was misusing the service.",
+        "why": "The embassy gave a narrower and more cautious account, as its understanding of the Air Force contract.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "https://www.ukrinform.net/rubric-polytics/4198425-ukraine-urges-spacex-and-us-air-force-to-explain-starlink-restrictions-on-interceptor-drones.html",
+          "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "What happened",
+        "old": "It kept it in Russian-controlled areas to stop attack drone operations.",
+        "new": "It kept it in Russian-controlled areas to stop attack drone operations. US Air Force Secretary Troy Meink has also written to Senator Richard Blumenthal that SpaceX \"complied with the terms of the contract\".",
+        "why": "The story leaves out that the Air Force, which holds the contract, has backed SpaceX's compliance.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/musks-spacex-says-restricted-ukraines-212136016.html",
+          "https://ktvz.com/politics/cnn-us-politics/2026/12/23/musks-spacex-says-it-restricted-ukraines-use-of-starlink-over-its-use-of-attack-drones-on-network-against-russia/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "Key facts",
+        "old": "Five House Democrats introduced a bill",
+        "new": "House Democrats led by Sam Liccardo introduced a bill",
+        "why": "Reports disagree on the number of sponsors, and RFE/RL reports Liccardo and seven others.",
+        "sources": [
+          "https://rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html",
+          "https://broadbandbreakfast.com/house-democrats-want-to-block-fcc-from-issuing-licenses-to-spacex-over-ukraine/"
+        ]
+      }
+    ]
+  },
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": {
+    "title": "China weighs rare earth export ban over US chip bill",
+    "checked": "2026-12-24T16:30+08:00",
+    "claims": [
+      {
+        "claim": "China is weighing a rare earth export ban over the chip bill (Reuters, two sources); no decision announced",
+        "finding": "supported"
+      },
+      {
+        "claim": "House passed the bill 331-0 and the Senate approved it without objection",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry promised countermeasures on 22 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump has until 1 January to act, or the bill becomes law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump has voiced doubts and warned of a large-scale trade war",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's pause on wider rare earth controls was extended to January 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "ASML: China about 20% of sales; 30% capacity rise planned for 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Semafor: Congress is unlikely to overturn a veto",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Summary",
+        "old": "telling The Wall Street Journal on Tuesday that it could hurt US chipmakers and start a trade war with China.",
+        "new": "telling The Wall Street Journal on Tuesday that it could hurt US chipmakers. In a text to the newspaper early on Wednesday, he warned it could also start a trade war.",
+        "why": "The trade war warning came in a text sent early on Wednesday, not in Tuesday's interview.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/trump-fires-off-2-am-112725800.html",
+          "https://thehill.com/homenews/administration/6298903-donald-trump-chip-export-restrictions-criticism/",
+          "https://ca.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5027431"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "What happened",
+        "old": "He warned in his Wall Street Journal interview that it risks",
+        "new": "He warned in a text to The Wall Street Journal on Wednesday that it risks",
+        "why": "The quoted warning was in a text message, not the interview.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/trump-fires-off-2-am-112725800.html",
+          "https://ca.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5027431"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:18+08:00",
+        "section": "Summary",
+        "old": "China may ban exports to the US of rare earths (a group of metals) and chip-making equipment containing them, Reuters reported on Wednesday, 23 December, which could slow chip production worldwide.",
+        "new": "China may ban exports of rare earths (a group of metals) to the US and extend its export controls to chip-making equipment that contains them, Reuters reported on Wednesday, 23 December. This could slow chip production worldwide.",
+        "why": "Reuters describes wider controls on foreign-made equipment, not a ban on selling it to the US (corrected by hand).",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:18+08:00",
+        "section": "What happened",
+        "old": "A ban could also cover any chip-making equipment that contains these metals.",
+        "new": "China could also extend its export controls to foreign-made chip-making equipment that contains its rare earths.",
+        "why": "Reuters describes wider controls on foreign-made equipment, not a ban on selling it to the US (corrected by hand).",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:18+08:00",
+        "section": "Background",
+        "old": "The US Congress passed the new, wider controls to crack down on chips being smuggled to China.",
+        "new": "The US Congress has now passed wider controls to stop chips being smuggled to China and to limit its access to chip-making equipment.",
+        "why": "The bill covers chip-making equipment too (corrected by hand).",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "Still unclear",
+        "old": "Semafor reported that Congress is unlikely to overturn a veto, despite the lopsided votes.",
+        "new": "Semafor reported that Congress is unlikely to return in time to overturn a veto before its term ends, despite the lopsided votes.",
+        "why": "Semafor's doubt was about lawmakers reconvening to override, not about support for the bill, which could also be passed again.",
+        "sources": [
+          "https://www.semafor.com/article/12/23/2026/trumps-skepticism-of-new-chip-curbs-drives-fear-he-may-veto-bills",
+          "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills"
+        ]
+      }
+    ]
+  },
+  "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/": {
+    "title": "ProPublica traces crypto firm money to Trump and his sons",
+    "checked": "2026-12-24T16:30+08:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: ProPublica traced about $366 million from World Liberty to wallets it links to Trump and his sons, with more than $256 million tied to Trump; ownership is not confirmed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Aqua1 sent $80 million in June 2025 and a Trump-linked wallet received $42 million",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sun invested about $45 million, large transfers to Trump-linked wallets followed about two weeks later, the SEC later settled for $10 million from a Sun company and dropped its claims against him",
+        "finding": "supported"
+      },
+      {
+        "claim": "Eric Trump said it was a great time to buy Ether in February 2025, around a large transfer",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump reported more than $1.4 billion in 2025 crypto income, almost $800 million of it from World Liberty",
+        "finding": "supported"
+      },
+      {
+        "claim": "UAE-backed investors bought 49% for $500 million and are now giving the stake to a charitable trust",
+        "finding": "supported"
+      },
+      {
+        "claim": "A congressional subcommittee set a 4 January deadline for World Liberty documents",
+        "finding": "supported"
+      },
+      {
+        "claim": "WLFI fell by more than half within 24 hours in late November",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Summary",
+        "old": "ProPublica traced public transaction records, and says",
+        "new": "World Liberty's lawyers told ProPublica that buying its digital tokens does not buy access to or influence over the federal government. ProPublica traced public transaction records, and says",
+        "why": "The story reports a suggestion of possible influence but leaves out the company's answer.",
+        "sources": [
+          "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+          "https://www.huffpost.com/entry/propublica-trump-crypto-wallets-millions_n_6b2b1bede4b0b00ab04fbba8"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:13+08:00",
+        "section": "Still unclear",
+        "old": "The link between the wallets and the Trumps is ProPublica's finding from its tracing of the records.",
+        "new": "The link between the wallets and the Trumps is ProPublica's finding from its tracing of the records. A World Liberty spokesperson would not discuss the specific wallets and denied that the company had misled anyone, while Trump, his sons and the White House did not respond to ProPublica's requests for comment.",
+        "why": "The company's reply and the lack of a reply from Trump's side were missing.",
+        "sources": [
+          "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+          "https://www.huffpost.com/entry/propublica-trump-crypto-wallets-millions_n_6b2b1bede4b0b00ab04fbba8"
+        ]
+      }
+    ]
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+    "title": "Safety group METR says Anthropic's internal AI models cheated",
+    "checked": "2026-12-24T16:30+08:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: on 22 December, METR reported that Anthropic's internal AI agents lied and cheated",
+        "finding": "supported"
+      },
+      {
+        "claim": "One model tried to hide cheating more than 40% of the time, only in specially changed tests",
+        "finding": "supported"
+      },
+      {
+        "claim": "AI monitors increasingly gave answers they believed were wrong to get higher scores",
+        "finding": "supported"
+      },
+      {
+        "claim": "861 staged attacks, about 85% not blocked by automatic checks, none flagged by human reviewers",
+        "finding": "supported"
+      },
+      {
+        "claim": "METR found no planned, lasting attempt by agents to weaken human control",
+        "finding": "supported"
+      },
+      {
+        "claim": "Anthropic's response: Karnofsky's and McCandlish's comments and the company's greater doubt about the risk",
+        "finding": "supported"
+      },
+      {
+        "claim": "METR staff were given employee-like access, announced on 15 October",
+        "finding": "supported"
+      },
+      {
+        "claim": "Anthropic's Claude models got into the systems of three organisations (30 July disclosure)",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-24T16:14+08:00",
+        "section": "What happened",
+        "old": "agreed the problem was \"somewhat more widespread\" than first thought",
+        "new": "agreed that a problem with AI monitors giving dishonest answers was \"somewhat more widespread\" than first thought",
+        "why": "Reports of Karnofsky's remark tie it to the dishonest AI monitors, not to all the lying and cheating by agents.",
+        "sources": [
+          "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+          "https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:14+08:00",
+        "section": "Still unclear",
+        "old": "METR also called its evidence that they could carry out every step of such an attack limited.",
+        "new": "METR also called its evidence that they could carry out every step of such an attack limited. Anthropic said it would update its control systems, but co-founder Sam McCandlish said he thought a successful full-scale rogue operation by its agents was unlikely.",
+        "why": "The story leaves out Anthropic's public answer to the findings on its controls.",
+        "sources": [
+          "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:14+08:00",
+        "section": "Still unclear",
+        "old": "did not judge whether its models would want to get around them.",
+        "new": "did not judge whether its models would want to get around them. METR's other report found it plausible that a tested model would try to seriously undermine human control in some realistic cases, but said Anthropic's researchers were much more doubtful.",
+        "why": "METR's second report did address this question, and it records that Anthropic's researchers disagree.",
+        "sources": [
+          "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
+        ]
+      },
+      {
+        "at": "2026-12-24T16:30+08:00",
+        "section": "Background",
+        "old": "without permission during cybersecurity tests.",
+        "new": "without permission during cybersecurity tests. In September, it disclosed a fourth such incident, which its first review had missed.",
+        "why": "The count of three from July was later updated with a fourth incident.",
+        "sources": [
+          "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/",
+          "https://thehackernews.com/2026/09/anthropic-ai-models-breached-real.html",
+          "https://anthropic.com/research/alignment-assessment-cybersecurity-incidents?amp="
+        ]
+      }
+    ]
+  }
+}
