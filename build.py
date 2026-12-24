@@ -1,22 +1,20 @@
 #!/usr/bin/env python3
-"""Build the Daysheet front page and story pages from one day's briefing.
+"""Build the Daysheet site from the saved briefings.
 
-    python3 build.py                              # newest briefing we have
-    python3 build.py path/to/horizon-summary.md   # any Horizon briefing
-    python3 build.py briefing.md --out other.html
+    python3 build.py
 
-The input is the Markdown that Horizon (github.com/Thysrael/Horizon) writes to
+Each briefing is the Markdown that Horizon (github.com/Thysrael/Horizon) writes to
 its summaries folder (news/summaries/ here, see daily.sh). editions/ holds
 briefings written by hand. Photos come from news/pictures/<date>.json, which
 pictures.py makes, and site/photos/, where save_photos.py keeps copies of them.
 news/checks/<date>.json says which stories check_facts.py has checked.
 Only the standard library is needed.
 
-The front page is site/index.html. Stories with more to tell also get their own
-page in site/stories/<date>/, which stays there when the next day's brief comes.
+The newest edition is the front page, site/index.html. Older ones are in
+site/editions/, with a list of all of them. Stories with more to tell also get
+their own page in site/stories/<date>/. Every run builds all of these again.
 """
 
-import argparse
 import hashlib
 import html
 import itertools
@@ -33,6 +31,8 @@ ROOT = Path(__file__).resolve().parent
 # Tells Wikimedia who is asking, which it wants from scripts. Change the address if the site moves.
 USER_AGENT = "DaysheetBot/1.0 (https://dreamc0der-ai.github.io/daysheet/)"
 DAY_KEYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+# The list of editions shows all headlines of this many days, and only the top ones of older days.
+FULL_DAYS = 31
 
 # The sections of a story's own page. write_pages.py writes them.
 PAGE_SECTIONS = ("What happened", "Key facts", "Why it matters", "Background", "What comes next", "Still unclear")
@@ -75,6 +75,10 @@ class Edition:
     @property
     def count(self) -> int:
         return sum(len(group.stories) for group in self.groups)
+
+    @property
+    def lead(self) -> Story:
+        return self.groups[0].stories[0]
 
 
 def plain(text: str) -> str:
@@ -278,16 +282,17 @@ def render_picture(day: date, picture: dict, lead: bool, base: str = "", link: s
     )
 
 
-def render_story(day: date, story: Story, lead: bool) -> str:
+def render_story(day: date, story: Story, lead: bool, base: str) -> str:
     title = esc(story.title)
-    if link := story.page or story.url:
+    page = base + story.page if story.page else None
+    if link := page or story.url:
         title = f'<a href="{attr(link)}">{title}</a>'
     body = "".join(f"<p>{esc(p)}</p>" for p in story.paragraphs)
     if story.page:
         # The front page stays brief: everything else is on the story's own page.
         blocks, count = "", len(reports_of(story))
         more = (
-            f'<p class="more"><a class="text-link" href="{attr(story.page)}" '
+            f'<p class="more"><a class="text-link" href="{attr(page)}" '
             f'aria-label="Read the full story: {esc(story.title)}">Read the full story</a> '
             f'<span>{count} source{"" if count == 1 else "s"}</span></p>'
         )
@@ -299,7 +304,7 @@ def render_story(day: date, story: Story, lead: bool) -> str:
         )
     return (
         f'<li><article class="story{" lead" if lead else ""}">'
-        f'{render_picture(day, story.picture, lead, link=story.page) if story.picture else ""}'
+        f'{render_picture(day, story.picture, lead, base, link=page) if story.picture else ""}'
         f'<div class="story-text"><h4>{title}</h4>'
         f"{body}{blocks}{more}</div></article></li>"
     )
@@ -395,11 +400,10 @@ def render_story_page(edition: Edition, stories: list[Story], index: int, group:
 def write_story_pages(edition: Edition, site: Path, template: str) -> int:
     stories = [s for group in edition.groups for s in group.stories if s.page]
     groups = {id(s): group.name for group in edition.groups for s in group.stories}
-    first = edition.groups[0].stories[0]
     folder = site / "stories" / edition.day.isoformat()
     written = set()
     for index, story in enumerate(stories):
-        page = render_story_page(edition, stories, index, groups[id(story)], story is first, template)
+        page = render_story_page(edition, stories, index, groups[id(story)], story is edition.lead, template)
         folder.mkdir(parents=True, exist_ok=True)
         target = site / story.page
         target.write_text(page, encoding="utf-8")
@@ -411,29 +415,15 @@ def write_story_pages(edition: Edition, site: Path, template: str) -> int:
     return len(written)
 
 
-def render_group(day: date, group: Group, first: bool) -> str:
+def render_group(day: date, group: Group, first: bool, base: str) -> str:
     stories = "\n".join(
-        render_story(day, story, first and i == 0) for i, story in enumerate(group.stories)
+        render_story(day, story, first and i == 0, base) for i, story in enumerate(group.stories)
     )
     return (
         f'<section class="group"><div class="group-label"><h3>{esc(group.name)}</h3>'
         f"<p>{plural(len(group.stories))}</p></div>\n"
         f'<ol class="stories">\n{stories}\n</ol></section>'
     )
-
-
-def render_week(day: date) -> str:
-    monday = day - timedelta(days=day.weekday())
-    cells = []
-    for offset, key in enumerate(DAY_KEYS):
-        current = monday + timedelta(days=offset)
-        marker = ' aria-current="date"' if current == day else ""
-        cells.append(
-            f'<li style="--day:var(--{key})"{marker}>'
-            f'<time datetime="{current}"><span>{current:%a}</span> '
-            f"<b>{current.day}</b></time></li>"
-        )
-    return "\n".join(cells)
 
 
 def render_note(edition: Edition) -> str:
@@ -453,58 +443,151 @@ def day_colors(day: date) -> str:
     )
 
 
-def render(edition: Edition, template: str) -> str:
+def short_date(day: date) -> str:
+    return f"{day:%A}, {day.day} {day:%B}"
+
+
+def edition_address(editions: list[Edition], index: int) -> str:
+    """Address of a day's brief, seen from the site folder. The newest one is the front page."""
+    return f"editions/{editions[index].day}.html" if index else "index.html"
+
+
+def render_edition_turn(editions: list[Edition], index: int, base: str) -> str:
+    """Links from one day's brief to its neighbours, and from the newest one to the list."""
+    links = []
+    if index + 1 < len(editions):
+        links.append(("Previous edition", index + 1))
+    if index:
+        links.append(("Next edition", index - 1))
+    parts = [
+        f'<a href="{base}{edition_address(editions, near)}"><span>{label}: {short_date(editions[near].day)}</span> '
+        f"<b>{esc(editions[near].lead.title)}</b></a>"
+        for label, near in links
+    ]
+    if not index:
+        parts.append(
+            f'<a href="{base}editions/index.html"><span>Every brief since {short_date(editions[-1].day)} '
+            f"{editions[-1].day.year}</span> <b>Past editions</b></a>"
+        )
+    return "\n".join(parts)
+
+
+def render_edition(editions: list[Edition], index: int, template: str) -> str:
+    """The front page for the newest edition, or an older day's brief."""
+    edition, base = editions[index], "../" if index else ""
     day = edition.day
     previous = day - timedelta(days=1)
+    if index:
+        title = f"{short_date(day)} {day.year} | Daysheet"
+        headline = f"The world\u2019s important news on {day.day} {day:%B %Y}"
+        intro = "This is a past edition. Some of these stories may have moved on since."
+        button = "Read this brief"
+    else:
+        title = "Daysheet: the world\u2019s important news, once a day"
+        headline = "The world\u2019s important news, once a day"
+        intro = (
+            "Daysheet covers tech and major world events. "
+            "Each story is explained in a few lines and links to the original reporting."
+        )
+        button = "Read today\u2019s brief"
     return Template(template).substitute(
+        base=base,
+        home="../index.html" if index else "",
         day_colors=day_colors(day),
+        title=title,
+        headline=headline,
+        intro=intro,
+        button=button,
         iso=day.isoformat(),
         weekday=f"{day:%A}",
         day_number=day.day,
         month_year=f"{day:%B %Y}",
+        torn_hidden=" hidden" if index else "",  # past editions open without the tear-off
         prev_weekday=f"{previous:%A}",
         prev_number=previous.day,
         prev_month_year=f"{previous:%B %Y}",
         year=day.year,
         note=esc(render_note(edition)),
-        groups="\n".join(render_group(day, g, i == 0) for i, g in enumerate(edition.groups)),
-        week=render_week(day),
+        groups="\n".join(render_group(day, g, i == 0, base) for i, g in enumerate(edition.groups)),
+        turn=render_edition_turn(editions, index, base),
     )
 
 
+def render_day(editions: list[Edition], index: int) -> str:
+    """One row in the list of editions: the day's sheet and its headlines."""
+    edition, day = editions[index], editions[index].day
+    address = f"../{edition_address(editions, index)}"
+    groups = []
+    for group in edition.groups:
+        stories = group.stories if index < FULL_DAYS else group.stories[:3]
+        items = "".join(
+            f'<li><a href="{attr("../" + s.page if s.page else address + "#brief")}">{esc(s.title)}</a></li>'
+            for s in stories
+        )
+        groups.append(f"<div><h4>{esc(group.name)}</h4><ul>{items}</ul></div>")
+    return (
+        f'<li class="day" style="--day:var(--{DAY_KEYS[day.weekday()]})">'
+        f'<h3><a href="{address}"><time datetime="{day}"><span>{day:%A}</span> <b>{day.day}</b> '
+        f"<span>{day:%B}</span></time></a></h3>\n{''.join(groups)}</li>"
+    )
+
+
+def render_past(editions: list[Edition], template: str) -> str:
+    months = []
+    for month, days in itertools.groupby(range(len(editions)), key=lambda i: f"{editions[i].day:%B %Y}"):
+        rows = "\n".join(render_day(editions, i) for i in days)
+        months.append(f'<section class="month"><h2>{month}</h2>\n<ol>\n{rows}\n</ol></section>')
+    first = editions[-1].day
+    return Template(template).substitute(
+        day_colors=day_colors(editions[0].day),
+        since=f"{first.day} {first:%B %Y}",
+        months="\n".join(months),
+        year=editions[0].day.year,
+    )
+
+
+def briefings() -> list[Path]:
+    """One briefing per day, newest first. On the same day Horizon's file beats a hand-written one."""
+    by_day = {}
+    for folder, names in (("editions", "*.md"), ("news/summaries", "horizon-*-en.md")):
+        for path in (ROOT / folder).glob(names):
+            if found := ISO_DATE.search(path.name):
+                by_day[found[0]] = path
+    return [by_day[day] for day in sorted(by_day, reverse=True)]
+
+
 def newest_briefing() -> Path | None:
-    """Pick the latest date; on the same day Horizon's file beats a hand-written one."""
-    horizon = (ROOT / "news" / "summaries").glob("horizon-*-en.md")
-    by_hand = (ROOT / "editions").glob("*.md")
-    ranked = [
-        (found[0], priority, path)
-        for priority, paths in enumerate((by_hand, horizon))
-        for path in paths
-        if (found := ISO_DATE.search(path.name))
-    ]
-    return max(ranked)[2] if ranked else None
+    return next(iter(briefings()), None)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Build the Daysheet page.")
-    parser.add_argument("briefing", nargs="?", type=Path)
-    parser.add_argument("--out", type=Path, default=ROOT / "site" / "index.html")
-    args = parser.parse_args()
-
-    source = args.briefing or newest_briefing()
-    if source is None:
-        raise SystemExit("No briefing given and none found in news/summaries/ or editions/")
-
+def load(source: Path) -> Edition:
     edition = parse(source.read_text(encoding="utf-8"), source.name)
     add_pictures(edition)
     add_checks(edition)
     add_pages(edition)
-    page = render(edition, (ROOT / "template.html").read_text(encoding="utf-8"))
-    pages = write_story_pages(
-        edition, args.out.parent, (ROOT / "template-story.html").read_text(encoding="utf-8")
+    return edition
+
+
+def main() -> None:
+    editions = [load(source) for source in briefings()]
+    if not editions:
+        raise SystemExit("No briefing found in news/summaries/ or editions/")
+
+    site = ROOT / "site"
+    (site / "editions").mkdir(exist_ok=True)
+    day_page, story_page, past_page = (
+        (ROOT / name).read_text(encoding="utf-8")
+        for name in ("template.html", "template-story.html", "template-past.html")
     )
-    args.out.write_text(page, encoding="utf-8")
-    print(f"{edition.day}: {plural(edition.count)}, {pages} with their own page -> {args.out}")
+    pages = [write_story_pages(edition, site, story_page) for edition in editions]
+    for index in range(len(editions)):
+        target = site / edition_address(editions, index)
+        target.write_text(render_edition(editions, index, day_page), encoding="utf-8")
+    (site / "editions" / "index.html").write_text(render_past(editions, past_page), encoding="utf-8")
+
+    newest = editions[0]
+    print(f"{newest.day}: {plural(newest.count)}, {pages[0]} with their own page -> {site / 'index.html'}")
+    print(f"{len(editions)} edition{'' if len(editions) == 1 else 's'} in the list -> {site / 'editions' / 'index.html'}")
 
 
 if __name__ == "__main__":

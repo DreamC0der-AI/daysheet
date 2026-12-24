@@ -1,6 +1,6 @@
 # Daysheet
 
-A site that shows each day's important tech and world news: one front page, and a page for each story.
+A site that shows each day's important tech and world news: one front page, a page for each story, and all past editions.
 
 ## Every day
 
@@ -45,7 +45,14 @@ To write the newest brief's pages again (this replaces the text, so run the fact
 
 To correct a text, edit the day's file in `news/summaries/` and run `python3 build.py`.
 
-Story pages stay in `site/stories/<date>/`, so old links keep working. They use that day's photos.
+## Past editions
+
+The newest edition is the front page. Older ones are in `site/editions/`, with a list of all of them that the
+menu links to. Story pages stay in `site/stories/<date>/`, so old links keep working.
+
+`python3 build.py` builds every edition again from `news/`, so a change to a template reaches the old pages too.
+To remove a day, delete its files in `news/summaries/`, `news/pictures/`, `news/checks/`, `site/editions/`,
+`site/stories/` and `site/photos/`, then run `python3 build.py`.
 
 ## Fact-check
 
@@ -71,8 +78,9 @@ Requests to Wikimedia carry the site's public address, because it limits scripts
 If the site moves, change `USER_AGENT` in `build.py`.
 
 `save_photos.py` keeps a copy of each photo in `site/photos/<date>/`, so publish that folder with the
-rest of `site/`. If a photo can't be saved, the page links to it on Wikimedia instead. A day's photos
-take a few MB. If you delete an older day's photos, delete that day's folder in `site/stories/` too.
+rest of `site/`. If a photo isn't there, the page links to it on Wikimedia instead. A day's photos
+take a few MB, and GitHub Pages allows 1 GB for the whole site. When it gets full, delete the oldest folders
+in `site/photos/`.
 
 To remove a photo, delete its entry in that day's file in `news/pictures/` and run `python3 build.py`.
 To change one, edit its entry, then run `python3 save_photos.py` and `python3 build.py`.
@@ -93,11 +101,12 @@ Some VPN and proxy apps give every website a private address. Horizon then refus
 | What a story page contains, and how it is written | `WRITE` in `write_pages.py` |
 | Length of the front-page summary | `SUMMARY_WORDS` in `briefing.py`, and the "40 words" in `WRITE` and `CHECK` |
 | What the fact-check looks for | `CHECK` in `check_facts.py` |
-| Front page text and layout | `template.html`, `site/styles.css` |
+| Front page and past briefs | `template.html`, `render_edition` in `build.py`, `site/styles.css` |
+| List of past editions | `template-past.html`, `render_past` in `build.py`, `site/styles.css` |
 | Story page layout | `template-story.html`, `site/styles.css` |
-| Sign-up form address | `data-endpoint` in `template.html` |
 
-After editing a template, run `python3 build.py`. Don't edit `site/index.html` or `site/stories/`: they are rebuilt.
+After editing a template, run `python3 build.py`. Don't edit `site/index.html`,
+`site/editions/` or `site/stories/`: they are rebuilt.
 
 `enrichment_concurrency` in `news/config.json` is how many stories are written at once. Always start Horizon
 through `run_horizon.py`, which makes web searches take turns. Two at once can freeze Horizon.

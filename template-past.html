@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" style="$day_colors">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Past editions | Daysheet</title>
+<meta name="description" content="Every Daysheet brief since $since.">
+<meta property="og:title" content="Past editions | Daysheet">
+<meta property="og:description" content="Every Daysheet brief since $since.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../index.html#brief">Today</a>
+      <a href="index.html" aria-current="page">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sheet">
+    <div class="wrap past-head">
+      <h1>Past editions</h1>
+      <p>Every brief since $since. Choose a day to read all of it, or a headline to go to that story.</p>
+    </div>
+  </section>
+
+  <div class="wrap past">
+$months
+  </div>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; $year Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>
