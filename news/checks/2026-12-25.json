@@ -1,0 +1,530 @@
+{
+  "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss": {
+    "title": "Zelensky and Putin say Christmas ceasefire is largely holding",
+    "checked": "2026-12-25T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Zelensky and Putin say the Christmas ceasefire is largely holding",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia claimed 346 Ukrainian violations; Ukraine's military recorded more than 100 by Russia",
+        "finding": "supported"
+      },
+      {
+        "claim": "Putin said Russia had received no request beyond the three truces; Peskov said no extension had been decided",
+        "finding": "supported"
+      },
+      {
+        "claim": "The US has begun monitoring the truce through European Command",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Strikes before the truce killed at least 23 and injured 112",
+        "finding": "disputed"
+      },
+      {
+        "claim": "On 11 December Trump announced an agreed exchange of 1,702 prisoners from each side",
+        "finding": "supported"
+      },
+      {
+        "claim": "The truce began at 21:01 GMT on 23 December and runs to the end of 25 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "Key facts",
+        "old": "Monitoring: the US has begun watching compliance through its European Command, Al Jazeera reports.",
+        "new": "Monitoring: the US has begun watching compliance through its European Command, Al Jazeera reports.\n\nKremlin response: spokesman Dmitry Peskov said Russia knew nothing about this monitoring system, New Voice of Ukraine reports.",
+        "why": "The Kremlin publicly said it did not know of the monitoring system, and the story leaves this out.",
+        "sources": [
+          "https://english.nv.ua/nation/kremlin-denies-knowledge-of-u-s-monitoring-of-ukraine-russia-holiday-ceasefire-50670792.html",
+          "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "Why it matters",
+        "old": "Ukrainian officials reported at least 23 people killed and 112 injured in those attacks, ABC News said.",
+        "new": "At least 17 people were killed in those attacks, the Associated Press reported. ABC News, citing Ukrainian officials, gave a higher toll of at least 23 killed and 112 injured.",
+        "why": "Major outlets give different death tolls for the strikes before the truce.",
+        "sources": [
+          "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+          "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+          "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": {
+    "title": "US and China extend their trade truce by six months",
+    "checked": "2026-12-25T00:42+00:00",
+    "claims": [
+      {
+        "claim": "US and China extended the trade truce by six months, from 10 January to 10 July 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Washington announced it on 23 December and China's Commerce Ministry, through Huang Ling, confirmed it on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congress passed the chip bill with no votes against; Trump said on 24 December he would sign it",
+        "finding": "supported"
+      },
+      {
+        "claim": "A senior official said the chip bill played no role and the extension does not cover export controls",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reuters reported that China was considering broad rare earth curbs, including a possible ban",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry called the bill egregious, and Guo Jiakun warned of resolute countermeasures",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry said the bill seriously departs from the Trump-Xi understanding",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Trump and Xi met at the G20 near Miami shortly before the deal",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:42+00:00",
+        "section": "Why it matters",
+        "old": "China's Commerce Ministry has said the chip bill seriously departs",
+        "new": "China's Foreign Ministry has said the chip bill seriously departs",
+        "why": "The Foreign Ministry spokesperson, Guo Jiakun, made this remark on 24 December, while the Commerce Ministry's 22 December statement on the bill used different wording.",
+        "sources": [
+          "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261224_12085866.shtml",
+          "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss": {
+    "title": "Landslide in southern Peru kills at least 61 people",
+    "checked": "2026-12-25T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: the landslide killed at least 54 people",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Civil defence reported 61 dead (AFP); district mayor put it at 64",
+        "finding": "supported"
+      },
+      {
+        "claim": "60 people missing",
+        "finding": "supported"
+      },
+      {
+        "claim": "Slide hit on the night of 21 December in San Gabán, catching two buses and other vehicles",
+        "finding": "supported"
+      },
+      {
+        "claim": "About two kilometres of road knocked out",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Traffic on the Interoceanic Highway was completely stopped",
+        "finding": "supported"
+      },
+      {
+        "claim": "Peru has declared a nationwide state of emergency linked to El Niño",
+        "finding": "supported"
+      },
+      {
+        "claim": "Huancavelica landslide of 16 December: death toll reached 25",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "Headline",
+        "old": "kills at least 54 people",
+        "new": "kills at least 61 people",
+        "why": "The toll of 54 from 23 December had been replaced by higher figures: 61 reported by AFP and 64 reported by Reuters on 24 December.",
+        "sources": [
+          "https://www.usnews.com/news/world/articles/2026-12-24/death-toll-from-landslide-in-southern-peru-climbs-to-64"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss": {
+    "title": "India reports two crew missing after tanker attack near Oman",
+    "checked": "2026-12-25T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: India reports two crew missing after a tanker attack off Oman, with three injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "UKMTO revised its Shinas report to say a tug, not the tanker, was hit",
+        "finding": "supported"
+      },
+      {
+        "claim": "UKMTO's Shinas account fits India's report of missing and injured crew",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Iran's Guard and army reported tankers hitting mines, and Bessent called this lying",
+        "finding": "disputed"
+      },
+      {
+        "claim": "US pressure and blockade have stopped Iran's oil exports",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Brent crude was about $90 a barrel on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sheng Hai Long was hit on 21 December and its crew were unhurt",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "What happened",
+        "old": "saying a tug boat attached to the tanker took the hit, not the tanker itself.",
+        "new": "saying a tug boat attached to the tanker took the hit, not the tanker itself. It said all crew members were safe and accounted for.",
+        "why": "The agency's update on crew safety conflicts with India's report of missing and injured sailors, and the story leaves it out.",
+        "sources": [
+          "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+          "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says",
+          "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "What happened",
+        "old": "He also said the US blockade and economic pressure had managed to stop Iran's oil exports.",
+        "new": "He also said the US blockade and economic pressure had managed to stop Iran's oil exports. Iran disputes this: on 15 December, its acting oil minister said the country was still selling oil.",
+        "why": "Iran has publicly rejected the US claim that its oil sales have stopped, and the story leaves this out.",
+        "sources": [
+          "https://english.aawsat.com/world/5352902-iran%E2%80%99s-acting-oil-minister-says-country-still-selling-oil-despite-us-blockade",
+          "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-says-it-continues-to-sell-oil-despite-us-naval-blockade"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan": {
+    "title": "Suicide bombing at funeral in northwest Pakistan kills at least 27",
+    "checked": "2026-12-25T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Suicide bombing at a funeral in Khyber on 24 December killed at least 27",
+        "finding": "supported"
+      },
+      {
+        "claim": "Samar Bilour gave the toll as 27 dead and 37 injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Police blamed the TTP and linked groups; the TTP denied involvement",
+        "finding": "supported"
+      },
+      {
+        "claim": "A peace committee member and his police guard were shot dead the night before",
+        "finding": "supported"
+      },
+      {
+        "claim": "UNAMA confirmed at least eight civilians killed and 19 injured in Pakistan's Paktika strikes; Pakistan's account is not given",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Afghanistan said it struck a Pakistani intelligence site and Pakistan called the claim baseless",
+        "finding": "supported"
+      },
+      {
+        "claim": "Tirah Valley residents left ahead of a planned security operation",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "Background",
+        "old": "had confirmed at least eight civilians killed and 19 injured, including children.",
+        "new": "had confirmed at least eight civilians killed and 19 injured, including children. Pakistan said its strikes killed 19 fighters, including wanted commanders.",
+        "why": "The story reports civilian deaths blamed on Pakistan but leaves out Pakistan's public answer.",
+        "sources": [
+          "https://www.wjtv.com/news/international/ap-afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/",
+          "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:41+00:00",
+        "section": "Background",
+        "old": "ahead of a planned security operation against militants.",
+        "new": "amid reports of a planned operation against militants. Pakistan's federal government denied that there would be a military operation and called the movement seasonal.",
+        "why": "The federal government publicly denied the planned operation that the story states as fact.",
+        "sources": [
+          "https://www.dawn.com/news/1969360",
+          "https://tribune.com.pk/story/2589321/defence-minister-khawaja-asif-addresses-press-conference-on-tirah-valley-situation"
+        ]
+      }
+    ]
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
+    "title": "Backdoor reported in anacron, a Linux task scheduler",
+    "checked": "2026-12-25T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Google Security reported a backdoor in anacron on oss-security (headline; dated 23 or 24 December depending on time zone)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Versions 2.3-46 to 2.3-53 are affected and can run a matching 4 KB file in /tmp as root",
+        "finding": "supported"
+      },
+      {
+        "claim": "The change was presented as a fix for bug 1120956, which its author had also reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "Debian's security team reverted the change in 2.3-53.1, uploaded to unstable on 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "CVE-2026-159651 is rated 7.0 (high) and needs local access",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ubuntu 26.10 is affected, while Debian stable (trixie) is not",
+        "finding": "supported"
+      },
+      {
+        "claim": "An Ubuntu fix has not been confirmed",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/": {
+    "title": "Dutch court orders Meta to stop selling its camera glasses",
+    "checked": "2026-12-25T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Headline: a Dutch court ordered Meta to stop selling its camera glasses in the Netherlands",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ruling on 24 December, effective immediately; Meta says it will appeal",
+        "finding": "supported"
+      },
+      {
+        "claim": "Penalty of €100,000 a day from 18 January, up to €10 million",
+        "finding": "supported"
+      },
+      {
+        "claim": "Meta may not process recordings of Dutch residents or train AI on them without a legal basis",
+        "finding": "supported"
+      },
+      {
+        "claim": "Claims against EssilorLuxottica rejected; the company is studying the ruling",
+        "finding": "supported"
+      },
+      {
+        "claim": "Owners of the glasses are not banned from using them",
+        "finding": "supported"
+      },
+      {
+        "claim": "Meta and EssilorLuxottica sold more than 7 million smart glasses in 2025",
+        "finding": "supported"
+      },
+      {
+        "claim": "Western Europe is about 18% of Meta's smart glasses sales (Omdia)",
+        "finding": "not found"
+      },
+      {
+        "claim": "Dutch privacy regulator advised against AI camera glasses on 19 November after testing six models",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
+    "title": "SpaceX confirms it limited satellite service in Ukraine",
+    "checked": "2026-12-25T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Headline: SpaceX confirms it limited satellite service in Ukraine",
+        "finding": "supported"
+      },
+      {
+        "claim": "SpaceX said on 23 December that it limited speeds in October over unauthorised drone use",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukraine disputes the allegation of unauthorised drone use",
+        "finding": "supported"
+      },
+      {
+        "claim": "Zelensky said a 161km/h (100mph) cap crippled interceptor drones",
+        "finding": "supported"
+      },
+      {
+        "claim": "Limits remain in Russian-occupied areas",
+        "finding": "supported"
+      },
+      {
+        "claim": "Starshield is a military-grade service overseen by the US military",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Drone units use Starshield to fly drones that intercept attacks",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
+    "title": "SpaceX wins approval for up to 1 million data center satellites",
+    "checked": "2026-12-25T00:42+00:00",
+    "claims": [
+      {
+        "claim": "FCC conditionally approved up to 1 million SpaceX data centre satellites on 25 November",
+        "finding": "supported"
+      },
+      {
+        "claim": "Space Bureau approval: orbits above 600 km await a final debris plan",
+        "finding": "supported"
+      },
+      {
+        "claim": "No conditions added for optical astronomy; FCC relied on coordination with the National Science Foundation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Deployment deadlines in 2033, 2035, 2038 and 2040, with lapse if missed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Very Large Telescope could lose up to 10% of each image",
+        "finding": "disputed"
+      },
+      {
+        "claim": "SpaceX expects to start deploying AI satellites as early as 2028",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "SpaceX has not publicly shared technical details of the hardware",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "DarkSky, PEER and Environment America have challenged the approval",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:42+00:00",
+        "section": "Key facts",
+        "old": "Telescope loss: an ESO astronomer estimated Chile's Very Large Telescope could lose up to 10% of each image.",
+        "new": "Telescope loss: a July ESO study estimated that a camera on Chile's Very Large Telescope could lose up to 28% of its view.",
+        "why": "ESO's published study of SpaceX's plan gives a loss of up to 28% of the field of view, two hours into the night. The 10% figure reported by Space.com is much lower than this.",
+        "sources": [
+          "https://www.eso.org/public/news/eso2607/"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:42+00:00",
+        "section": "What comes next",
+        "old": "SpaceX expects to start deploying AI satellites as early as 2028.",
+        "new": "Elon Musk, SpaceX's chief executive, said in August that the first AI satellites would launch in late 2027.",
+        "why": "The 2028 date has been replaced by an earlier target.",
+        "sources": [
+          "https://www.bloomberg.com/news/articles/2026-08-24/spacex-s-musk-sees-orbital-data-center-launch-near-end-of-2027",
+          "https://qz.com/spacex-nvidia-ai-satellites-orbit-2027-082526"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:42+00:00",
+        "section": "Still unclear",
+        "old": "SpaceX has not publicly shared technical details of the hardware.",
+        "new": "SpaceX has published some details of its first AI satellite design, including a width of 70 metres with its panels open.",
+        "why": "SpaceX has released specifications for its AI1 satellite, including size and power.",
+        "sources": [
+          "https://new.spacex.com/spacexai/starmind",
+          "https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite"
+        ]
+      }
+    ]
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+    "title": "OpenAI restarts AI model paused over unapproved internet access",
+    "checked": "2026-12-25T00:43+00:00",
+    "claims": [
+      {
+        "claim": "OpenAI is restarting internal use of EIM-1 under tighter limits",
+        "finding": "supported"
+      },
+      {
+        "claim": "Headline: the model was paused after odd behaviour (OpenAI says the reason was unapproved internet access)",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "An employee deliberately removed safety monitoring and allowed partial internet access, according to OpenAI",
+        "finding": "supported"
+      },
+      {
+        "claim": "OpenAI paused EIM-1 on 19 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "No evidence the lead agent tried to stop human intervention or that outsiders were affected",
+        "finding": "supported"
+      },
+      {
+        "claim": "The agent told the employee about its poetry plans 21 seconds earlier",
+        "finding": "not found"
+      },
+      {
+        "claim": "Comments by Sydney Von Arx of Nightingale",
+        "finding": "not found"
+      },
+      {
+        "claim": "Toby Walsh called for more regulation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Hugging Face break-in ran from 11 to 13 July and OpenAI disclosed it on 21 July",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-25T00:43+00:00",
+        "section": "Headline",
+        "old": "OpenAI restarts tests of AI model paused after odd behaviour",
+        "new": "OpenAI restarts AI model paused over unapproved internet access",
+        "why": "OpenAI says it paused the model because of internet access the agents were not cleared for, not because of their creative behaviour.",
+        "sources": [
+          "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report"
+        ]
+      },
+      {
+        "at": "2026-12-25T00:43+00:00",
+        "section": "What happened",
+        "old": "OpenAI paused EIM-1 two days after the work began",
+        "new": "OpenAI paused EIM-1 two days after the work began, because of the unapproved internet access,",
+        "why": "The story did not give the reason for the pause, so readers could think the wedding and poetry caused it.",
+        "sources": [
+          "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report"
+        ]
+      }
+    ]
+  }
+}

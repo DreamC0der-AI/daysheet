@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" style="--day:var(--fri);--prev:var(--thu);--next:var(--sat);--next2:var(--sun);--next3:var(--mon)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backdoor reported in anacron, a Linux task scheduler | Daysheet</title>
+<meta name="description" content="Google Security researchers reported on 24 December a backdoor, or hidden way in, inside anacron, a Linux task scheduler. In versions 2.3-46 to 2.3-53, it can run a planted file with full system…">
+<meta property="og:title" content="Backdoor reported in anacron, a Linux task scheduler">
+<meta property="og:description" content="Google Security researchers reported on 24 December a backdoor, or hidden way in, inside anacron, a Linux task scheduler. In versions 2.3-46 to 2.3-53, it can run a planted file with full system…">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../editions/index.html">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>Tech</b> <time datetime="2026-12-25">Friday, 25 December 2026</time></p>
+          <h1>Backdoor reported in anacron, a Linux task scheduler</h1>
+<p>Google Security researchers reported on 24 December a backdoor, or hidden way in, inside anacron, a Linux task scheduler. In versions 2.3-46 to 2.3-53, it can run a planted file with full system control.</p>
+        </div>
+
+        <p class="date" aria-hidden="true"><b>25</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+<div class="told"><section><h2>What happened</h2><p>Google Security found the hidden code while auditing, or checking, software packages from Debian, a widely used version of Linux. It published its findings on oss-security, a public mailing list about security in open-source software. Open-source means anyone can read the code.</p><p>According to the researchers, the backdoor arrived in a change presented as a fix for a reported bug. The person who wrote the change had also reported that bug. The new feature was meant to check scripts, which are small files of commands, using hashes. A hash is a digital fingerprint of a file.</p><p>The hidden code looks for a particular file in the computer’s temporary folder. The file must be 4 KB in size and match one fingerprint written into the code. If both tests pass, anacron can run it as root, the account with full control of a Linux system.</p><p>The researchers do not know what the intended file contains. They suspect it is a &quot;stager&quot;, a small first program that brings in more code. To show that the trigger works, they built a test copy and replaced the secret fingerprint with one for a harmless command.</p><p>Debian responded on 24 December with version 2.3-53.1. Its security team removed the whole change that had added script checking. This upload went to &quot;unstable&quot;, the branch where Debian’s new package versions first appear.</p><p>People running affected systems are advised to update or remove anacron. Technical reports also advise checking for suspicious files and reviewing system logs and scheduled jobs, because any malicious code would have run with full control.</p></section></div>
+<div class="card"><section><h2>Key facts</h2><ul class="facts"><li>The flaw is listed as CVE-2026-159651, a public reference number for tracking security problems.</li><li>The official record gives it a severity score of 7.0, rated &quot;high&quot;.</li><li>Trigger files are named /tmp/anacron- followed by seven letters or numbers.</li><li>Version 2.3-53.1 is the first fixed release.</li></ul></section><section><h2>Why it matters</h2><p>Affected systems include Ubuntu 26.10, according to the official flaw record. Technical reports also list Debian’s testing and unstable branches and Kali Linux. Debian’s current stable release, called trixie, uses an older version and is not affected.</p><p>The official record says an attacker generally needs local access, meaning the ability to create files on the machine. It also says the matching file may realistically be known only to whoever wrote the backdoor. That limits who could use it, but success would give them full control.</p></section><section><h2>Still unclear</h2><p>It is not known whether anyone has used the backdoor, or who was ultimately behind it. An Ubuntu fix has not been confirmed. Google Security calls the affected code &quot;upstream&quot; (the original project), while some reports say it sits in Debian’s own repository.</p></section></div>
+<div class="after"><section><h2>Background</h2><p>Anacron runs routine jobs on computers that are not switched on all the time. If a computer was off when a job was due, anacron can run it later.</p><p>The change containing the backdoor answered Debian bug report number 1120956. It entered Debian’s package in version 2.3-46, dated 18 December 2025 in the package’s change history. The code then stayed in later versions for about a year, until Google Security’s report.</p><p>Linux is offered in many distributions, which are different editions built by different groups. Ubuntu and Kali both draw on Debian’s software, so a problem in a Debian package can reach them too.</p></section></div>
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. An automatic fact-check looked for denials and conflicting reports on 25 December. AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a><span>The report this story started from</span></li>
+<li><a href="https://forethreat.com/news/debian-anacron-backdoor-dec-2026/">forethreat.com</a><span>Google Security finds a backdoor in Debian’s anacron package, versions 2.3-46 to 2.3-53</span></li>
+<li><a href="https://thefactum.ai/articles/cdbc5244-72db-4983-b6ac-95f52381ad9b">thefactum.ai</a><span>Researchers report root backdoor in Debian anacron versions 2.3-46 through 2.3-53 — The Factum</span></li>
+<li><a href="https://tracker.debian.org/pkg/anacron">tracker.debian.org</a><span>anacron - Debian Package Tracker</span></li>
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-159651">cve.org</a><span>CVE Record: CVE-2026-159651</span></li>
+<li><a href="https://sidtechno.com/blog/anacron-backdoor-debian-ubuntu-affected-versions">sidtechno.com</a><span>The anacron Backdoor: Which Debian and Ubuntu Versions…</span></li>
+<li><a href="http://www.mail-archive.com/debian-bugs-closed@lists.debian.org/msg825075.html">mail-archive.com</a><span>Bug#1120956: marked as done (anacron: Add support for checking scripts)</span></li>
+<li><a href="https://insight.tmcnet.com/insight/year-old-anacron-backdoor-found-in-debian-linux-packages-0f7187">insight.tmcnet.com</a><span>Year-Old Anacron Backdoor Found in Debian Linux Packages</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+<a href="suicide-bombing-at-funeral-in-northwest-pakistan-kills-at-least-27.html"><span>Previous story</span> <b>Suicide bombing at funeral in northwest Pakistan kills at least 27</b></a>
+<a href="dutch-court-orders-meta-to-stop-selling-its-camera-glasses.html"><span>Next story</span> <b>Dutch court orders Meta to stop selling its camera glasses</b></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; 2026 Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>
