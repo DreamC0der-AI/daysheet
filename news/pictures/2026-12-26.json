@@ -1,0 +1,41 @@
+{
+  "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides": {
+    "file": "La Gombe, Kinshasa, RDC (cropped).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/960px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+    "src2x": "https://upload.wikimedia.org/wikipedia/commons/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+    "width": 960,
+    "height": 620,
+    "credit": "Francis Shok Mweze",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Gombe,_Kinshasa,_RDC_(cropped).jpg",
+    "caption": "Gombe, a central district of Kinshasa, 2023.",
+    "alt": "A view of the Gombe district in Kinshasa, Democratic Republic of Congo."
+  },
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": {
+    "file": "2788-2888 San Tomas Expwy.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg",
+    "src2x": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1920px-2788-2888_San_Tomas_Expwy.jpg",
+    "width": 960,
+    "height": 646,
+    "credit": "Coolcaesar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+    "caption": "Nvidia headquarters in Santa Clara, California, 2023.",
+    "alt": "The Nvidia headquarters buildings on San Tomas Expressway in Santa Clara, California."
+  },
+  "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips": {
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "src2x": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "width": 960,
+    "height": 1200,
+    "credit": "Daniel Torok",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "caption": "President Donald Trump in his second-term official portrait, 2025.",
+    "alt": "Official presidential portrait of Donald Trump."
+  }
+}

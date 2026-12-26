@@ -1,0 +1,370 @@
+{
+  "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": {
+    "title": "Air strike hits vessel at Yemen fuel port held by Houthis",
+    "checked": "2026-12-26T00:39+00:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: an air strike hit a vessel trying to unload fuel at Houthi-held Ras Isa on 25 December (two Yemeni military sources, via Reuters)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Al Masirah blamed Saudi Arabia and gave a preliminary toll of 2 dead and 10 wounded (some Arabic outlets reported 1 dead and 10 wounded)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The coalition, through the Saudi Center for International Communication, denied targeting civilians",
+        "finding": "supported"
+      },
+      {
+        "claim": "The coalition said on 19 December it had acted against three vessels, and the Houthis then threatened Saudi Red Sea ports",
+        "finding": "supported"
+      },
+      {
+        "claim": "Coalition spokesman al-Maliki said a Houthi drone heading to the Riyadh region was shot down",
+        "finding": "supported"
+      },
+      {
+        "claim": "Houthis took Mount al-Arous; four government officials confirmed it to AFP",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sources on both sides told AFP that more than 100 fighters died",
+        "finding": "supported"
+      },
+      {
+        "claim": "Türk warned on 17 December that about one million people were trapped by fighting",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss": {
+    "title": "Finland says it probably shot down an armed Russian cruise missile",
+    "checked": "2026-12-26T00:39+00:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: Finland says the object shot down on 23 December was highly likely an armed Russian Kh-101 cruise missile",
+        "finding": "supported"
+      },
+      {
+        "claim": "Air traffic controllers in the St Petersburg region warned Finland, according to air force chief Timo Herranen",
+        "finding": "supported"
+      },
+      {
+        "claim": "Peskov commented on 24 December, before Finland named the missile, and no later Russian response is reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "Stubb said there was no reason to believe the missile was deliberately aimed at Finland",
+        "finding": "supported"
+      },
+      {
+        "claim": "The interception was near the Haapajärvi ammunition depot, which Stubb gave as one reason for shooting",
+        "finding": "supported"
+      },
+      {
+        "claim": "The object spent about 35 minutes in Finnish airspace",
+        "finding": "supported"
+      },
+      {
+        "claim": "Valtonen summoned Russia's ambassador and demanded an explanation",
+        "finding": "supported"
+      },
+      {
+        "claim": "A suspected Russian military aircraft violated airspace near Porvoo on the evening of 25 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains": {
+    "title": "Death toll from Peru mudslide rises to at least 73",
+    "checked": "2026-12-26T00:39+00:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: the death toll is 73, according to a local official",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Dozens are still missing",
+        "finding": "supported"
+      },
+      {
+        "claim": "The mudslide swept vehicles off a highway in San Gabán, Puno",
+        "finding": "supported"
+      },
+      {
+        "claim": "The mudslide struck on 21 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "It followed heavy rains linked to El Niño",
+        "finding": "supported"
+      },
+      {
+        "claim": "The reported toll had reached 54 by 23 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-26T00:39+00:00",
+        "section": "Headline",
+        "old": "rises to 73",
+        "new": "rises to at least 73",
+        "why": "Reports dated 25 December give different tolls: 73 from AFP and 74 from Infobae.",
+        "sources": [
+          "https://www.france24.com/en/live-news/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+          "https://www.infobae.com/peru/2026/12/25/dos-nuevos-huaicos-en-puno-ponen-en-alerta-a-pobladores-de-san-gaban-tras-tragedia-que-dejo-74-muertos/"
+        ]
+      },
+      {
+        "at": "2026-12-26T00:39+00:00",
+        "section": "Summary",
+        "old": "has killed 73 people",
+        "new": "has killed at least 73 people",
+        "why": "The latest reports do not agree on the exact toll.",
+        "sources": [
+          "https://www.france24.com/en/live-news/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+          "https://www.infobae.com/peru/2026/12/25/dos-nuevos-huaicos-en-puno-ponen-en-alerta-a-pobladores-de-san-gaban-tras-tragedia-que-dejo-74-muertos/"
+        ]
+      },
+      {
+        "at": "2026-12-26T00:39+00:00",
+        "section": "Background",
+        "old": "By Wednesday 23 December, the reported death toll had reached 54.",
+        "new": "By Wednesday 23 December, the reported death toll had reached 54. On 25 December, the AFP news agency reported 73 deaths, while the Peruvian news outlet Infobae reported 74, citing the mayor of San Gabán.",
+        "why": "Readers should see both of the latest figures and who reported them.",
+        "sources": [
+          "https://www.france24.com/en/live-news/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+          "https://www.infobae.com/peru/2026/12/25/dos-nuevos-huaicos-en-puno-ponen-en-alerta-a-pobladores-de-san-gaban-tras-tragedia-que-dejo-74-muertos/"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides": {
+    "title": "Kinshasa floods kill at least 115 people, authorities say",
+    "checked": "2026-12-26T00:39+00:00",
+    "claims": [
+      {
+        "claim": "At least 115 people killed in Kinshasa between 21 and 24 December (34 then 81), authorities said",
+        "finding": "supported"
+      },
+      {
+        "claim": "Number of missing is 12 in most accounts, 15 in others",
+        "finding": "supported"
+      },
+      {
+        "claim": "Government declared national mourning with flags at half-mast",
+        "finding": "supported"
+      },
+      {
+        "claim": "At least 5,600 households affected",
+        "finding": "supported"
+      },
+      {
+        "claim": "Binza Météo was the hardest-hit health zone, with 28 deaths",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "December 2022 floods: later reports put the toll above 140",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Heavy rains expected until at least February",
+        "finding": "supported"
+      },
+      {
+        "claim": "April 2025 floods: government later reported at least 70 dead",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-26T00:39+00:00",
+        "section": "Key facts",
+        "old": "Binza Météo was the hardest-hit health zone, with 28 deaths.",
+        "new": "In the 23 to 24 December rains, Binza Météo health zone had the most deaths, with 28.",
+        "why": "The 28 deaths are from the second wave only, not the whole period from 21 to 24 December.",
+        "sources": [
+          "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes",
+          "https://www.studiohirondellerdc.org/rdc-les-pluies-diluviennes-font-au-moins-115-morts-a-kinshasa-et-aggravent-les-inondations"
+        ]
+      },
+      {
+        "at": "2026-12-26T00:39+00:00",
+        "section": "Background",
+        "old": "and later reports put the toll above 140.",
+        "new": "and authorities later counted at least 169 dead.",
+        "why": "A newer count of at least 169 replaced the figure of just over 140 in December 2022.",
+        "sources": [
+          "https://www.aljazeera.com/news/2022/12/17/at-least-169-dead-after-devastating-floods-in-dr-congos-kinshasa"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations": {
+    "title": "Russia and Ukraine accuse each other of breaking Christmas truce",
+    "checked": "2026-12-26T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Russia and Ukraine accuse each other of breaking the Christmas truce",
+        "finding": "supported"
+      },
+      {
+        "claim": "The truce ended late on 25 December with no extension, and Peskov said no concrete proposals had arrived",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia counted 3,556 Ukrainian violations (346, then 3,210)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ukraine reported more than 100 violations on the first day, then 101 clashes, 4,033 drones and 655 shelling attacks",
+        "finding": "supported"
+      },
+      {
+        "claim": "The 23 December strikes killed at least 17 (AP) and later at least 19 (Reuters)",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "The Zaporizhzhia strikes killed seven and injured 17",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Russian attacks in Donetsk region on 24 December killed two and wounded six",
+        "finding": "supported"
+      },
+      {
+        "claim": "Both sides said the truce had largely held",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-26T00:40+00:00",
+        "section": "What happened",
+        "old": "Reuters later reported at least 19",
+        "new": "ABC News later reported at least 23, citing Ukrainian officials",
+        "why": "A newer count of the dead from the pre-truce strikes is higher than the figure given.",
+        "sources": [
+          "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+          "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+        ]
+      },
+      {
+        "at": "2026-12-26T00:40+00:00",
+        "section": "Key facts",
+        "old": "In Zaporizhzhia, the 23 December strikes killed seven people and injured 17, the regional governor said.",
+        "new": "Strikes on Zaporizhzhia on 22 and 23 December killed at least 11 people and injured 21, Ukraine's State Emergency Service said.",
+        "why": "The count of seven dead was replaced by a newer, higher figure from the emergency service.",
+        "sources": [
+          "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": {
+    "title": "China vows to hit back over US chip export bill",
+    "checked": "2026-12-26T00:40+00:00",
+    "claims": [
+      {
+        "claim": "China vowed on 25 December to take countermeasures over the chip export bill, which Trump says he will sign (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Senate passed the bill on 20 December and the House passed it 331-0 on 21 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Dan Ives's worst case is that 15%-20% of Nvidia chip sales could be affected",
+        "finding": "supported"
+      },
+      {
+        "claim": "Blackwell-level chips blocked for at least 18 months; H200 sales allowed under conditions",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reuters reported China was considering broad rare earth export limits",
+        "finding": "supported"
+      },
+      {
+        "claim": "Dutch government saw no reason for Congress to force allies to change policies",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trade truce extended by six months to 10 July 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Warren accused Huang of lying at the 3 December hearing (story omits his answer)",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-26T00:40+00:00",
+        "section": "Background",
+        "old": "Senator Elizabeth Warren accused him of having lied to the public and investors.",
+        "new": "Senator Elizabeth Warren accused him of having lied to the public and investors. Huang denied lying and said his statements were truthful.",
+        "why": "Huang answered the accusation at the hearing, and the story left out his answer.",
+        "sources": [
+          "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+          "https://datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling"
+        ]
+      }
+    ]
+  },
+  "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips": {
+    "title": "Trump says he will sign bill limiting China's access to advanced chips",
+    "checked": "2026-12-26T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Trump told NBC News on 24 December he will sign the bill, despite the problems it may cause (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Senate passed the bill unanimously on 20 December and the House passed it 331-0 on 21 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry and Foreign Ministry threatened countermeasures",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reuters reported China is considering wider rare earth export limits",
+        "finding": "supported"
+      },
+      {
+        "claim": "Blackwell chips are 'restricted' and H200 chips are 'covered' under the bill",
+        "finding": "supported"
+      },
+      {
+        "claim": "The US-China trade truce is being extended to 10 July 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "A Super Micro co-founder and two others were charged over diverted servers, including at least $510 million",
+        "finding": "supported"
+      },
+      {
+        "claim": "A Chinese executive linked to Megaspeed was charged in December",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-26T00:40+00:00",
+        "section": "Background",
+        "old": "Charges are not proof of guilt.",
+        "new": "The Super Micro co-founder has pleaded not guilty. Megaspeed says the Chinese executive never worked for it, though Reuters reported records of business dealings linked to him. Charges are not proof of guilt.",
+        "why": "The story leaves out the public answers to these accusations.",
+        "sources": [
+          "https://www.bloomberg.com/news/articles/2026-04-01/super-micro-co-founder-pleads-not-guilty-in-china-smuggling-case",
+          "https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf",
+          "https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html"
+        ]
+      }
+    ]
+  }
+}
