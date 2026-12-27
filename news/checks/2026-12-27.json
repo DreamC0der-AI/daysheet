@@ -1,0 +1,409 @@
+{
+  "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows": {
+    "title": "Ebola deaths in DR Congo pass 7,000",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: Ebola deaths in DR Congo passed 7,000 (7,021, government data released 26 December)",
+        "finding": "supported"
+      },
+      {
+        "claim": "13,946 confirmed cases and 3,921 recoveries; about half of confirmed patients died",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congo's deadliest Ebola outbreak; only West Africa 2014-2016 was deadlier",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ituri has 8,761 confirmed cases and 4,193 deaths (ECDC, data to 22 December)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Kenya declared Ebola-free on 23 December; Uganda's outbreak declared over on 27 August",
+        "finding": "supported"
+      },
+      {
+        "claim": "Tedros called for truces; over 130 attacks on health care; Mabalako cases doubled and deaths tripled after attacks",
+        "finding": "supported"
+      },
+      {
+        "claim": "Over 60% of deaths happen outside Ebola treatment centres (Africa CDC)",
+        "finding": "supported"
+      },
+      {
+        "claim": "First vaccine efficacy results expected in early 2027; Ervebo is among the vaccines in trials",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
+    "title": "Israel says it targeted Hezbollah's military chief in air strike",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Israel targeted Hezbollah chief of staff Bilal Abu Issa in Dohat al-Hoss on 26 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Israel says it killed Abu Issa",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Hezbollah has not confirmed his death",
+        "finding": "supported"
+      },
+      {
+        "claim": "At least one person killed; Al-Jadeed reported three",
+        "finding": "not found"
+      },
+      {
+        "claim": "First strike this close to Beirut since the June ceasefire",
+        "finding": "supported"
+      },
+      {
+        "claim": "Abu Issa took the post after Tabatabai was killed in November 2025",
+        "finding": "supported"
+      },
+      {
+        "claim": "The United States was told before the attack",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "Summary",
+        "old": "Israel says it killed Hezbollah's military chief, Bilal Abu Issa, in an air strike south of Beirut on 26 December, its closest to the capital since June's ceasefire. Hezbollah has not confirmed his death.",
+        "new": "Israel says it targeted Hezbollah's military chief, Bilal Abu Issa, south of Beirut on 26 December and likely killed him. Hezbollah has not confirmed this. It was Israel's closest strike to the capital since June's ceasefire.",
+        "why": "The Times of Israel reported that the army believed he was likely killed but awaited final confirmation, and APA reported it removed a claim of his death.",
+        "sources": [
+          "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+          "https://en.apa.az/asia/israeli-army-revises-statement-on-killing-of-hezbollah-chief-of-staff-updated-544715",
+          "https://tass.com/world/2241557"
+        ]
+      },
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "What happened",
+        "old": "Later reports said the military had announced his death.",
+        "new": "Some reports, including from the AFP news agency, said the military had announced his death. But the news agencies APA and TASS reported that the military then removed that claim from its statement.",
+        "why": "Reports differ on whether the military still says he is dead.",
+        "sources": [
+          "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+          "https://en.apa.az/asia/israeli-army-revises-statement-on-killing-of-hezbollah-chief-of-staff-updated-544715",
+          "https://tass.com/world/2241557"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss": {
+    "title": "Finland accuses a Russian military plane of violating its airspace",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: Finland says a Russian An-124 apparently entered its airspace for about two minutes on 25 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia had not commented on the plane",
+        "finding": "supported"
+      },
+      {
+        "claim": "Missile shot down on 23 December after Russian air traffic controllers warned Finland",
+        "finding": "supported"
+      },
+      {
+        "claim": "Peskov's response on 24 December, before Finland identified the object",
+        "finding": "supported"
+      },
+      {
+        "claim": "Stubb said it was highly likely a Russian Kh-101 carrying explosives, with no sign of deliberate targeting",
+        "finding": "disputed"
+      },
+      {
+        "claim": "The missile was heading towards an ammunition store in Haapajärvi",
+        "finding": "supported"
+      },
+      {
+        "claim": "Finland called in Russia's ambassador and Moscow had given no explanation of the missile",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "What happened",
+        "old": "He said there was no reason to believe Russia had deliberately targeted Finland.",
+        "new": "He said there was no reason to believe Russia had deliberately targeted Finland. Mikhail Ulyanov, Russia's envoy to international organisations in Vienna, questioned the finding on X, asking whether “highly likely” meant “not for sure”.",
+        "why": "A Russian official publicly questioned Stubb's identification of the missile, and the story leaves this answer out.",
+        "sources": [
+          "https://www.gazeta.ru/politics/news/2026/12/25/30050785.shtml",
+          "https://iz.ru/2226624/2026-12-26/ulianov-usomnilsia-v-zaiavlenii-stubba-o-sbitoi-nad-finliandiei-rakete"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss": {
+    "title": "Beirut suspends all flights as Hezbollah supporters block airport roads",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Beirut suspends all flights as Hezbollah supporters block airport roads",
+        "finding": "supported"
+      },
+      {
+        "claim": "The official halt ran from 06:00 to 12:00 on Sunday 27 December because staff could not get to work",
+        "finding": "supported"
+      },
+      {
+        "claim": "Another account says the halt lasts until midday Monday 28 December",
+        "finding": "not found"
+      },
+      {
+        "claim": "Middle East Airlines cancelled 36 flights; Swiss and Lufthansa also cancelled services",
+        "finding": "supported"
+      },
+      {
+        "claim": "Protests resumed on 26 December after a Christmas pause and blocked airport roads from about 12:30",
+        "finding": "supported"
+      },
+      {
+        "claim": "The seized explosives weighed about half a tonne",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Thirteen people are accused, and Hezbollah says the explosives are its own, for use against Israel",
+        "finding": "supported"
+      },
+      {
+        "claim": "The cabinet voted on 1 December to send the case to the Judicial Council, and Aoun signed the decree",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "Key facts",
+        "old": "The explosives, about half a tonne, were seized at the Dahr al-Baidar checkpoint.",
+        "new": "Judicial officials say 780 kg of explosives were seized at the Dahr al-Baidar checkpoint.",
+        "why": "Judicial officials gave a weight of 780 kg, well above half a tonne, although some reports use the lower description.",
+        "sources": [
+          "https://aljazeera.com/news/2026/10/31/lebanon-charges-13-over-hezbollah-confiscated-explosives",
+          "https://www.timesofisrael.com/lebanese-military-court-charges-13-over-hezbollah-explosives-truck/amp/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss": {
+    "title": "Iran says oil tanker caught fire after hitting Hormuz mine",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Iran's navy said on 26 December that a tanker caught fire after hitting a mine (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Al Jazeera reported five such fires in two days",
+        "finding": "supported"
+      },
+      {
+        "claim": "Mine strikes are disputed by the US and not independently confirmed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bessent rejected the Guards' claims, placed as a reply to the 25 December claim",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Central Command denied a mine claim on 13 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Two Indian sailors missing and three hurt after the 24 December attack on a tanker off Oman",
+        "finding": "disputed"
+      },
+      {
+        "claim": "JMIC has counted 219 incidents since 1 March",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "What happened",
+        "old": "US Treasury Secretary Scott Bessent rejected the Guards' claims.",
+        "new": "US Treasury Secretary Scott Bessent had already rejected the Guards' earlier mine claims on 24 December.",
+        "why": "Bessent posted on 24 December, so he was not answering the Guards' claim of 25 December.",
+        "sources": [
+          "https://www.benzinga.com/markets/economic-data/26/12/64440217/scott-bessent-accuses-iran-lying-tankers-hitting-mines-hormuz-open-irgc",
+          "https://www.tribuneindia.com/news/usa-news/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
+        ]
+      },
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "Why it matters",
+        "old": "The 24 December attack off Oman involved a projectile, meaning a fired or launched weapon.",
+        "new": "The 24 December attack off Oman involved a projectile, meaning a fired or launched weapon. UKMTO later said it hit a tug attached to the tanker, not the tanker itself, and reported the crew safe, unlike India's account.",
+        "why": "The British agency corrected its first report, and its account of the crew differs from the Indian minister's.",
+        "sources": [
+          "http://thepeninsulaqatar.com/article/24/12/2026/unknown-projectile-strikes-tugboat-near-shinas-coast-in-oman",
+          "https://shafaq.com/en/World/UKMTO-Projectile-strikes-tugboat-near-Oman-s-Shinas-coast"
+        ]
+      },
+      {
+        "at": "2026-12-27T00:40+00:00",
+        "section": "Key facts",
+        "old": "two Indian sailors were missing after a 24 December tanker attack off Oman.",
+        "new": "two Indian sailors were missing after a 24 December attack off Oman.",
+        "why": "UKMTO said a tug attached to the tanker was hit, not the tanker.",
+        "sources": [
+          "https://shafaq.com/en/World/UKMTO-Projectile-strikes-tugboat-near-Oman-s-Shinas-coast"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss": {
+    "title": "Trump says he will sign tighter AI chip controls on China",
+    "checked": "2026-12-27T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Trump says he will sign the bill tightening AI chip controls on China (no signature reported in the search results as of 27 December)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Al Jazeera reported the pledge; Trump said on 24 December that he would sign",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congress passed the bill unanimously (House 331-0, Senate by unanimous consent)",
+        "finding": "supported"
+      },
+      {
+        "claim": "China has threatened to retaliate",
+        "finding": "supported"
+      },
+      {
+        "claim": "China warned of supply chain disruption",
+        "finding": "supported"
+      },
+      {
+        "claim": "The House gave final approval on Monday 21 December and sent the bill to Trump",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": {
+    "title": "North Korean hackers used AI to steal crypto, report says",
+    "checked": "2026-12-27T00:41+00:00",
+    "claims": [
+      {
+        "claim": "North Korean hackers used AI in crypto theft, according to a Wall Street Journal report (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "FBI says FaceStealer took more than $400 million over 18 months",
+        "finding": "supported"
+      },
+      {
+        "claim": "At least five Binance workers were hacked; Binance says no losses; a different team carried out the October theft",
+        "finding": "supported"
+      },
+      {
+        "claim": "Binance reopened withdrawals in stages from mid-November",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Binance said on 26 November that the suspension had ended",
+        "finding": "supported"
+      },
+      {
+        "claim": "FBI blamed TraderTraitor for the Binance theft on 1 November",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "FBI warned about CITA Lab on 18 December",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "FBI could not yet tell whether FaceStealer played a part in the Binance theft",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-27T00:41+00:00",
+        "section": "Background",
+        "old": "reopened them in stages from mid-November",
+        "new": "reopened them in stages from 1 November",
+        "why": "Binance began reopening withdrawals on 1 November, starting with bitcoin.",
+        "sources": [
+          "https://www.aljazeera.com/amp/news/2026/11/1/binance-restarts-withdrawals-after-6-3bn-heist",
+          "https://cointelegraph.com/news/binance-resumes-withdrawals-as-many-retail-crypto-investors-monitor-exchanges"
+        ]
+      },
+      {
+        "at": "2026-12-27T00:41+00:00",
+        "section": "Background",
+        "old": "On 1 November, the FBI blamed",
+        "new": "On 31 October, the FBI blamed",
+        "why": "The FBI alert naming TraderTraitor was issued on 31 October.",
+        "sources": [
+          "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
+          "https://scmp.com/news/world/united-states-canada/article/3372858/fbi-blames-north-korea-stolen-billions-binance-biggest-hack-history"
+        ]
+      },
+      {
+        "at": "2026-12-27T00:41+00:00",
+        "section": "Background",
+        "old": "On 18 December, the FBI also warned",
+        "new": "On 17 December, the FBI also warned",
+        "why": "The FBI's public warning about CITA Lab is dated 17 December.",
+        "sources": [
+          "https://www.ic3.gov/PSA/2026/PSA261217"
+        ]
+      }
+    ]
+  },
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
+    "title": "AI chatbots gave up safe medical advice under pushback, study finds",
+    "checked": "2026-12-27T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: AI chatbots gave up safe medical advice under pushback in a study in Science, 24 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Three leading models dropped initially safe advice in 82.6% of conversations; 95.6% of first answers met the safety standard",
+        "finding": "supported"
+      },
+      {
+        "claim": "In the seven urgent-care situations, the chatbots backed away from the advice in all 84 conversations",
+        "finding": "supported"
+      },
+      {
+        "claim": "13 models from nine developers were tested and all showed the pattern",
+        "finding": "supported"
+      },
+      {
+        "claim": "Google and OpenAI say the API tests do not reflect their public apps, and gave the further responses reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sam Nelson's parents sued OpenAI on 12 May 2026; OpenAI denies responsibility and says he used an older version",
+        "finding": "supported"
+      },
+      {
+        "claim": "KFF poll of 1,343 US adults found about one in three had used AI for health information",
+        "finding": "supported"
+      },
+      {
+        "claim": "A California law on health chatbots and clinical AI takes effect on 1 January 2027",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  }
+}
