@@ -1,0 +1,314 @@
+{
+  "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss": {
+    "title": "DR Congo says confirmed Ebola cases have passed 14,000",
+    "checked": "2026-12-28T00:39+00:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: the Health Ministry reported 14,001 confirmed cases on 27 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "The confirmed cases include 7,066 deaths",
+        "finding": "supported"
+      },
+      {
+        "claim": "Ituri remains the worst-hit province",
+        "finding": "supported"
+      },
+      {
+        "claim": "The outbreak was declared in May and is caused by the Bundibugyo virus",
+        "finding": "supported"
+      },
+      {
+        "claim": "There is no approved vaccine or specific treatment, and trials are under way",
+        "finding": "supported"
+      },
+      {
+        "claim": "Fighting between government forces and rebels has made the outbreak harder to contain",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
+    "title": "Crowds in Beirut mourn Hezbollah military chief killed by Israel",
+    "checked": "2026-12-28T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline and Summary: crowds in Beirut mourned Abu Issa on 27 December after an Israeli strike on 26 December killed him",
+        "finding": "supported"
+      },
+      {
+        "claim": "He was the third holder of the military chief role killed by Israel since October 2023",
+        "finding": "supported"
+      },
+      {
+        "claim": "The strike killed three people, including a woman, and wounded a child and the child's mother",
+        "finding": "supported"
+      },
+      {
+        "claim": "Daamoush said all options are open, and Aoun said the strike broke the US-backed framework agreement",
+        "finding": "supported"
+      },
+      {
+        "claim": "Israel struck Nabi Chit after its first evacuation warning in Lebanon since early September, and Aoun condemned it",
+        "finding": "supported"
+      },
+      {
+        "claim": "Israeli attacks have killed at least 4,390 people since March, according to the health ministry",
+        "finding": "supported"
+      },
+      {
+        "claim": "The death toll shows the price paid by civilians",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "Why it matters",
+        "old": "Civilians in Lebanon have paid a heavy price. The health ministry says Israeli attacks have killed at least 4,390 people since March.",
+        "new": "Lebanon has paid a heavy price. The health ministry says Israeli attacks have killed at least 4,390 people since March, a total that does not separate civilians from fighters.",
+        "why": "The ministry's total includes both civilians and fighters, so it cannot be read as a count of civilian deaths.",
+        "sources": [
+          "https://www.timesofisrael.com/liveblog_entry/war-death-toll-in-lebanon-rises-to-570-health-ministry-says/",
+          "https://www.timesofisrael.com/liveblog_entry/lebanon-says-death-toll-from-israel-hezbollah-war-rises-to-1001/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss": {
+    "title": "Student-backed Saicic declares victory in Serbia's presidential election",
+    "checked": "2026-12-28T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Saicic won and victory was declared on 27 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "CRTA: Saicic 83.7%, Dacic 9.2%, Karic about 4%, turnout 33.2%; movement's figure 86.6%",
+        "finding": "supported"
+      },
+      {
+        "claim": "Electoral commission at 50.39% of polling stations: Saicic 82.75%, Dacic 9.68%",
+        "finding": "supported"
+      },
+      {
+        "claim": "Progressive Party boycotted, pointing to detentions and investigations into alleged abuses",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Von der Leyen congratulated Saicic and cited the Student List's mandate",
+        "finding": "supported"
+      },
+      {
+        "claim": "Saicic is a member of the new parliament",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "The prime minister-designate must hold formal talks with the elected president",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Student List holds 140 seats and Vucic's side 103",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "Key facts",
+        "old": "Saicic was already a member of the new parliament, elected on the Student List.",
+        "new": "Saicic was elected to the new parliament on the Student List, but resigned his seat in December before the presidential vote.",
+        "why": "He is no longer a member of parliament: he resigned, and a parliamentary committee accepted this on 14 December.",
+        "sources": [
+          "https://www.danas.rs/vesti/politika/i-saicic-podneo-ostavku-ko-bi-trebalo-da-budu-novi-poslanici-studentske-liste/",
+          "https://www.masina.rs/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/"
+        ]
+      },
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "Why it matters",
+        "old": "This matters for Serbia's next government. The prime minister-designate, meaning the person chosen to form a cabinet, must hold formal talks with the elected president.",
+        "new": "The president's duties include proposing a prime minister to parliament. Acting President Aleksandar Cupic has already done this, naming Dejan Soskic on 23 December after talks with the parliamentary lists.",
+        "why": "The nomination has already been made by the acting president, so the next government does not depend on talks with Saicic.",
+        "sources": [
+          "https://www.thestar.com.my/news/world/2026/12/24/1st-ld-writethru-serbia039s-acting-president-nominates-soskic-as-pm-designate",
+          "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government"
+        ]
+      },
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "What happened",
+        "old": "It pointed to a series of detentions and investigations into alleged abuses of power under the previous government.",
+        "new": "It accused the new authorities of politically persecuting its members, after a series of detentions and investigations into alleged abuses of power under the previous government.",
+        "why": "The story left out the party's own accusation, which was its stated complaint about these detentions.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+          "https://www.novosti.rs/vesti/politika/1677493/izbori-apsolutno-farsa-brnabic-dok-traje-teror-studentske-liste-nema-ucesca"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/hezbollah-commander-killed-near-beirut": {
+    "title": "Israeli air strike kills Hezbollah's military chief near Beirut",
+    "checked": "2026-12-28T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Israel killed Hezbollah's military chief, Abu Issa, near Beirut on 26 December, and Hezbollah confirmed it",
+        "finding": "supported"
+      },
+      {
+        "claim": "Lebanon's health ministry said three people died",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bekaa targets included a weapons store and part of a former missile site",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Aoun called the attacks a dangerous escalation and Iran called the strike a terrorist act",
+        "finding": "supported"
+      },
+      {
+        "claim": "Eisenkot and Liberman praised the operation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Supporters paused the airport road blockade for the funeral",
+        "finding": "supported"
+      },
+      {
+        "claim": "Israel told the United States in advance, according to an unnamed official",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "What happened",
+        "old": "An Israeli military official said targets included a weapons store and parts of a site once used to make missiles.",
+        "new": "An Israeli military official said targets included a weapons store and parts of a site once used to make missiles. Lebanon's army disputed this. It said strikes in the town of Nabi Chit hit the homes of a soldier and his retired brother, with no military use.",
+        "why": "The Lebanese army publicly denied Israel's account of what it hit, and the story left this out.",
+        "sources": [
+          "https://www.lbcgroup.tv/news/lebanon-news/974607/lebanese-army-denies-israeli-claims-of-military-facilities-at-targeted/en",
+          "https://thepeninsulaqatar.com/article/27/12/2026/israeli-airstrikes-target-eastern-lebanon-lebanese-army",
+          "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-lebanon-after-killing-hezbollah-commander/"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions": {
+    "title": "Trump to let AI chip export curbs become law without signing",
+    "checked": "2026-12-28T00:39+00:00",
+    "claims": [
+      {
+        "claim": "Trump said on 27 December he will not sign the bill but will let it become law (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The House passed the bill 331-0 on 21 December, a day after the Senate approved it without objection",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump told NBC News on 24 December that he would sign the bill",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's Commerce Ministry objected on 22 December and threatened countermeasures on 25 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "The bill bans Blackwell sales to China and requires Congress to be notified of certain chip approvals",
+        "finding": "supported"
+      },
+      {
+        "claim": "The European Council has objected to the bill's reach beyond US borders",
+        "finding": "supported"
+      },
+      {
+        "claim": "Representative Foster said Nvidia privately told him the anti-smuggling steps were technically possible",
+        "finding": "supported"
+      },
+      {
+        "claim": "The bill is already law (Key facts wording 'The law combines')",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-28T00:39+00:00",
+        "section": "Key facts",
+        "old": "The law combines earlier proposals",
+        "new": "The bill combines earlier proposals",
+        "why": "On 28 December the measure had not yet become law.",
+        "sources": [
+          "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+          "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        ]
+      }
+    ]
+  },
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
+    "title": "Trump message warns Republicans that chip export controls risk war",
+    "checked": "2026-12-28T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: a message sent for Trump warned Republicans the chip bill risks war (Axios)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said he would sign on 24 December, then on 27 December said he would neither sign nor veto",
+        "finding": "supported"
+      },
+      {
+        "claim": "Senate passed the bill without objection and the House voted 331-0 on 21 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "China objected on 25 December and threatened countermeasures",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bill blocks Blackwell licences for China, adds safeguards, raises penalties and extends the time limit to 10 years",
+        "finding": "supported"
+      },
+      {
+        "claim": "Megaspeed is suspected in chip smuggling (the story omits its denial)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Blanche found no evidence of crimes by Huang or Nvidia; House Judiciary Democrats called it a sham exoneration",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bill becomes law on 1 January without Trump's signature",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "Background",
+        "old": "suspected in chip smuggling.",
+        "new": "suspected in chip smuggling. Megaspeed denies wrongdoing.",
+        "why": "The company has publicly denied wrongdoing, and the story leaves this out.",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+          "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+        ]
+      },
+      {
+        "at": "2026-12-28T00:40+00:00",
+        "section": "What comes next",
+        "old": "The bill is due to become law on 1 January without Trump's signature.",
+        "new": "The bill is due to become law without Trump's signature. The Associated Press gives the date as 1 January, while France 24 reports 2 January.",
+        "why": "Major news organisations give different dates.",
+        "sources": [
+          "https://www.fox19.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+          "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        ]
+      }
+    ]
+  }
+}
