@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" style="--day:var(--tue);--prev:var(--mon);--next:var(--wed);--next2:var(--thu);--next3:var(--fri)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lava reports breach of Ansible’s official registry | Daysheet</title>
+<meta name="description" content="Security firm Lava says an attacker breached Ansible Galaxy, Ansible’s official library of automation code, on 7 December. The site is offline, and it is not known whether any code was changed.">
+<meta property="og:title" content="Lava reports breach of Ansible’s official registry">
+<meta property="og:description" content="Security firm Lava says an attacker breached Ansible Galaxy, Ansible’s official library of automation code, on 7 December. The site is offline, and it is not known whether any code was changed.">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../editions/index.html">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>Tech</b> <time datetime="2026-12-29">Tuesday, 29 December 2026</time></p>
+          <h1>Lava reports breach of Ansible’s official registry</h1>
+<p>Security firm Lava says an attacker breached Ansible Galaxy, Ansible’s official library of automation code, on 7 December. The site is offline, and it is not known whether any code was changed.</p>
+        </div>
+
+        <p class="date" aria-hidden="true"><b>29</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+<div class="told"><section><h2>What happened</h2><p>Lava says the attacker got into the systems that run Galaxy on 7 December. Its researchers discovered this on 26 December and told Red Hat’s product security team the same day. Red Hat is the company behind Ansible.</p><p>According to Lava, the attacker used a zero-day. This is a software flaw that was unknown to defenders, so no fix was ready. Lava is holding back technical details while it coordinates their release with Red Hat. It says Red Hat has acknowledged the report and is investigating.</p><p>Galaxy has been offline since 26 December. On 28 December, the Ansible Community team, which speaks for the volunteer project, confirmed a security incident. It said it had taken the site down to contain the problem.</p><p>The team also said it had changed credentials, meaning secret items such as passwords and access keys. It ended all Galaxy login sessions, and it said forensic analysis, a detailed technical investigation, was continuing. The site will stay offline during that work, and no return date has been given.</p><p>The team’s confirmation of an incident does not by itself confirm Lava’s account of how or when the attacker got in. Neither Lava nor the team has said whether any collection, a package of Ansible code, was altered. StepSecurity, a security firm, says it checked 1,026 collection versions published from 7 to 26 December and found no malicious change to any collection users would install. It says this does not settle whether any collection was modified.</p><p>Lava advises organisations to list every collection downloaded since 7 December. The list should include copies received through automated software-building systems, internal mirrors (local copies of the library) or caches (saved downloads). Each should be compared with a trusted version. If a difference cannot be explained, Lava says, users should treat the systems that ran the code as possibly compromised and replace the passwords and keys those systems could reach.</p></section></div>
+<div class="card"><section><h2>Key facts</h2><ul class="facts"><li>Period to check: Lava points to collections downloaded since 7 December 2026.</li><li>Delayed releases: StepSecurity, a security firm, says Ansible 15.2.0 and community.general 14.2.0 await Galaxy’s return.</li><li>Paid service: Red Hat’s status page listed Automation Hub, its separate source for customers, as working on 28 December.</li><li>Version locking: Lava warns that requiring a specific version number is not enough protection on its own.</li></ul></section><section><h2>Why it matters</h2><p>Ansible is used to automate work on computer systems. If code from its library had been tampered with, it could run inside the organisations that downloaded it. Lava says its main concern is whether updates delivered through many trusted collections can still be relied on.</p><p>Users are affected in two ways. They cannot use Galaxy while it is offline. Those who downloaded code since 7 December also face checks, even if they got it through a mirror or cache.</p></section><section><h2>What comes next</h2><p>The Ansible Community team’s forensic analysis is continuing, and Galaxy remains offline meanwhile. Lava is withholding technical details while it coordinates disclosure with Red Hat. No date has been announced for either.</p></section><section><h2>Still unclear</h2><p>It is not known who the attacker was, whether any collections were changed, which users may have received altered code, or what data or access the attacker obtained. Lava’s technical account has not been published in full.</p></section></div>
+<div class="after"><section><h2>Background</h2><p>Galaxy is a public server from which Ansible users install collections. These can contain playbooks, which are lists of task instructions, as well as roles and modules (reusable pieces of automation) and plugins (add-ons).</p><p>Ansible has a command, &quot;ansible-galaxy collection verify&quot;, that compares installed files with a copy on the server. A match with what a server holds now is useful only if that copy can be trusted.</p><p>The outage was public before the cause was explained. A discussion headed &quot;Galaxy.ansible.com currently down&quot; appeared on the Ansible forum, and the community team’s confirmation of a security incident followed by 28 December.</p></section></div>
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. An automatic fact-check looked for denials and conflicting reports on 29 December. AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+<li><a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a><span>The report this story started from</span></li>
+<li><a href="https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline">thenextweb.com</a><span>Ansible Galaxy &#x27;will remain offline’ after breach, its team says</span></li>
+<li><a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">forum.ansible.com</a><span>Galaxy.ansible.com currently down - Project Discussions - Ansible</span></li>
+<li><a href="https://runtimewire.com/article/ansible-community-confirms-security-incident-behind-galaxy-outage">runtimewire.com</a><span>Ansible Community confirms security incident behind Galaxy outage</span></li>
+<li><a href="https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure">stepsecurity.io</a><span>Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure - StepSecurity</span></li>
+<li><a href="https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html">docs.ansible.com</a><span>Using Ansible collections — Ansible Community Documentation</span></li>
+<li><a href="https://docs.ansible.com/ansible/latest/collections_guide/collections_verifying.html">docs.ansible.com</a><span>Verifying collections</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+<a href="trump-will-let-china-chip-export-limits-become-law-without-signing.html"><span>Previous story</span> <b>Trump will let China chip export limits become law without signing</b></a>
+<a href="singapore-charges-megaspeed-over-servers-containing-nvidia-chips.html"><span>Next story</span> <b>Singapore charges Megaspeed over servers containing Nvidia chips</b></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; 2026 Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>

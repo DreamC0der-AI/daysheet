@@ -1,0 +1,446 @@
+{
+  "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss": {
+    "title": "US bombs military site in Cuba's capital, Havana",
+    "checked": "2026-12-29T00:41+00:00",
+    "claims": [
+      {
+        "claim": "US struck a military shipyard in Havana on 28 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties with the US",
+        "finding": "supported"
+      },
+      {
+        "claim": "One person was injured, according to Cuba",
+        "finding": "supported"
+      },
+      {
+        "claim": "Hegseth called it a limited attack that caused a small fire and injured one person",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Trump gave no evidence that drones were built at the site",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "US officials said no more strikes were planned",
+        "finding": "supported"
+      },
+      {
+        "claim": "Germany, Senator Lee and Representative Jayapal raised legal concerns",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia and China requested a UN Security Council meeting on 29 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "What happened",
+        "old": "He called it a \"limited attack\" that caused a small fire and injured one person.",
+        "new": "",
+        "why": "Reports give this description of the damage and injury to Cuban President Díaz-Canel, not to Hegseth.",
+        "sources": [
+          "https://www.local10.com/news/world/2026/12/28/diaz-canel-reports-1-injured-during-us-strike-in-havana/",
+          "https://www.wsbtv.com/news/world/trump-says-us-has/FR2W3AE67M2PBGABOA66IB5FIY/"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "What happened",
+        "old": "called the strike limited but completely unjustified.",
+        "new": "called the strike limited but completely unjustified. He said it injured one person and caused a small fire.",
+        "why": "This puts the account of the injury and fire with the person who gave it.",
+        "sources": [
+          "https://www.local10.com/news/world/2026/12/28/diaz-canel-reports-1-injured-during-us-strike-in-havana/",
+          "https://www.wsbtv.com/news/world/trump-says-us-has/FR2W3AE67M2PBGABOA66IB5FIY/"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "What happened",
+        "old": "Reporting by Task & Purpose, a military news outlet, noted that he gave no evidence.",
+        "new": "Trump and Hegseth later posted pictures that they said showed the drones. ABC News said it could not immediately verify them.",
+        "why": "The statement that no evidence was given is out of date, because both men have since published pictures.",
+        "sources": [
+          "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "https://thehill.com/homenews/administration/6303571-trump-posts-images-of-what-he-says-are-cuban-attack-drones/"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss": {
+    "title": "US bombs military site in Havana, and Cuba rejects Trump's reasons",
+    "checked": "2026-12-29T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: US bombed a military site in Havana and Cuba rejects Trump's reasons",
+        "finding": "supported"
+      },
+      {
+        "claim": "Four warehouse units were hit at about 2 a.m. Eastern time on 28 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reported one person injured; no newer casualty figure found",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic relations with the US",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuban drones threatened the US; a source says they might barely reach Guantanamo",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Germany had not seen enough evidence that the strikes were legal",
+        "finding": "supported"
+      },
+      {
+        "claim": "UN Security Council emergency meeting on 29 December at Cuba's request (Russia's mission says Russia and China also requested it)",
+        "finding": "supported"
+      },
+      {
+        "claim": "House Democrats plan to advance a war powers measure next week",
+        "finding": "supported"
+      },
+      {
+        "claim": "US aircraft stayed outside Cuban airspace, while Trump said they flew over Cuba",
+        "finding": "not found"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss": {
+    "title": "Legal experts and lawmakers say US strike on Cuba broke law",
+    "checked": "2026-12-29T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Legal experts and US lawmakers say the strike broke law (headline)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "F-35s struck the Havana shipyard; Trump says 32 bombs were used",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reports one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties and denies having offensive weapons",
+        "finding": "supported"
+      },
+      {
+        "claim": "Johnson was among Republicans seeking a justification and asked for a briefing",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Guterres and Macron said the strikes broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Brazil, Mexico and South Africa opposed the action",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reaction abroad was opposition or calls for restraint, with no government support mentioned",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Democrats will bring a war powers resolution",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-29T00:40+00:00",
+        "section": "Summary",
+        "old": "Legal experts and US lawmakers call the strike illegal.",
+        "new": "Legal experts and some US lawmakers call it illegal; Republican leaders back it.",
+        "why": "The summary leaves out that the Republican leaders of the House and Senate defended the strike.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/thune-johnson-fall-line-cuba-161155190.html",
+          "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:40+00:00",
+        "section": "What happened",
+        "old": "Some Republicans also pressed for a justification, and Mike Johnson, the outgoing House Speaker, asked for a full briefing for all members of Congress.",
+        "new": "Some Republicans also pressed for a justification. Mike Johnson, the outgoing House Speaker, backed the strike as ending an \"imminent threat\" and asked for a full briefing for all members of Congress, while Senate Majority Leader John Thune also defended it on national security grounds.",
+        "why": "Johnson and Thune supported the strike, but the story does not say so and places Johnson's request beside Republican doubts.",
+        "sources": [
+          "https://www.yahoo.com/news/politics/articles/thune-johnson-fall-line-cuba-161155190.html",
+          "https://www.ktbs.com/news/national_politics/speaker-mike-johnson-says-he-was-notified-before-u-s-strike-in-cuba/article_4d0ac822-689f-4e88-98b9-7018676cc398.html"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:40+00:00",
+        "section": "What happened",
+        "old": "French President Emmanuel Macron also said they violated international law.",
+        "new": "French President Emmanuel Macron also said they violated international law. Colombia's President Abelardo De La Espriella, however, backed the strikes.",
+        "why": "Leaving out a government that supported the strikes makes the account of reaction abroad one-sided.",
+        "sources": [
+          "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss": {
+    "title": "Airlines halt or reroute flights after US strikes on Havana",
+    "checked": "2026-12-29T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: airlines halt or reroute flights after US strikes on Havana",
+        "finding": "supported"
+      },
+      {
+        "claim": "American, Delta and Southwest cancelled 28 December Cuba flights",
+        "finding": "supported"
+      },
+      {
+        "claim": "FAA barred US airlines from the Havana flight region and extended the order to 9am on 29 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "EASA advised avoiding the region until 4 January; Air Europa cancelled 28 and 29 December flights",
+        "finding": "supported"
+      },
+      {
+        "claim": "One person was hurt, according to Díaz-Canel",
+        "finding": "supported"
+      },
+      {
+        "claim": "Schumer said Congress was not consulted, which Trump disputed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Only Axios reports that Cuba is cutting diplomatic ties; wider confirmation is lacking",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-29T00:40+00:00",
+        "section": "Still unclear",
+        "old": "Axios reported that Cuba said it was cutting diplomatic ties with the United States; wider confirmation is lacking.",
+        "new": "",
+        "why": "The break in ties is no longer unconfirmed: Cuba's foreign minister announced it, and several major outlets reported it.",
+        "sources": [
+          "https://www.yahoo.com/news/world/articles/cuba-cuts-diplomatic-ties-us-144826833.html",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:40+00:00",
+        "section": "What happened",
+        "old": "Trump, in turn, warned Cuba against hitting back.",
+        "new": "Trump, in turn, warned Cuba against hitting back.\n\nCuban Foreign Minister Bruno Rodríguez announced on 28 December that Cuba was cutting diplomatic ties with the United States. He also said Cuba would set a deadline for US diplomats to leave and stop accepting flights returning Cuban migrants.",
+        "why": "This is a major confirmed development that the story treated as uncertain.",
+        "sources": [
+          "https://www.yahoo.com/news/world/articles/cuba-cuts-diplomatic-ties-us-144826833.html",
+          "https://www.yahoo.com/news/us/articles/cuba-breaks-diplomatic-ties-u-145924619.html"
+        ]
+      }
+    ]
+  },
+  "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine": {
+    "title": "Trump cites Monroe Doctrine to justify US attack on Cuba",
+    "checked": "2026-12-29T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Trump cites the Monroe Doctrine to justify the US attack on Cuba",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reports one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said there was no evidence of an imminent Cuban attack",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic relations and paused migrant return flights",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congress: Schumer says it was not consulted, Trump says it was told beforehand",
+        "finding": "disputed"
+      },
+      {
+        "claim": "US officials said no more strikes were planned",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres and Macron said the strikes broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Caine said Trump gave the order at 1:25 a.m. on 28 December",
+        "finding": "not found"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+    "title": "Trump will let China chip export limits become law without signing",
+    "checked": "2026-12-29T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Trump will not sign the bill but will let it become law (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said on 24 December that he would sign the bill",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said on 23 December that he was still considering a veto",
+        "finding": "not found"
+      },
+      {
+        "claim": "House passed the bill 331-0 on 21 December, after the Senate passed it by unanimous consent",
+        "finding": "supported"
+      },
+      {
+        "claim": "Top chips are banned, while H200 sales remain possible with 15 days' notice to Congress",
+        "finding": "supported"
+      },
+      {
+        "claim": "The deadline is 1 January, and reports differ on whether the law starts on 1 or 2 January",
+        "finding": "supported"
+      },
+      {
+        "claim": "China urged the US to drop the measure and warned of countermeasures",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reuters sources said China was weighing tighter rare earth export controls",
+        "finding": "supported"
+      },
+      {
+        "claim": "Lawmakers said Huang admitted that some Nvidia chips were diverted to China",
+        "finding": "supported"
+      },
+      {
+        "claim": "Megaspeed is an example of the smuggling the law targets",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "Background",
+        "old": "They said he admitted that some Nvidia chips had been diverted to China.",
+        "new": "They said he admitted that some Nvidia chips had been diverted to China. Huang has said Nvidia did not sell restricted chips to any customer it believed would divert them.",
+        "why": "The story gives the lawmakers' account but leaves out Huang's answer.",
+        "sources": [
+          "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+        ]
+      },
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "Background",
+        "old": "Moolenaar has pointed to a scandal involving a company called Megaspeed as the kind of smuggling the law targets.",
+        "new": "Moolenaar has pointed to a scandal involving a company called Megaspeed as the kind of smuggling the law targets. Megaspeed has denied wrongdoing. It says it never authorised a Chinese businessman, accused by US prosecutors of smuggling Nvidia chips, to act for it.",
+        "why": "The story links Megaspeed to smuggling without giving the company's public denial.",
+        "sources": [
+          "https://www.ctvnews.ca/world/article/megaspeed-says-it-never-authorized-chinese-businessman-shuwei-shao-to-act-on-its-behalf/",
+          "https://scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf"
+        ]
+      }
+    ]
+  },
+  "https://lava.security/blog/ansible-galaxy-compromise": {
+    "title": "Lava reports breach of Ansible's official registry",
+    "checked": "2026-12-29T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Lava reports a breach of Ansible Galaxy, Ansible's official registry",
+        "finding": "supported"
+      },
+      {
+        "claim": "Lava says the attacker got in on 7 December using a zero-day; Lava found it on 26 December and told Red Hat that day",
+        "finding": "supported"
+      },
+      {
+        "claim": "Galaxy has been offline since 26 December, with no return date",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Ansible Community team confirmed a security incident on 28 December, changed credentials, ended sessions and is investigating",
+        "finding": "supported"
+      },
+      {
+        "claim": "It is not known whether any collection was altered",
+        "finding": "supported"
+      },
+      {
+        "claim": "Lava advises checking all collections downloaded since 7 December, including through mirrors and caches",
+        "finding": "supported"
+      },
+      {
+        "claim": "Red Hat's status page listed Automation Hub as working on 28 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-29T00:41+00:00",
+        "section": "What happened",
+        "old": "Neither Lava nor the team has said whether any collection, a package of Ansible code, was altered.",
+        "new": "Neither Lava nor the team has said whether any collection, a package of Ansible code, was altered. StepSecurity, a security firm, says it checked 1,026 collection versions published from 7 to 26 December and found no malicious change to any collection users would install. It says this does not settle whether any collection was modified.",
+        "why": "The story cites StepSecurity on delayed releases but leaves out its main finding on possible tampering, along with that finding's limits.",
+        "sources": [
+          "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": {
+    "title": "Singapore charges Megaspeed over servers containing Nvidia chips",
+    "checked": "2026-12-29T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: Megaspeed charged on 28 December with conspiring to illegally transfer 576 servers with Nvidia chips, worth about $162 million",
+        "finding": "supported"
+      },
+      {
+        "claim": "512 Dell servers ($142.8 million) and 64 Asus servers ($19.04 million), with alleged transfers to Superphi between January and May 2024",
+        "finding": "supported"
+      },
+      {
+        "claim": "The case is brought under the law on gains from crime, not as a breach of US export limits",
+        "finding": "supported"
+      },
+      {
+        "claim": "Megaspeed is the seventh company charged, five people have been charged, and the case returns on 22 February 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Megaspeed has previously denied wrongdoing",
+        "finding": "supported"
+      },
+      {
+        "claim": "The US added Megaspeed and six linked firms to the Entity List in November",
+        "finding": "supported"
+      },
+      {
+        "claim": "US suspicions about Alice Huang, China's rejection of them, Jensen Huang's admission and the Nvidia board inquiry",
+        "finding": "supported"
+      },
+      {
+        "claim": "US charges against Shuwei Shao and Megaspeed's denial that he worked or acted for it",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  }
+}
