@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" style="--day:var(--wed);--prev:var(--tue);--next:var(--thu);--next2:var(--fri);--next3:var(--sat)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wakefield reports glibc flaw giving local users root access | Daysheet</title>
+<meta name="description" content="On 8 December, developers of glibc, a core Linux library, fixed a 26-year-old flaw that lets local users gain root (full control) without a password. Security company Wakefield found it. Users should…">
+<meta property="og:title" content="Wakefield reports glibc flaw giving local users root access">
+<meta property="og:description" content="On 8 December, developers of glibc, a core Linux library, fixed a 26-year-old flaw that lets local users gain root (full control) without a password. Security company Wakefield found it. Users should…">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../editions/index.html">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>Tech</b> <time datetime="2026-12-30">Wednesday, 30 December 2026</time></p>
+          <h1>Wakefield reports glibc flaw giving local users root access</h1>
+<p>On 8 December, developers of glibc, a core Linux library, fixed a 26-year-old flaw that lets local users gain root (full control) without a password. Security company Wakefield found it. Users should install updates.</p>
+        </div>
+
+        <p class="date" aria-hidden="true"><b>30</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+<div class="told"><section><h2>What happened</h2><p>Wakefield says its AI agents, programs that carry out tasks with some independence, found the problem while testing glibc on Debian 12, a version of Linux. They set messages to German and asked for them in UTF-7, an old way of encoding text. Then they ran &quot;su&quot;, a command for switching users, with an invalid option.</p><p>The converted error message lacked its end marker. As a result, the program kept reading memory beyond the message. Wakefield says this led to a root shell, a command line with full control, before su even asked for a password. It reached that result about two hours into its investigation.</p><p>The company says it sent a report and proposed fixes to the glibc security team on 11 November. The team published its advisory, or official warning, on 8 December. It credits Ozgun Kultekin of Wakefield and lists versions 2.2 to 2.44 as affected. The fix is assigned to version 2.45.</p><p>Ubuntu and Debian added the fix to versions they already support. Red Hat, another major Linux company, issued an update for Red Hat Enterprise Linux 8. It rates the flaw &quot;Important&quot;. The severity score is 7.8 out of 10.</p><p>Wakefield says it also gained root on Ubuntu, Red Hat Enterprise Linux, Fedora, Amazon Linux and Arch, as well as Debian. According to the company, its attack needs at least one translation language pack to be installed. It also depends on newer glibc code, or older releases where that code was added later.</p><p>An attacker must already be able to run programs on the machine. The flaw alone does not let a stranger break in over the internet. The Hacker News reported on 9 December that there were no public reports of real attacks using it.</p></section></div>
+<div class="card"><section><h2>Key facts</h2><ul class="facts"><li>Tracking numbers: CVE-2026-136270, and GLIBC-SA-2026-0033 for the glibc project’s advisory.</li><li>Fixed package for Ubuntu 24.04: 2.39-0ubuntu8.13. For Ubuntu 22.04: 2.35-0ubuntu3.19.</li><li>Fixed package for Debian 13: 2.41-12+deb13u6. For Debian 12: 2.36-9+deb12u15.</li><li>Red Hat’s update for version 8 of its Enterprise Linux is RHSA-2026:110773.</li></ul></section><section><h2>Why it matters</h2><p>On an unpatched computer, someone with limited access could take complete control. Red Hat rated the flaw &quot;Important&quot; because a signed-in user could use common programs on its standard systems to become root. It says no workaround meeting its security standards is available, so updating is the main defence.</p><p>Linux users and administrators should check their system’s package version. An older glibc version number may still include the fix. Restarting the computer after updating ensures that running programs stop using the old library.</p></section><section><h2>Still unclear</h2><p>It is not known how many computers remain unpatched. The lack of public attack reports on 9 December does not show whether the flaw has been used secretly or since then.</p></section></div>
+<div class="after"><section><h2>Background</h2><p>glibc, the GNU C Library, supplies basic functions that many Linux programs rely on. Some programs are marked &quot;setuid&quot;. This means they run with the rights of the file’s owner, often root, even when an ordinary user starts them.</p><p>Users can pass settings, called environment variables, to programs. Some are unsafe for setuid programs and should be removed or ignored. One called OUTPUT_CHARSET, which chooses the text encoding for translated messages, was not.</p><p>Wakefield traces the problem to September 2000, when a UTF-7 converter was added to glibc. The converter was included in glibc 2.2, released in November 2000.</p></section></div>
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. An automatic fact-check looked for denials and conflicting reports on 30 December. AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">wakefield.co</a><span>The report this story started from</span></li>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/08/8">openwall.com</a><span>oss-security - The GNU C Library security advisories update for 2026-12-08</span></li>
+<li><a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">thehackernews.com</a><span>26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</span></li>
+<li><a href="https://access.redhat.com/security/cve/cve-2026-136270">access.redhat.com</a><span>CVE-2026-136270 - Red Hat Customer Portal</span></li>
+<li><a href="https://access.redhat.com/errata/RHSA-2026:110773">access.redhat.com</a><span>Redhat</span></li>
+<li><a href="https://ubuntu.com/security/CVE-2026-136270">ubuntu.com</a><span>CVE-2026-136270</span></li>
+<li><a href="https://security-tracker.debian.org/tracker/CVE-2026-136270">security-tracker.debian.org</a><span>CVE-2026-136270</span></li>
+<li><a href="https://corgea.com/research/cve-2026-136270-glibc-output-charset-setuid-format-string-december-2026">corgea.com</a><span>glibc OUTPUT_CHARSET injects printf directives into setuid programs</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+<a href="attacker-copied-gemini-model-code-from-a-google-testing-system.html"><span>Previous story</span> <b>Attacker copied Gemini model code from a Google testing system</b></a>
+<a href="us-widens-tesla-door-handle-investigation-to-nearly-3-7-million.html"><span>Next story</span> <b>US widens Tesla door handle investigation to nearly 3.7 million vehicles</b></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; 2026 Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>

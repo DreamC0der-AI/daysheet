@@ -1,0 +1,394 @@
+{
+  "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": {
+    "title": "US defends Cuba strike as Russia and China condemn it at UN",
+    "checked": "2026-12-30T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: US defends the strike at the UN while Russia and China condemn it",
+        "finding": "supported"
+      },
+      {
+        "claim": "One person injured, according to Díaz-Canel; no deaths reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "Havana cut diplomatic ties with the US",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres said the strike broke international law; the council took no vote or action",
+        "finding": "supported"
+      },
+      {
+        "claim": "Britain said it cannot support the strike",
+        "finding": "supported"
+      },
+      {
+        "claim": "American Airlines suspended Cuba flights until 1 January 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congress was not properly consulted, according to Schumer and Jeffries",
+        "finding": "disputed"
+      },
+      {
+        "claim": "No further strikes planned, according to officials, though Trump suggested there could be more",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-30T00:41+00:00",
+        "section": "Why it matters",
+        "old": "and said Congress was not properly consulted.",
+        "new": "and said Congress was not properly consulted. Trump told Politico that his government notified Congress just before the attack.",
+        "why": "The story gives the Democrats' complaint but leaves out Trump's public answer.",
+        "sources": [
+          "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": {
+    "title": "US bombs Havana military site and Cuba cuts diplomatic ties",
+    "checked": "2026-12-30T00:41+00:00",
+    "claims": [
+      {
+        "claim": "US bombed a Havana military site on 28 December and Cuba cut diplomatic ties (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "32 bombs used; Cuba reported one person injured and no higher count was found",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump told The Wall Street Journal he was not looking for more strikes, and acknowledged no sign of an imminent Cuban attack",
+        "finding": "supported"
+      },
+      {
+        "claim": "Security Council met on 29 December without action; Guterres said the strikes broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Mike Lee questioned the lack of congressional authorisation",
+        "finding": "supported"
+      },
+      {
+        "claim": "House vote expected on 5 January; Meeks expects a veto",
+        "finding": "supported"
+      },
+      {
+        "claim": "State Department raised its Cuba travel warning, citing unrest",
+        "finding": "supported"
+      },
+      {
+        "claim": "Axios reported in May that Cuba had over 300 drones and discussed targets; the story gives no Cuban answer",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-30T00:41+00:00",
+        "section": "Key facts",
+        "old": "Possible targets: that report said Cuba discussed attacking the US base at Guantanamo Bay and possibly Key West, Florida.",
+        "new": "Possible targets: that report said Cuba discussed attacking the US base at Guantanamo Bay and possibly Key West, Florida.\n\nCuba's answer: in May, it accused the US of building a \"fraudulent case\" for military action.",
+        "why": "The story reports the accusation against Cuba but leaves out Cuba's public answer to it.",
+        "sources": [
+          "https://www.thestar.com.my/news/world/2026/05/18/cuba-warns-us-military-action-would-cause-039bloodbath039-after-drone-report",
+          "https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now": {
+    "title": "US strikes Havana shipyard, citing threat from Cuban drones",
+    "checked": "2026-12-30T00:41+00:00",
+    "claims": [
+      {
+        "claim": "US struck a Havana shipyard on 28 December, citing a Cuban drone threat that Cuba denies",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reported one person injured; no newer or higher count found",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties and halted return flights for migrants",
+        "finding": "supported"
+      },
+      {
+        "claim": "F-35s led by Southern Command struck warehouses; Trump gave the order at Mar-a-Lago with Rubio and Hegseth present",
+        "finding": "supported"
+      },
+      {
+        "claim": "The drone and missile threat justified the strikes",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Argentina and Colombia backed Washington",
+        "finding": "supported"
+      },
+      {
+        "claim": "Britain and France refused to support the strikes; France also said they broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "War powers notice due 30 December and Democrats plan votes to limit further action",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes": {
+    "title": "US strikes hit a military facility in Havana",
+    "checked": "2026-12-30T00:41+00:00",
+    "claims": [
+      {
+        "claim": "US strikes hit a military facility in Havana on 28 December on Trump's orders",
+        "finding": "supported"
+      },
+      {
+        "claim": "One person injured, named as security guard Armando Iznaga Pérez",
+        "finding": "supported"
+      },
+      {
+        "claim": "Four F-35A jets dropped four small bombs",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Cuba broke off relations, ordered US diplomats out and suspended return flights",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres said the attack broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Schumer said the call showed no direct or immediate threat",
+        "finding": "supported"
+      },
+      {
+        "claim": "Two US officials said no more strikes were planned, and experts doubted the drones posed much danger",
+        "finding": "supported"
+      },
+      {
+        "claim": "US raised its Cuba travel warning, citing possible unrest",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-30T00:41+00:00",
+        "section": "Key facts",
+        "old": "Caine said four F-35A fighter jets dropped four small precision bombs.",
+        "new": "Four F-35A fighter jets dropped small precision bombs, 32 in total according to Trump.",
+        "why": "Reports give four as the number of jets, while Trump and CBS News put the number of bombs at 32.",
+        "sources": [
+          "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+          "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+          "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+        ]
+      }
+    ]
+  },
+  "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism": {
+    "title": "US strike on Havana draws growing international criticism",
+    "checked": "2026-12-30T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: the US strike on Havana draws growing international criticism, and the UN chief says it broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "One person was injured and no deaths have been reported",
+        "finding": "supported"
+      },
+      {
+        "claim": "The strike began about 2 a.m. Eastern on 28 December, hit four warehouses, and Trump said 32 bombs were used",
+        "finding": "supported"
+      },
+      {
+        "claim": "The site held or built attack drones that threatened the US",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties, is expelling US diplomats and stopped deportation flights, with no departure date set",
+        "finding": "supported"
+      },
+      {
+        "claim": "China, Russia, France and Britain rejected the US justification at the Security Council",
+        "finding": "supported"
+      },
+      {
+        "claim": "Congress was told about the strike, while Schumer says it was not consulted",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Trump does not expect more bombing for now, but that could change with Cuba's response",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": {
+    "title": "Attacker copied Gemini model code from a Google testing system",
+    "checked": "2026-12-30T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Attacker copied code of Gemini 4 Hydrogen and Carbon from a cloud testing environment on 24 and 25 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alphabet reported it to the SEC under Item 1.05 for material cyber incidents",
+        "finding": "supported"
+      },
+      {
+        "claim": "No sign of tampering, insider involvement or access to customer, user or training data",
+        "finding": "supported"
+      },
+      {
+        "claim": "FBI is looking into the theft, as reported by the Financial Times, and would not confirm or deny it",
+        "finding": "supported"
+      },
+      {
+        "claim": "Shares fell nearly 2% during trading and later recovered part of the loss",
+        "finding": "not found"
+      },
+      {
+        "claim": "Semgrep's Isaac Evans called it the first publicly known code theft from a leading AI company",
+        "finding": "supported"
+      },
+      {
+        "claim": "Google reported a distillation campaign with more than 100,000 prompts in February 2026",
+        "finding": "supported"
+      },
+      {
+        "claim": "US agencies accused six China-based AI companies of large-scale distillation on 8 September",
+        "finding": "disputed"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-30T00:42+00:00",
+        "section": "Background",
+        "old": "They accused six China-based AI companies of distilling US models on a very large scale.",
+        "new": "They accused six China-based AI companies of distilling US models on a very large scale. China's government rejected the accusation as unfounded.",
+        "why": "The story gives the US accusation but leaves out China's public rejection of it.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/9/9/china-slams-us-claims-of-industrial-scale-ai-theft",
+          "https://abcnews.com/Technology/wireStory/china-hits-back-us-claims-malicious-ai-distillation-136296225"
+        ]
+      }
+    ]
+  },
+  "https://wakefield.co/research/glibc-local-privilege-escalation": {
+    "title": "Wakefield reports glibc flaw giving local users root access",
+    "checked": "2026-12-30T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Wakefield reports a glibc flaw that gives local users root access",
+        "finding": "supported"
+      },
+      {
+        "claim": "The fix and advisory date from 8 December; versions 2.2 to 2.44 are affected; Kultekin and Wakefield are credited; the fix is assigned to 2.45",
+        "finding": "supported"
+      },
+      {
+        "claim": "Wakefield reported the flaw on 11 November and got a root shell through su before any password prompt",
+        "finding": "supported"
+      },
+      {
+        "claim": "Red Hat rates the flaw Important, scores it 7.8, says no suitable workaround is available and issued RHSA-2026:110773 for version 8",
+        "finding": "supported"
+      },
+      {
+        "claim": "Fixed package versions for Ubuntu 24.04 and 22.04 and for Debian 13 and 12",
+        "finding": "supported"
+      },
+      {
+        "claim": "An attacker must already be able to run programs locally",
+        "finding": "supported"
+      },
+      {
+        "claim": "No public reports of real attacks as of 9 December",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss": {
+    "title": "US widens Tesla door handle investigation to nearly 3.7 million vehicles",
+    "checked": "2026-12-30T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: NHTSA widened its probe to about 3.7 million vehicles, and no recall has been ordered",
+        "finding": "supported"
+      },
+      {
+        "claim": "34 complaints, 29 alleging entrapment, one injury, and no crashes, fires or deaths",
+        "finding": "supported"
+      },
+      {
+        "claim": "Tesla information points to more incidents, and Tesla asked for its complaints to be kept confidential",
+        "finding": "supported"
+      },
+      {
+        "claim": "China recall of about 2.98 million vehicles, announced in August 2026, fixed with labels and a software update",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bloomberg found at least 15 deaths in about a dozen crashes with fires where doors could not be opened",
+        "finding": "supported"
+      },
+      {
+        "claim": "September 2025 inquiry covered about 174,000 Model Y cars, with nine reports and four broken windows",
+        "finding": "supported"
+      },
+      {
+        "claim": "In July 2026, NHTSA rejected the Model 3 petition and agreed to start work on door safety rules",
+        "finding": "supported"
+      },
+      {
+        "claim": "China's new handle rules start on 1 January 2027, and approved models have until 1 January 2029",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
+    "title": "PlayStation privacy policy now allows AI training on personal data",
+    "checked": "2026-12-30T00:42+00:00",
+    "claims": [
+      {
+        "claim": "Headline: PlayStation privacy policy now allows AI training on personal data",
+        "finding": "supported"
+      },
+      {
+        "claim": "Policy (Version 10) in force since 29 September; emails sent in late December, saying no action was needed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Reporters found no clear AI training opt-out; settings cover ads and some marketing",
+        "finding": "supported"
+      },
+      {
+        "claim": "Regional rights to limit or object exist, but it is not clear they cover AI training",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sony has not confirmed that training has begun or explained the late emails",
+        "finding": "supported"
+      },
+      {
+        "claim": "Personal information is broadly defined and may include voice or text messages, with no proof Sony has used them for AI",
+        "finding": "supported"
+      },
+      {
+        "claim": "Sony agreed to buy Cinemersive Labs in April 2026",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  }
+}
