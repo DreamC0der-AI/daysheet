@@ -1,0 +1,303 @@
+{
+  "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss": {
+    "title": "US bombs Havana military site, citing a Cuban weapons threat",
+    "checked": "2026-12-31T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: US bombed a Havana military site, citing a Cuban weapons threat",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump says US jets dropped 32 bombs",
+        "finding": "supported"
+      },
+      {
+        "claim": "The strike took place on 28 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba denies developing the weapons",
+        "finding": "supported"
+      },
+      {
+        "claim": "UN chief says the strikes broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Before the attack, Trump repeatedly suggested military action against Cuba's government",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss": {
+    "title": "Cuba's leaders vow no surrender after US strikes on Havana",
+    "checked": "2026-12-31T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Cuba's leaders vow no surrender after US strikes on Havana",
+        "finding": "supported"
+      },
+      {
+        "claim": "Strikes on 28 December; at least one person injured, according to Cuba",
+        "finding": "supported"
+      },
+      {
+        "claim": "US justification: Cuba's drones and missiles were a threat",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Trump reports talks through Rubio; Cuba denies any current negotiation",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties with the United States",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres said the strikes broke international law",
+        "finding": "supported"
+      },
+      {
+        "claim": "Rubio spoke with Raúl Castro's grandson on 28 December, per The New York Times",
+        "finding": "supported"
+      },
+      {
+        "claim": "House vote on 5 January, expected veto, and Coons seeking Rubio's testimony on 27 January",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-31T00:40+00:00",
+        "section": "What happened",
+        "old": "His government cut diplomatic ties with the United States.",
+        "new": "His government cut diplomatic ties with the United States. ABC News, citing unnamed sources, reported that US officials told congressional leaders Cuba was not planning an imminent attack. Trump gave no evidence of one, but said there was a strong indication something would have happened \"at some point\".",
+        "why": "The story gives the US threat claim but leaves out the report that officials saw no imminent attack, which matters for judging the reason for the strikes.",
+        "sources": [
+          "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban?id=139205514&entryId=139225110",
+          "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+        ]
+      }
+    ]
+  },
+  "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting": {
+    "title": "US lawmakers question whether Cuba posed an immediate threat",
+    "checked": "2026-12-31T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: US lawmakers question whether Cuba posed an immediate threat",
+        "finding": "supported"
+      },
+      {
+        "claim": "The March US intelligence threat assessment did not mention Cuban drones",
+        "finding": "supported"
+      },
+      {
+        "claim": "Top intelligence committee Democrats saw nothing suggesting an imminent threat",
+        "finding": "supported"
+      },
+      {
+        "claim": "CNN: a CIA assessment found Cuba's home-built drones could not reach the continental US",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump learned of the drones two months ago; the programme is over a decade old",
+        "finding": "supported"
+      },
+      {
+        "claim": "F-35 jets struck a Havana naval shipyard",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba has reported at least one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "White House released four photos and no count of drones or missiles",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss": {
+    "title": "Russia and Ukraine begin second 48-hour holiday ceasefire",
+    "checked": "2026-12-31T00:40+00:00",
+    "claims": [
+      {
+        "claim": "A second 48-hour holiday ceasefire began late on 30 December (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Each side freed 350 prisoners on 30 December, with more due on 31 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Russia's overnight attack used 15 ballistic missiles, 40 cruise missiles and 350 drones, and over 420,000 families lost power",
+        "finding": "supported"
+      },
+      {
+        "claim": "At least eight civilians were killed in Ukraine",
+        "finding": "supported"
+      },
+      {
+        "claim": "Lgov strike: governor reported 18 dead and 40 injured, and Ukraine had not commented",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump's prisoner figures do not match the 350 per side reported on Wednesday",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Ushakov said the call lasted 40 minutes, was the eighth of 2026, and pointed to January talks in Abu Dhabi",
+        "finding": "supported"
+      },
+      {
+        "claim": "A November agreement provided for 1,702 people to return to each side",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-31T00:40+00:00",
+        "section": "What happened",
+        "old": "Those figures do not match the 350 per side that Russia and Ukraine reported on Wednesday.",
+        "new": "The 350 per side that Russia and Ukraine reported on Wednesday was only the first stage of a two-day swap. Another 350 each were expected on Thursday.",
+        "why": "Trump's 702 refers to a further exchange spread over two days, so comparing it with Wednesday's 350 alone misleads.",
+        "sources": [
+          "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+          "https://pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+          "https://www.kyivpost.com/post/94256"
+        ]
+      }
+    ]
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss": {
+    "title": "Iran's navy reports sixth tanker fire in Strait of Hormuz",
+    "checked": "2026-12-31T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Iran's navy reports a sixth tanker fire in the Strait of Hormuz within 24 hours, blaming mines (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The navy said five tankers had caught fire from Tuesday night into Wednesday",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Revolutionary Guards said two tankers exploded and burned on unapproved routes",
+        "finding": "supported"
+      },
+      {
+        "claim": "The US rejects Iran's mine claims, including Bessent's 'lying' remark and CENTCOM's statement that the main routes are clear",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump met advisers on 30 December about new strikes, with no decision reported, and a decision expected after the New Year",
+        "finding": "supported"
+      },
+      {
+        "claim": "Brent was about $89.92 a barrel on 29 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "UKMTO reported two ships struck near Oman on 28 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "CENTCOM destroyed an Iranian unmanned boat on 28 December suspected of trying to lay mines",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
+    "title": "Google says hacker stole code from two Gemini AI models",
+    "checked": "2026-12-31T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Google says a hacker stole code from two Gemini AI models (Gemini 4 Hydrogen and Carbon)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Code was copied on 24 and 25 December from a standalone cloud testing environment using an employee-linked credential; no sign customer data was accessed",
+        "finding": "supported"
+      },
+      {
+        "claim": "Google has not said whether model weights were taken",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alphabet reported the theft to US regulators as a material cyber incident",
+        "finding": "supported"
+      },
+      {
+        "claim": "The FBI is looking into the theft, per the Financial Times; the FBI neither confirms nor denies an investigation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cynthia Kaiser's view that China or Russia are the most likely recipients, given as her own judgement",
+        "finding": "supported"
+      },
+      {
+        "claim": "Carbon can direct Hydrogen-based agents to carry out software work",
+        "finding": "supported"
+      },
+      {
+        "claim": "Linwei Ding was convicted of stealing Google trade secrets and sentenced in September 2026 to just under a year",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss": {
+    "title": "Snapchat owner agrees to pay up to $500m over teen safety",
+    "checked": "2026-12-31T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Snap agreed to pay up to $500m to settle states' teen safety claims; courts must approve; no wrongdoing admitted",
+        "finding": "supported"
+      },
+      {
+        "claim": "About $350m is due from current participants over eight years; some attorneys general say $337m",
+        "finding": "supported"
+      },
+      {
+        "claim": "Signed 29 December with 38 attorneys general and the District of Columbia (other counts differ slightly between releases)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Default limit of 90 minutes on feeds, falling to one hour if other platforms agree; night block from midnight to 6am",
+        "finding": "supported"
+      },
+      {
+        "claim": "Louisiana rejected the offer and continues its own lawsuit",
+        "finding": "supported"
+      },
+      {
+        "claim": "California's $49m share comes from Snap's filing",
+        "finding": "not found"
+      },
+      {
+        "claim": "Bergman called the deal a \"travesty\"",
+        "finding": "supported"
+      },
+      {
+        "claim": "Snap's 2026 settlements and Meta's conditional $5.3bn",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2026-12-31T00:41+00:00",
+        "section": "Key facts",
+        "old": "California's share of the money is $49 million, according to Snap's filing.",
+        "new": "California's share of the money is $49 million, according to its attorney general.",
+        "why": "The $49 million figure comes from the California Attorney General's announcement, and no report found it in Snap's filing.",
+        "sources": [
+          "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+        ]
+      }
+    ]
+  }
+}
