@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" style="--day:var(--fri);--prev:var(--thu);--next:var(--sat);--next2:var(--sun);--next3:var(--mon)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Researcher says Claude Desktop sent private chat titles to Sift | Daysheet</title>
+<meta name="description" content="Researcher David Bellamy reported by 31 December that Anthropic’s Claude Desktop app for Mac sent private chat titles, some about health, to fraud-detection firm Sift. He found hundreds of requests…">
+<meta property="og:title" content="Researcher says Claude Desktop sent private chat titles to Sift">
+<meta property="og:description" content="Researcher David Bellamy reported by 31 December that Anthropic’s Claude Desktop app for Mac sent private chat titles, some about health, to fraud-detection firm Sift. He found hundreds of requests…">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../editions/index.html">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>Tech</b> <time datetime="2027-01-01">Friday, 1 January 2027</time></p>
+          <h1>Researcher says Claude Desktop sent private chat titles to Sift</h1>
+<p>Researcher David Bellamy reported by 31 December that Anthropic’s Claude Desktop app for Mac sent private chat titles, some about health, to fraud-detection firm Sift. He found hundreds of requests to Sift. This is not independently confirmed.</p>
+        </div>
+
+        <p class="date" aria-hidden="true"><b>1</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+<div class="told"><section><h2>What happened</h2><p>Bellamy examined cache files, which are temporary copies that an app saves on a computer. He says Claude Desktop had been quietly sending information to Sift in the background. Besides titles of private chats, this included account identifiers and details about the device.</p><p>The one public request showing a chat title dates from 11 September. It contains a health-related title, an account ID and device information, but no message text.</p><p>The traffic went through a web address ending in anthropic.com that led to Sift’s systems. This method, called CNAME cloaking, can make an outside company’s service look like part of the main website.</p><p>Other checks give a mixed picture. Tom’s Hardware reported that title sharing had stopped by December at the latest. Sulat, a tech news site, tested Sift’s script and reported that it still included the title of the open page. A separate audit published on GitHub found no identifiable private chat titles or message text in 24 recovered Sift requests.</p><p>Developers have also found Sift built into the Windows version of Claude Desktop. This alone does not show that the Windows app sent chat titles. Tom’s Hardware also reported that business customers were not excluded from the tracking.</p><p>Anthropic’s public list of outside data processors names Sift, based in the United States, for detecting fraud and abuse. However, neither that list nor the company’s privacy policy says chat titles are sent, according to Trending Topics, a tech news site. Reports published by 31 December said neither Anthropic nor Sift had publicly responded to the findings.</p></section></div>
+<div class="card"><section><h2>Key facts</h2><ul class="facts"><li>Bellamy published two unedited cache files on the code-sharing site GitHub.</li><li>The web address involved was s-cdn.anthropic.com.</li><li>Bellamy says the requests carried about 75 details about hardware and web browser.</li><li>Sift, the company receiving the data, was formerly known as Sift Science.</li></ul></section><section><h2>Why it matters</h2><p>A chat title can reveal what a person asked about, including health matters, even without the messages. When it travels with an account ID, it can be linked to a particular user.</p><p>The findings come as Anthropic, which presents itself as focused on AI safety, already faces privacy criticism. CNBC reported that an earlier dispute in December was testing that reputation. The Sift evidence does not show that full conversations were sent or that data was sold, and no court or regulator has ruled it unlawful.</p></section><section><h2>Still unclear</h2><p>It is not known how many users were affected or how many requests contained chat titles. Outside parties have not authenticated the published evidence. Reports disagree on whether titles are still being sent. How Sift stored or used them is also unknown.</p></section></div>
+<div class="after"><section><h2>Background</h2><p>The Sift claim is separate from another recent dispute. From 15 to 27 December, Anthropic ran a hidden fraud-prevention test, known as Umber Finch, that collected device data through Claude Desktop. The company says it reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app, and did not read chats or documents.</p><p>After criticism, Anthropic ended the test, removed the code and said it was deleting the data unless required to keep it. Addy Osmani, an engineer at the company, admitted that the code had gone further than necessary.</p><p>On 30 December, two subscribers filed a proposed class action, a lawsuit on behalf of a larger group, over Umber Finch in a federal court in California. No court has ruled on it.</p></section></div>
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. An automatic fact-check looked for denials and conflicting reports on 1 January. AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+<li><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">github.com</a><span>The report this story started from</span></li>
+<li><a href="https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy">thenextweb.com</a><span>Claude’s Mac app sent chat titles to an outside firm, researcher says</span></li>
+<li><a href="https://www.implicator.ai/claude-chat-titles-sift-fraud-firm/">implicator.ai</a><span>Claude Sent Private Chat Titles to Fraud Firm Sift</span></li>
+<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">tomshardware.com</a><span>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers</span></li>
+<li><a href="https://news.sulat.com/2026/12/31/claude-chat-titles-sift/">news.sulat.com</a><span>Claude sent a private chat title to Sift, a fraud detection firm - Sulat AI &amp; Tech News</span></li>
+<li><a href="https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md">github.com</a><span>markjacksonfishing/blog/claude-sift-mac-audit.md at main · markjacksonfishing/markjacksonfishing · GitHub</span></li>
+<li><a href="https://www.trendingtopics.eu/claude-app-chat-titles-sift/">trendingtopics.eu</a><span>Claude App Said to Have Sent Private Chat Titles to an Outside Company</span></li>
+<li><a href="https://www.anthropic.com/subprocessors">anthropic.com</a><span>Subprocessor List</span></li>
+<li><a href="https://www.arageek.com/en/researcher-says-claude-desktop-sent-private-chat-titles-to-fraud-tracker-sift-science">arageek.com</a><span>Claude Desktop Reportedly Sent Private Chat Titles to Fraud Tracker Sift - Arageek</span></li>
+<li><a href="https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html">cnbc.com</a><span>Claude Desktop privacy backlash tests Anthropic’s safety pitch</span></li>
+<li><a href="https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html">cnbc.com</a><span>Anthropic ends Claude data collection test from desktops after privacy backlash</span></li>
+<li><a href="https://tech.yahoo.com/ai/claude/articles/claude-users-sue-anthropic-over-173223000.html">tech.yahoo.com</a><span>Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+<a href="woolworths-says-cyber-attacks-cost-it-a-1bn-in-sales.html"><span>Previous story</span> <b>Woolworths says cyber-attacks cost it A$1bn in sales</b></a>
+<a href="spacexsi-announces-grok-5-ai-model.html"><span>Next story</span> <b>SpaceXSI announces Grok 5 AI model</b></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; 2027 Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>

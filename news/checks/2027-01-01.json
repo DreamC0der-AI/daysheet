@@ -1,0 +1,500 @@
+{
+  "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes": {
+    "title": "US intelligence has not reached Trump's conclusion on Cuban missiles",
+    "checked": "2027-01-01T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: US intelligence has not reached Trump's conclusion on Cuban missiles (three unnamed Reuters sources)",
+        "finding": "supported"
+      },
+      {
+        "claim": "CIA spokesperson did not directly address a missile programme; CNN reported Cuban drones could not reach the US mainland",
+        "finding": "supported"
+      },
+      {
+        "claim": "Israel briefed Trump that Iran had supplied drones to Cuba",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Cuba's government reported one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres and UN human rights experts judged the strikes illegal",
+        "finding": "supported"
+      },
+      {
+        "claim": "Democratic senators asked for intelligence and answers by 4 January",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba broke off relations, suspended deportation flights and is due to set a departure deadline",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "What happened",
+        "old": "but had not confirmed that any drones arrived.",
+        "new": "but had not confirmed that any drones arrived. Iran has denied sending drones. The office of Benjamin Netanyahu, Israel's prime minister in 2025, said he never spoke to Trump about any threat from Cuba and knew of none.",
+        "why": "The story leaves out public denials from Iran and from Netanyahu's office about the drone claim and the Israeli briefing.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+          "https://www.timesofisrael.com/netanyahu-denies-knowing-about-any-cuban-threat-to-the-us-or-briefing-trump-on-issue/",
+          "https://www.israelnationalnews.com/news/440157"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change": {
+    "title": "Cuba cuts diplomatic ties with US after military strikes",
+    "checked": "2027-01-01T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Cuba cut diplomatic ties with the US on 28 December, after the strikes (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump said 32 bombs were used, and Cuba reported one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Guterres said the strikes broke international law, Britain did not support them and the Security Council took no action",
+        "finding": "supported"
+      },
+      {
+        "claim": "Waltz said Cuba hosts Chinese and Russian military and intelligence sites",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Putin spoke with Díaz-Canel and Trump and passed on Cuba's position on avoiding escalation",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba had set no deadline for US diplomats to leave, according to the State Department on 29 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "CNN reported a CIA finding that Cuban-built drones cannot reach mainland America",
+        "finding": "supported"
+      },
+      {
+        "claim": "The new Congress meets on 3 January and Democrats plan a war powers vote soon afterwards",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "What happened",
+        "old": "He also said Cuba hosts Chinese and Russian military and intelligence sites.",
+        "new": "He also said Cuba hosts Chinese and Russian military and intelligence sites. China's UN envoy, Fu Cong, called the claim about Chinese intelligence use of Cuba \"utterly groundless\".",
+        "why": "China answered this accusation at the same meeting, and the story leaves out its denial.",
+        "sources": [
+          "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+          "https://en.apa.az/asia/china-rejects-us-claims-of-using-cuba-for-intelligence-purposes-545286",
+          "https://tass.com/world/2243093"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana": {
+    "title": "Cuba places anti-aircraft guns in Havana and calls for US dialogue",
+    "checked": "2027-01-01T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: anti-aircraft guns placed in Havana and Cuba calls for US dialogue",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reported one person injured and some damage",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba denies negotiations while Trump reports daily talks",
+        "finding": "disputed"
+      },
+      {
+        "claim": "No further strikes planned for this operation",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Rubio has agreed to answer questions about the strikes in January",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Caine: bad weather and advance warning to Cuba limited casualties and damage",
+        "finding": "supported"
+      },
+      {
+        "claim": "US intelligence does not support the claim of Cuban weapons able to reach the US",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "Key facts",
+        "old": "Two US officials told reporters that no further strikes were planned for this limited operation.",
+        "new": "Two US officials said no further strikes were planned for this limited operation, but Trump called it only \"Phase 1\".",
+        "why": "The president publicly signalled that more action could follow, which the officials' line alone leaves out.",
+        "sources": [
+          "https://www.kpbs.org/news/international/2026/12/28/trump-says-were-not-finished-after-u-s-strikes-cuba",
+          "https://gulfnews.com/world/americas/trump-says-us-action-against-cuba-is-not-over-warns-of-further-steps-1.500798780"
+        ]
+      },
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "What happened",
+        "old": "Cuba has denied holding negotiations.",
+        "new": "Cuba has denied holding negotiations, though its deputy foreign minister said on 30 December that the two sides have been communicating.",
+        "why": "Cuba denies negotiations but has acknowledged contact.",
+        "sources": [
+          "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
+          "https://english.news.cn/northamerica/20261231/05ab56d738c84495808b19549deb4e1f/c.html"
+        ]
+      },
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "What comes next",
+        "old": "Rubio has agreed to answer questions about the strikes in January.",
+        "new": "Senator Chris Coons says Rubio has informally agreed to testify about the strikes, and has asked him to appear on 27 January. Rubio has not publicly confirmed that date.",
+        "why": "The agreement is Coons's account, and the State Department has only said Rubio expects to testify at an appropriate time.",
+        "sources": [
+          "https://www.thedailybeast.com/marco-rubio-slapped-with-demand-to-testify-as-trump-cuba-mess-spirals",
+          "https://econotimes.com/Coons-Says-Rubio-Agreed-to-Senate-Testimony-After-Cuba-Strike-1790283",
+          "https://www.ibtimes.co.uk/chris-coons-marco-rubio-testimony-trump-cuba-strikes-1841481"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home": {
+    "title": "Trump formally notifies Congress of Cuba strikes as protesters object",
+    "checked": "2027-01-01T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Trump formally notified Congress by letter to Grassley, dated 29 December, calling the strikes limited and planned (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba rejects the justification and reports one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Díaz-Canel says civilian assembly plants were damaged",
+        "finding": "supported"
+      },
+      {
+        "claim": "At the Security Council, Guterres said the strikes broke international law, Russia, China and France criticised them, and no action was taken",
+        "finding": "supported"
+      },
+      {
+        "claim": "Schumer said neither he nor Congress was consulted (the White House says Congress was notified just before the attack)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Fitzpatrick said the war powers law was broken",
+        "finding": "supported"
+      },
+      {
+        "claim": "Democrats plan a House war powers vote on 5 January, and a veto is expected",
+        "finding": "supported"
+      },
+      {
+        "claim": "Rouzer backed the strikes, citing a direct threat from Cuba's weapons",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": {
+    "title": "Trump raises US tariffs on Canadian cars to 35%",
+    "checked": "2027-01-01T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline and summary: Trump ordered the tariff on Canadian passenger cars raised from 25% to 35% on 31 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "The new rate starts within one week of a Federal Register notice that has no announced date",
+        "finding": "supported"
+      },
+      {
+        "claim": "Carney called the move unjustified, a breach of the trade agreement and based on wrong facts",
+        "finding": "supported"
+      },
+      {
+        "claim": "Car industry jobs: 125,000 in Canada, 1 million in the US, 800,000 in Mexico",
+        "finding": "supported"
+      },
+      {
+        "claim": "Doug Ford called for a matching 35% tariff and warned of higher costs and risks to US jobs",
+        "finding": "supported"
+      },
+      {
+        "claim": "The rate is below the 50% Trump threatened in August for 1 January",
+        "finding": "supported"
+      },
+      {
+        "claim": "Carney reported detailed talks but no deal on 17 December",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:40+00:00",
+        "section": "Background",
+        "old": "On 17 December, Carney reported detailed talks but no deal.",
+        "new": "On 16 December, Carney reported detailed talks but no deal.",
+        "why": "Carney spoke on Wednesday 16 December in Canada; some outlets abroad dated their reports 17 December because of time zones.",
+        "sources": [
+          "https://kfgo.com/2026/12/16/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days/",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/17/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days"
+        ]
+      }
+    ]
+  },
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
+    "title": "OpenAI releases claimed Riemann proof, weeks after Anthropic researcher's claim",
+    "checked": "2027-01-01T00:42+00:00",
+    "claims": [
+      {
+        "claim": "OpenAI's AI agents reportedly solved the Riemann hypothesis (headline)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "OpenAI released a 145-page claimed proof on 12 December, one of 12 manuscripts",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alpöge announced a Claude-assisted proof on 20 November, and Lean and Mathlib groups certified it the next day",
+        "finding": "supported"
+      },
+      {
+        "claim": "OpenAI's computer proof passed Sutherland's checks",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alpöge has accused OpenAI of plagiarism",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alpöge faces a boycott letter with 547 signatures (his answer is missing)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Clay called the AI-assisted result a moment of enormous historic significance (said of Alpöge's proof)",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:42+00:00",
+        "section": "Headline",
+        "old": "OpenAI's AI agents reportedly solve the Riemann hypothesis",
+        "new": "OpenAI releases claimed Riemann proof, weeks after Anthropic researcher's claim",
+        "why": "OpenAI's paper is not peer reviewed, and Alpöge announced his Riemann proof first.",
+        "sources": [
+          "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+        ]
+      },
+      {
+        "at": "2027-01-01T00:42+00:00",
+        "section": "What happened",
+        "old": "It criticises his huge, hard-to-read code and says earlier researchers were not properly credited.",
+        "new": "It criticises his huge, hard-to-read code and says earlier researchers were not properly credited. On 18 December, Alpöge apologised on X and called releasing the hard-to-read files a mistake.",
+        "why": "The story reports the accusations but leaves out Alpöge's public answer.",
+        "sources": [
+          "https://www.hurriyetdailynews.com/turkish-mathematician-faces-boycott-call-over-ai-proofs-230774"
+        ]
+      },
+      {
+        "at": "2027-01-01T00:42+00:00",
+        "section": "Why it matters",
+        "old": "The Clay institute has called the AI-assisted result",
+        "new": "The Clay institute has called Alpöge's AI-assisted result",
+        "why": "Clay's remark was about Alpöge's proof, but readers could think it meant OpenAI's.",
+        "sources": [
+          "https://spectrum.ieee.org/riemann-ai-proof",
+          "https://officechai.com/ai/levent-alpoges-proof-of-riemann-hypothesis-is-a-moment-of-enormous-historic-significance-monitoring-it-closely-milennium-prizes-clay-mathematical-institute/"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss": {
+    "title": "Woolworths says cyber-attacks cost it A$1bn in sales",
+    "checked": "2027-01-01T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Woolworths reports A$1bn in losses",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "About A$1bn in lost sales from 8 to 30 December, split across Australian food, Big W and New Zealand",
+        "finding": "supported"
+      },
+      {
+        "claim": "Online shopping expected back by the end of January (no country given)",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Customer database of about 14 million records accessed; no payment or bank details or passwords",
+        "finding": "supported"
+      },
+      {
+        "claim": "Court order bars access to the stolen data",
+        "finding": "supported"
+      },
+      {
+        "claim": "Shares down more than 10% in December and up about 29% over 2026, as reported on 31 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Coles lifted its profit outlook after winning extra shoppers",
+        "finding": "supported"
+      },
+      {
+        "claim": "No ransom demand received; policy is not to pay",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-01T00:41+00:00",
+        "section": "Headline",
+        "old": "Woolworths reports A$1bn in losses after cyber-attack",
+        "new": "Woolworths says cyber-attacks cost it A$1bn in sales",
+        "why": "The A$1 billion is lost sales, not a financial loss, and the company has not yet given the effect on earnings.",
+        "sources": [
+          "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+          "https://www.rnz.co.nz/news/business/3389508/woolworths-reveals-financial-toll-of-pre-christmas-cyberhack"
+        ]
+      },
+      {
+        "at": "2027-01-01T00:41+00:00",
+        "section": "Summary",
+        "old": "It expects online shopping back by the end of January.",
+        "new": "It expects Australian online shopping back by the end of January.",
+        "why": "The end-of-January target does not cover New Zealand, where the restart date is still being confirmed.",
+        "sources": [
+          "https://www.1news.co.nz/2026/12/31/woolworths-cyber-attack-90m-lost-in-nz-sales-no-date-for-online-return/",
+          "https://www.rnz.co.nz/news/business/3389508/woolworths-reveals-financial-toll-of-pre-christmas-cyberhack"
+        ]
+      }
+    ]
+  },
+  "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+    "title": "Researcher says Claude Desktop sent private chat titles to Sift",
+    "checked": "2027-01-01T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Bellamy says Claude Desktop sent private chat titles to Sift",
+        "finding": "supported"
+      },
+      {
+        "claim": "Bellamy found hundreds of requests to Sift, and one published request from 11 September shows a health-related title, account ID and device details",
+        "finding": "supported"
+      },
+      {
+        "claim": "Neither Anthropic nor Sift had publicly responded to the Sift findings",
+        "finding": "supported"
+      },
+      {
+        "claim": "Whether chat titles are still being sent",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Separate GitHub audit found no identifiable private chat titles or message text in 24 recovered Sift requests",
+        "finding": "supported"
+      },
+      {
+        "claim": "Anthropic lists Sift as a subprocessor for fraud and abuse detection",
+        "finding": "supported"
+      },
+      {
+        "claim": "Umber Finch ran 15 to 27 December on fewer than 10% of accounts; Anthropic ended it and said it did not read chats",
+        "finding": "supported"
+      },
+      {
+        "claim": "Two subscribers filed a proposed class action over Umber Finch on 30 December in a California federal court",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://spacexsi.com/news/grok-5": {
+    "title": "SpaceXSI announces Grok 5 AI model",
+    "checked": "2027-01-01T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: SpaceXSI announced Grok 5, released as a beta on 31 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Artificial Analysis scores: Grok 5 at 60, Grok 4.7 at 34, Claude Opus 5.6 at 65, Fable 5.2 at 62, GPT-6.3 Astra at 61",
+        "finding": "supported"
+      },
+      {
+        "claim": "Company-reported results: TeslaBench 85.3% against 82.7%, HLE-Diamond 60.2% against 75.9%, and top engineering results not independently verified",
+        "finding": "supported"
+      },
+      {
+        "claim": "Developer price of $2 and $6 per million tokens, with a 50% beta discount",
+        "finding": "supported"
+      },
+      {
+        "claim": "Access for Ultra subscribers at $200 a month, with others able to apply",
+        "finding": "supported"
+      },
+      {
+        "claim": "1.8 trillion parameters, 100 trillion training tokens, looped transformer design and new C++ software",
+        "finding": "supported"
+      },
+      {
+        "claim": "OpenAI's chief scientist said looping in Astra was limited so the reasoning stayed readable",
+        "finding": "supported"
+      },
+      {
+        "claim": "January 2026 deepfake scrutiny, temporary blocks, official investigations and xAI's image restrictions",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+    "title": "Codex app sent local code to OpenAI despite analytics being off",
+    "checked": "2027-01-01T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: the Codex app sent local code to OpenAI even with analytics off",
+        "finding": "supported"
+      },
+      {
+        "claim": "OpenAI's Sottiaux said on 31 December that a fault released in June caused the uploads, which skipped the analytics opt-out checks",
+        "finding": "supported"
+      },
+      {
+        "claim": "OpenAI says it disabled the feature, discards incoming reports, did not use the data and enforced training opt-outs",
+        "finding": "supported"
+      },
+      {
+        "claim": "Uploads could include new files not added to Git and text shaped like passwords or keys",
+        "finding": "supported"
+      },
+      {
+        "claim": "Mooth's details: app version, up to 1 MiB per turn, affected plans, and no uploads from the command-line version or with an API key",
+        "finding": "not found"
+      },
+      {
+        "claim": "Accounts differ on whether code already received has been or will be deleted",
+        "finding": "disputed"
+      },
+      {
+        "claim": "OpenAI promised an audit and a public list of the analytics Codex collects",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  }
+}

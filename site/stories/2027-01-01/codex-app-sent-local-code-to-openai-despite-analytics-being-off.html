@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" style="--day:var(--fri);--prev:var(--thu);--next:var(--sat);--next2:var(--sun);--next3:var(--mon)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex app sent local code to OpenAI despite analytics being off | Daysheet</title>
+<meta name="description" content="OpenAI said on 31 December that a bug in its Codex desktop app had sent users’ local code changes to company servers since June, even with analytics switched off. It says the data went unused.">
+<meta property="og:title" content="Codex app sent local code to OpenAI despite analytics being off">
+<meta property="og:description" content="OpenAI said on 31 December that a bug in its Codex desktop app had sent users’ local code changes to company servers since June, even with analytics switched off. It says the data went unused.">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="binding">
+  <div class="wrap">
+    <a class="wordmark" href="../../index.html">Daysheet</a>
+    <nav aria-label="Site">
+      <a href="../../index.html#brief">Today</a>
+      <a href="../../editions/index.html">Past editions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="sheet">
+      <div class="wrap story-head">
+        <div class="headline">
+          <p class="dateline"><b>Tech</b> <time datetime="2027-01-01">Friday, 1 January 2027</time></p>
+          <h1>Codex app sent local code to OpenAI despite analytics being off</h1>
+<p>OpenAI said on 31 December that a bug in its Codex desktop app had sent users’ local code changes to company servers since June, even with analytics switched off. It says the data went unused.</p>
+        </div>
+
+        <p class="date" aria-hidden="true"><b>1</b></p>
+      </div>
+    </header>
+
+    <div class="wrap story-body">
+<div class="told"><section><h2>What happened</h2><p>Thibault Sottiaux, who works on Codex at OpenAI, set out the company’s account on X on 31 December. A version of the app released in June contained a fault. After Codex finished a turn, or one round of work, the app could send recent code changes to OpenAI.</p><p>These changes are known as Git diffs. Git is a tool that records how code changes over time, and a diff shows what was added or removed.</p><p>Sottiaux said the part of the app handling diffs worked separately from its other analytics systems. As a result, it missed the checks that should have respected a user’s choice to switch analytics off.</p><p>OpenAI says it has disabled the feature and changed its servers so that these reports are now thrown away. The company says the uploaded data was not used. It also says users who had refused AI training were not trained on, because its servers enforce that choice.</p><p>Outside testing had already described the problem. The security firm Mooth examined the ChatGPT desktop app, which includes Codex, on a Mac. It reported that uploads happened with both analytics and model training switched off. Each turn could send up to 1 MiB, roughly one million characters of plain text.</p><p>Users also filed reports on GitHub, a website where software is developed and problems are logged. One said the uploads included text shaped like passwords or access keys. Mooth said new files never added to Git could be sent too, unless Git had been told to ignore them.</p><p>Sottiaux promised an audit of how data is collected. He also said OpenAI would publish a list of the analytics Codex is meant to collect when the setting is on.</p></section></div>
+<div class="card"><section><h2>Key facts</h2><ul class="facts"><li>Mooth tested app version 26.1218.102019 on a Mac with an Apple chip.</li><li>Mooth listed Free, Plus and Pro accounts as affected, plus some Team accounts.</li><li>Team and Enterprise accounts set to &quot;zero data retention&quot;, meaning OpenAI does not store their data, were reportedly unaffected.</li><li>Mooth said the separate command-line version of Codex, typed into a terminal, did not make these uploads.</li><li>Mooth also found no such uploads when the desktop app used an API key, a developer’s access code.</li></ul></section><section><h2>Why it matters</h2><p>Developers who switched analytics off could still have had unfinished or private code leave their computers. Mooth’s findings suggest this could include work not yet saved into the project’s Git history. Anyone whose changes contained passwords or keys may have sent those as well.</p><p>OpenAI’s assurance that the data went unused is the company’s own statement. The outside tests showed what left users’ computers, but could not show what happened to it on OpenAI’s servers.</p></section><section><h2>What comes next</h2><p>OpenAI has promised an audit of its data collection and a public list of the analytics Codex is meant to gather.</p></section><section><h2>Still unclear</h2><p>OpenAI has not been reported to say how many users were affected. Accounts differ on whether code already received has been or will be deleted. No date has been reported for the audit or the list.</p></section></div>
+<div class="after"><section><h2>Background</h2><p>Codex is OpenAI’s AI agent for writing code: a program that can carry out programming tasks for a user. The faulty release dates to June 2026.</p><p>Analytics and training are separate choices. Analytics means information about how an app is used. Training means using people’s content to improve AI models.</p><p>OpenAI’s help pages say people with personal accounts can refuse training by turning off &quot;Improve the model for everyone&quot; in ChatGPT’s data controls. Codex also has a separate setting for training on full environments, meaning the wider workspace used for a task. By default, OpenAI says, it does not train on data from business, enterprise or education customers, or from its API, the connection developers use to build its models into their software.</p></section></div>
+      <section class="reports" aria-labelledby="reports">
+        <h2 id="reports">Sources</h2>
+        <p>This page was written with Claude, an AI made by Anthropic, using the reports below. An automatic fact-check looked for denials and conflicting reports on 1 January. AI can get things wrong, so check the original before you rely on a detail.</p>
+        <ul>
+<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">mooth.ai</a><span>The report this story started from</span></li>
+<li><a href="https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/">cryptoslate.com</a><span>OpenAI’s Codex sent private code changes to its servers despite users disabling analytics</span></li>
+<li><a href="https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/">mlq.ai</a><span>OpenAI confirms June bug caused Codex app to upload local code changes, disables feature</span></li>
+<li><a href="https://github.com/openai/codex/issues/71902">github.com</a><span>Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex · GitHub</span></li>
+<li><a href="https://github.com/openai/codex/issues/71941">github.com</a><span>ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled · Issue #71941 · openai/codex</span></li>
+<li><a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-perfor">help.openai.com</a><span>5722486 how your data is used to improve model perfor</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <nav class="turn" aria-label="More stories">
+    <div class="wrap">
+<a href="spacexsi-announces-grok-5-ai-model.html"><span>Previous story</span> <b>SpaceXSI announces Grok 5 AI model</b></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="binding">
+  <div class="wrap">
+    <p class="wordmark">Daysheet</p>
+    <p>&copy; 2027 Daysheet</p>
+  </div>
+</footer>
+</body>
+</html>
