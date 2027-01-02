@@ -1,0 +1,473 @@
+{
+  "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss": {
+    "title": "US and Israel resume strikes on Iran, which fires missiles back",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "US and Israel resumed major strikes on Iran and Iran fired missiles back (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "About 30 missiles fired at Israel, per Israeli military assessments",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump cited nuclear aims, Hormuz closure, assassination plots and a fentanyl plan, giving no public evidence for the fentanyl claim",
+        "finding": "supported"
+      },
+      {
+        "claim": "Iran is accused of plotting to kill senior US officials",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Axios reported that Israel tried to kill Mojtaba Khamenei in Mashhad",
+        "finding": "supported"
+      },
+      {
+        "claim": "First US strikes on Iran in more than three months",
+        "finding": "supported"
+      },
+      {
+        "claim": "No verified count of dead or injured in Iran (Fars reported early figures of 2 dead and 20 injured in Mashhad)",
+        "finding": "supported"
+      },
+      {
+        "claim": "These would be the widest strikes since at least July, per AP",
+        "finding": "not found"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:41+00:00",
+        "section": "What happened",
+        "old": "and alleged plots to kill senior US officials.",
+        "new": "and alleged plots to kill senior US officials. In November, Iran's Foreign Minister Abbas Araghchi dismissed reports of a chemical or radioactive plot against US officials as \"rubbish\".",
+        "why": "The story gives the accusation against Iran but leaves out Iran's earlier public denial of the reported plot.",
+        "sources": [
+          "https://www.middleeastmonitor.com/20261117-iran-rejects-reports-of-chemical-weapons-plot-in-washington/"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": {
+    "title": "Trump says US struck Iran as UK reports urging restraint",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Trump says US struck Iran; UK reports it had urged restraint",
+        "finding": "supported"
+      },
+      {
+        "claim": "US and Israel launched new strikes, and Israel's military confirmed taking part",
+        "finding": "supported"
+      },
+      {
+        "claim": "Iran fired about 30 ballistic missiles at Israel, with no reports of direct injuries",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump's reasons include Iran's nuclear ambitions and alleged plots to kill him (Iran's denials are missing)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Trump's statement did not mention Israel",
+        "finding": "not found"
+      },
+      {
+        "claim": "Gang of Eight was notified around when strikes began",
+        "finding": "supported"
+      },
+      {
+        "claim": "Araghchi said on 31 December that Iran was 'locked and loaded'",
+        "finding": "supported"
+      },
+      {
+        "claim": "Full casualty numbers in Iran are not yet known",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:41+00:00",
+        "section": "What happened",
+        "old": "and alleged plots to kill him.",
+        "new": "and alleged plots to kill him. Iran has previously denied seeking nuclear weapons or plotting to kill him.",
+        "why": "The story gives Trump's accusations against Iran without Iran's public denials.",
+        "sources": [
+          "https://www.foxnews.com/media/iranian-foreign-minister-denies-calls-wipe-israel-off-map-assassination-plots-kill-trump.amp",
+          "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss": {
+    "title": "Kashmir villagers say they dug for avalanche survivors for days",
+    "checked": "2027-01-02T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: villagers say they dug for survivors for days before news got out",
+        "finding": "not found"
+      },
+      {
+        "claim": "Police said on 1 January that avalanches had killed 72, with 10 missing",
+        "finding": "supported"
+      },
+      {
+        "claim": "47 bodies recovered and 8 missing in GG Sheikh; 13 bodies and 1 missing in Abdulahan",
+        "finding": "supported"
+      },
+      {
+        "claim": "Avalanche hit GG Sheikh on 27 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Abdullah said his government first learned of the disaster on 31 December and denied knowing for days",
+        "finding": "supported"
+      },
+      {
+        "claim": "Inquiry into alleged delay in avalanche protection, led by a senior forest official with seven days to report",
+        "finding": "supported"
+      },
+      {
+        "claim": "Chinook helicopters would operate around the clock, according to Abdullah",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": {
+    "title": "BBC reports from Havana shipyard bombed by US",
+    "checked": "2027-01-02T00:40+00:00",
+    "claims": [
+      {
+        "claim": "Headline: the Havana shipyard was destroyed by a US strike",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "BBC published a report from the site on 1 January",
+        "finding": "not found"
+      },
+      {
+        "claim": "Trump says the strike targeted weapons threatening the US; Cuba denies this",
+        "finding": "supported"
+      },
+      {
+        "claim": "Trump says US jets dropped 32 bombs on 28 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Pressure before the strike included a threat of tariffs on Cuba's oil suppliers",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reported at least one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba cut diplomatic ties with the US",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:40+00:00",
+        "section": "Headline",
+        "old": "shipyard destroyed by US strike",
+        "new": "shipyard bombed by US",
+        "why": "Satellite analysis and reporters at the site describe some buildings destroyed and others damaged, not the whole shipyard destroyed.",
+        "sources": [
+          "https://arabnews.com/world/at-least-two-buildings-destroyed-at-us-hit-havana-port-satellite-analysis-3018174",
+          "https://www.sfchronicle.com/news/world/article/in-havana-s-bombed-shipyard-collapsed-roofs-and-22606023.php"
+        ]
+      },
+      {
+        "at": "2027-01-02T00:40+00:00",
+        "section": "Summary",
+        "old": "showed a destroyed Havana military site",
+        "new": "showed a bombed Havana military site",
+        "why": "AFP's satellite analysis found at least two buildings partly or fully destroyed and others damaged, so calling the whole site destroyed goes too far.",
+        "sources": [
+          "https://arabnews.com/world/at-least-two-buildings-destroyed-at-us-hit-havana-port-satellite-analysis-3018174",
+          "https://www.sfchronicle.com/news/world/article/in-havana-s-bombed-shipyard-collapsed-roofs-and-22606023.php"
+        ]
+      }
+    ]
+  },
+  "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss": {
+    "title": "Cuba says drones at site bombed by US were for defence",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: Cuba says drones at the bombed site were for defence",
+        "finding": "supported"
+      },
+      {
+        "claim": "Site held up to 30 aerial and 50 naval drones",
+        "finding": "supported"
+      },
+      {
+        "claim": "16 bombs hit the complex (Hernández)",
+        "finding": "disputed"
+      },
+      {
+        "claim": "Four navy boats were at the shipyard; Hernández denied any advance warning",
+        "finding": "supported"
+      },
+      {
+        "claim": "Cuba reported at least one person injured",
+        "finding": "supported"
+      },
+      {
+        "claim": "Washington had released no public proof of an offensive purpose (the only reference is to reporting just after the strike)",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Rand Paul and Thomas Massie criticised the strike",
+        "finding": "supported"
+      },
+      {
+        "claim": "House Democrats plan a war powers vote next week",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:41+00:00",
+        "section": "Key facts",
+        "old": "Hernández said 16 bombs hit the complex.",
+        "new": "Hernández said his team counted 16 bombs, while Trump and US commanders have said 32 were dropped.",
+        "why": "The US gives a bomb count twice as high as Cuba's, and the story leaves it out.",
+        "sources": [
+          "https://www.washingtontimes.com/news/2027/jan/1/bombed-shipyard-havana-collapsed-roofs-crushed-appliances-scattered/"
+        ]
+      },
+      {
+        "at": "2027-01-02T00:41+00:00",
+        "section": "Still unclear",
+        "old": "Reporting just after the strike noted that Washington had released no public proof of that claim.",
+        "new": "A US intelligence letter made public on 1 January said Cuba had been improving drones and other defences against possible US action. It said Cuba could threaten US interests, but did not say Cuba was planning an imminent attack.",
+        "why": "Washington released a declassified intelligence assessment on 1 January, so the older report is out of date.",
+        "sources": [
+          "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+          "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529",
+          "https://www.irishtimes.com/world/americas/2027/01/01/us-intelligence-agencies-did-not-indicate-imminent-threat-before-strikes-on-cuba/"
+        ]
+      }
+    ]
+  },
+  "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models": {
+    "title": "Hackers stole code from two of Google's Gemini AI models",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Headline: code from two Gemini models was stolen",
+        "finding": "supported"
+      },
+      {
+        "claim": "Break-in on 24 and 25 December through an employee credential; disclosed 29 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Google has not said whether weights were taken",
+        "finding": "supported"
+      },
+      {
+        "claim": "Alphabet filed an 8-K treating the incident as material",
+        "finding": "supported"
+      },
+      {
+        "claim": "FBI is looking into the theft, according to the Financial Times; FBI neither confirms nor denies",
+        "finding": "supported"
+      },
+      {
+        "claim": "Carbon is held back from the general public",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "Mistral reported a security incident two days before Google's announcement",
+        "finding": "supported"
+      },
+      {
+        "claim": "Five technology leaders agreed to testify on 9 February 2027",
+        "finding": "supported"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:41+00:00",
+        "section": "Key facts",
+        "old": "Reuters reported that Carbon had been held back from the general public for safety reasons.",
+        "new": "Since 10 November, Google has offered Carbon to paying AI Ultra subscribers, developers and businesses.",
+        "why": "Google's own announcement and later reports show that Carbon was opened to paying members of the public, so the statement that it is held back is out of date.",
+        "sources": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "https://9to5google.com/2026/11/10/gemini-app-4-carbon/",
+          "https://www.androidauthority.com/google-gemini-4-carbon-rollout-3733702/"
+        ]
+      }
+    ]
+  },
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": {
+    "title": "Plaud says an intruder accessed some customers' recordings and AI summaries",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "An intruder accessed some customers' recordings, transcripts and AI summaries (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Possible unauthorised activity in AWS storage was found on 15 December; affected files were determined and notices began on 31 December",
+        "finding": "supported"
+      },
+      {
+        "claim": "Plaud has not said how many of its more than 3 million users are affected",
+        "finding": "supported"
+      },
+      {
+        "claim": "Plaud says access has been stopped, outside specialists confirmed this and law enforcement was told",
+        "finding": "supported"
+      },
+      {
+        "claim": "Plaud says it has no evidence so far that the affected data was misused",
+        "finding": "supported"
+      },
+      {
+        "claim": "Affected customers are offered 90 days of paid membership features at no cost",
+        "finding": "supported"
+      },
+      {
+        "claim": "How the intruder got in, how long access lasted, whether files were copied and who did it are not known",
+        "finding": "supported"
+      },
+      {
+        "claim": "It is unclear whether European or Japanese customers' data was involved",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+    "title": "Anthropic admits sending Claude chat titles to anti-fraud firm Sift",
+    "checked": "2027-01-02T00:41+00:00",
+    "claims": [
+      {
+        "claim": "Anthropic admitted sending Claude chat titles to anti-fraud firm Sift (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "The statement came on 1 January, and sharing ran from June 2024 to December 2026, with some titles quoting prompts",
+        "finding": "supported"
+      },
+      {
+        "claim": "Location data may have been shared in limited cases, for phone app versions from September 2025 to July 2026",
+        "finding": "supported"
+      },
+      {
+        "claim": "David Bellamy published evidence on 31 December, including a transfer from 11 September 2026",
+        "finding": "supported"
+      },
+      {
+        "claim": "The API, cloud platforms, terminal Claude Code and Claude for Government did not send titles",
+        "finding": "supported"
+      },
+      {
+        "claim": "Full chats were not shared, Sift says it does not train on the titles, and Sift is helping to delete the data",
+        "finding": "supported"
+      },
+      {
+        "claim": "The Umber Finch test aimed to catch account farms and reached fewer than 10% of individual-plan accounts",
+        "finding": "supported"
+      },
+      {
+        "claim": "Two subscribers sued in a California federal court on 30 December over the device check",
+        "finding": "supported"
+      }
+    ],
+    "changes": []
+  },
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+    "title": "New state tech laws take effect across the US",
+    "checked": "2027-01-02T00:42+00:00",
+    "claims": [
+      {
+        "claim": "New state tech laws took effect on 1 January 2027 (headline)",
+        "finding": "supported"
+      },
+      {
+        "claim": "Washington chatbot reminders every three hours, and hourly for children",
+        "finding": "not found"
+      },
+      {
+        "claim": "California bans chatbot toys for children under 16 until 2031",
+        "finding": "supported"
+      },
+      {
+        "claim": "NetChoice sued over Safe by Design on 31 December; the law was due on 1 January",
+        "finding": "supported"
+      },
+      {
+        "claim": "SAFE for Kids starts 25 January, with no word on delayed enforcement",
+        "finding": "contradicted"
+      },
+      {
+        "claim": "SAFE for Kids penalties up to $5,000, and cases only after 24 July 2027",
+        "finding": "supported"
+      },
+      {
+        "claim": "RAISE Act covers large developers and requires reports within 72 hours",
+        "finding": "supported"
+      },
+      {
+        "claim": "Colorado enforcement timing depends on a court pause in xAI's case",
+        "finding": "contradicted"
+      }
+    ],
+    "changes": [
+      {
+        "at": "2027-01-02T00:42+00:00",
+        "section": "Summary",
+        "old": "New York's age checks for personalised social feeds start on 25 January. An industry group is suing New York.",
+        "new": "New York's feed rules start on 25 January. Members of NetChoice, an industry group suing the state, get until April.",
+        "why": "New York has told a court it will not enforce the feed law against NetChoice members before 1 April 2027.",
+        "sources": [
+          "https://www.mediapost.com/publications/article/420348/ny-wont-enforce-law-restricting-addictive-feeds.html",
+          "https://www.wamc.org/2026-12-29/social-media-safeguards-for-new-yorkers-delayed-amid-legal-fight-with-big-tech"
+        ]
+      },
+      {
+        "at": "2027-01-02T00:42+00:00",
+        "section": "What comes next",
+        "old": "New York's SAFE for Kids rules take effect on 25 January.",
+        "new": "New York's SAFE for Kids rules take effect on 25 January. However, the state has told a court it will not enforce the law against NetChoice members before 1 April 2027.",
+        "why": "The story leaves out the state's promise to delay enforcement for NetChoice members.",
+        "sources": [
+          "https://www.mediapost.com/publications/article/420348/ny-wont-enforce-law-restricting-addictive-feeds.html",
+          "https://www.wamc.org/2026-12-29/social-media-safeguards-for-new-yorkers-delayed-amid-legal-fight-with-big-tech"
+        ]
+      },
+      {
+        "at": "2027-01-02T00:42+00:00",
+        "section": "Background",
+        "old": "Lawmakers then replaced the law with a narrower one.",
+        "new": "Lawmakers then replaced the law with a narrower one, and xAI and the Justice Department dropped their cases in December 2026. Colorado's attorney general has said he will not enforce the new law for its first three months.",
+        "why": "Both challenges were dropped, and the attorney general set out his enforcement plan in a letter on 11 December.",
+        "sources": [
+          "https://www.courthousenews.com/doj-drops-suit-over-colorados-algorithmic-discrimination-law",
+          "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+          "https://www.jdsupra.com/legalnews/colorado-s-ai-law-lawsuits-exit-9502385/"
+        ]
+      },
+      {
+        "at": "2027-01-02T00:42+00:00",
+        "section": "Still unclear",
+        "old": "It is also unclear when Colorado can enforce its new decision-making law, given the court pause linked to xAI's case.",
+        "new": "",
+        "why": "xAI's case has been dropped, so it no longer leaves the enforcement date open.",
+        "sources": [
+          "https://www.jdsupra.com/legalnews/colorado-s-ai-law-lawsuits-exit-9502385/",
+          "https://www.courthousenews.com/doj-drops-suit-over-colorados-algorithmic-discrimination-law"
+        ]
+      }
+    ]
+  }
+}
